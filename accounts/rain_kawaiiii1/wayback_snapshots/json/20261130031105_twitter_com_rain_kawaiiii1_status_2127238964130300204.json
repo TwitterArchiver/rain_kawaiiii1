@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127238964130300204",
+    "created_at": "2026-11-30T03:11:05.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T04:11:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127238964130300204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2023213522055028736",
+          "start": 3,
+          "username": "Lafariakzoz"
+        },
+        {
+          "end": 29,
+          "id": "1668257047647776770",
+          "start": 17,
+          "username": "nekoTiao0w0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127238964130300204",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122666324409418041",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lafariakzoz: @nekoTiao0w0 这辈子只做普瑞巴林的母狗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127238964130300204",
+        "created_at": "2026-11-30T03:11:05.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:11:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127238964130300204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2023213522055028736",
+              "start": 3,
+              "username": "Lafariakzoz"
+            },
+            {
+              "end": 29,
+              "id": "1668257047647776770",
+              "start": 17,
+              "username": "nekoTiao0w0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127238964130300204",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122666324409418041",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lafariakzoz: @nekoTiao0w0 这辈子只做普瑞巴林的母狗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023213522055028736",
+        "conversation_id": "2122658356754293073",
+        "created_at": "2026-11-17T12:21:03.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:21:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122666324409418041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1668257047647776770",
+              "start": 0,
+              "username": "nekoTiao0w0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122666324409418041",
+        "in_reply_to_user_id": "1668257047647776770",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3493,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122658356754293073",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoTiao0w0 这辈子只做普瑞巴林的母狗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127238964130300204",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 257,
+          "like_count": 3604,
+          "listed_count": 3,
+          "media_count": 158,
+          "tweet_count": 2082
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T01:51:20.000Z",
+        "description": "美好的每一天 不连续存在",
+        "id": "2023213522055028736",
+        "is_identity_verified": false,
+        "location": "Leningrad，USSR",
+        "most_recent_tweet_id": "2126976417749725601",
+        "name": "Lafaria",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023213522055028736/1779912861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059729895387992064/5UXLiNVf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 13,
+          "like_count": 273,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 647
+        },
+        "url": "",
+        "username": "Lafariakzoz",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-12T14:01:46.000Z",
+        "description": "只要不停下脚步\n家人@misaki091224",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 10,
+                "username": "misaki091224"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "qntwx.com/JCBDWD",
+                "end": 23,
+                "expanded_url": "https://qntwx.com/JCBDWD",
+                "start": 0,
+                "url": "https://t.co/4ri4ockdEE"
+              }
+            ]
+          }
+        },
+        "id": "1668257047647776770",
+        "is_identity_verified": false,
+        "location": "提问箱",
+        "most_recent_tweet_id": "2127192825427353904",
+        "name": "丰川祥子爱分尸",
+        "pinned_tweet_id": "2086341735215677755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668257047647776770/1785333867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059143750694350848/9P2mQIqu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2810,
+          "following_count": 292,
+          "like_count": 11575,
+          "listed_count": 4,
+          "media_count": 375,
+          "tweet_count": 4636
+        },
+        "url": "https://t.co/4ri4ockdEE",
+        "username": "nekoTiao0w0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

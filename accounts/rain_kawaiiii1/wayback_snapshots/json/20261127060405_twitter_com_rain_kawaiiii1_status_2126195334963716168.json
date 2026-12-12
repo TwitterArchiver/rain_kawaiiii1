@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125123361370157510",
+    "created_at": "2026-11-27T06:04:05.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T07:04:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126195334963716168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2105850948577079296",
+          "start": 0,
+          "username": "lei07107"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126195334963716168",
+    "in_reply_to_user_id": "2105850948577079296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126148574975336722",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lei07107 好呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125123361370157510",
+        "created_at": "2026-11-27T06:04:05.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126195334963716168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2105850948577079296",
+              "start": 0,
+              "username": "lei07107"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126195334963716168",
+        "in_reply_to_user_id": "2105850948577079296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126148574975336722",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lei07107 好呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105850948577079296",
+        "conversation_id": "2125123361370157510",
+        "created_at": "2026-11-27T02:58:16.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126148574975336722"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2043915964559835136",
+              "start": 0,
+              "username": "rain_kawaiiii1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126148574975336722",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125123361370157510",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rain_kawaiiii1 我们做朋友吧.ᐟ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2126195334963716168",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1474,
+          "following_count": 254,
+          "like_count": 3571,
+          "listed_count": 3,
+          "media_count": 153,
+          "tweet_count": 2041
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T02:47:13.000Z",
+        "description": "四国\n生存確認用\nパニック/離人感/予期不安/広場恐怖/幻聴/妄想/時期により抑鬱\n依存先⇒@am1xyo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 46,
+                "username": "am1xyo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "love-letter.club/to/lei07107/",
+                "end": 23,
+                "expanded_url": "https://love-letter.club/to/lei07107/",
+                "start": 0,
+                "url": "https://t.co/jxb5xwLLEd"
+              }
+            ]
+          }
+        },
+        "id": "2105850948577079296",
+        "is_identity_verified": false,
+        "location": "ここが僕の居場所",
+        "most_recent_tweet_id": "2126192225034154126",
+        "name": "💎 れいｾﾞﾊﾟﾑ@闘病中",
+        "pinned_tweet_id": "2120867858372821450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105850948577079296/1794489683",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120869565806878720/of3vKX4W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 100,
+          "following_count": 107,
+          "like_count": 77,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 76
+        },
+        "url": "https://t.co/jxb5xwLLEd",
+        "username": "lei07107",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

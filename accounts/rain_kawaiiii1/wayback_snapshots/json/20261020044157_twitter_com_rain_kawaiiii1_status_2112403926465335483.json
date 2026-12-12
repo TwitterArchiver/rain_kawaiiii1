@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112184829177634817"
+      ],
+      "media_source_tweet_id": [
+        "2112184892071227640"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2112403926465335483",
+    "created_at": "2026-10-20T04:41:57.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T05:41:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112403926465335483"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1979177023227719680",
+          "start": 3,
+          "username": "_______amotan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JcmMcu5y7y",
+          "end": 42,
+          "expanded_url": "https://x.com/_______amotan/status/2112184892071227640/photo/1",
+          "media_key": "3_2112184829177634817",
+          "start": 19,
+          "url": "https://t.co/JcmMcu5y7y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112403926465335483",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2112184829177634817"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 190
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112184892071227640",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_______amotan: https://t.co/JcmMcu5y7y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2112184829177634817",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_86UsaIAEGQwX.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112184829177634817"
+          ],
+          "media_source_tweet_id": [
+            "2112184892071227640"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2112403926465335483",
+        "created_at": "2026-10-20T04:41:57.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:41:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112403926465335483"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1979177023227719680",
+              "start": 3,
+              "username": "_______amotan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JcmMcu5y7y",
+              "end": 42,
+              "expanded_url": "https://x.com/_______amotan/status/2112184892071227640/photo/1",
+              "media_key": "3_2112184829177634817",
+              "start": 19,
+              "url": "https://t.co/JcmMcu5y7y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112403926465335483",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112184829177634817"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 190
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112184892071227640",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_______amotan: https://t.co/JcmMcu5y7y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112184829177634817"
+          ]
+        },
+        "author_id": "1979177023227719680",
+        "conversation_id": "2112184892071227640",
+        "created_at": "2026-10-19T14:11:35.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:11:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112184892071227640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JcmMcu5y7y",
+              "end": 23,
+              "expanded_url": "https://x.com/_______amotan/status/2112184892071227640/photo/1",
+              "media_key": "3_2112184829177634817",
+              "start": 0,
+              "url": "https://t.co/JcmMcu5y7y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112184892071227640",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112184829177634817"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 5673,
+          "like_count": 1099,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 190
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/JcmMcu5y7y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2112403926465335483",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2111304849631609047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 197,
+          "like_count": 2918,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1460
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-17T13:25:56.000Z",
+        "description": "ﾆﾃﾞｨｶﾞの考察をしたり絵とか感想あげたり🧬🎀┇本体▶▶@_______sungi  🗝▶▶@sixxxxx_yyyyy ┇転載＆AI学習🚫Do not re-upload, reproduce, or use.┇リクエストはdmまで",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 29,
+                "username": "_______sungi"
+              },
+              {
+                "end": 61,
+                "start": 47,
+                "username": "sixxxxx_yyyyy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Pink_Cupid_",
+                "end": 23,
+                "expanded_url": "https://lit.link/Pink_Cupid_",
+                "start": 0,
+                "url": "https://t.co/iidOwfHPmx"
+              }
+            ]
+          }
+        },
+        "id": "1979177023227719680",
+        "is_identity_verified": false,
+        "location": "𝕃𝕠𝕝𝕝𝕚𝕡𝕠𝕡 𝕕𝕒𝕟𝕔𝕖",
+        "most_recent_tweet_id": "2112385071017787652",
+        "name": "♡あもるん♡",
+        "pinned_tweet_id": "2074146376100000241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979177023227719680/1788089274",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106743953051848704/YWMACrPA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1266,
+          "following_count": 795,
+          "like_count": 9903,
+          "listed_count": 9,
+          "media_count": 354,
+          "tweet_count": 2362
+        },
+        "url": "https://t.co/iidOwfHPmx",
+        "username": "_______amotan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

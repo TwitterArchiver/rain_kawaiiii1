@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2116060745968533693",
+    "created_at": "2026-10-30T10:20:30.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T11:20:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116113004244947208"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2105393916111687680",
+          "start": 0,
+          "username": "chanhuixxs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116113004244947208",
+    "in_reply_to_user_id": "2105393916111687680",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116094445183545435",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chanhuixxs 脸肉。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2116060745968533693",
+        "created_at": "2026-10-30T10:20:30.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T11:20:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116113004244947208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2105393916111687680",
+              "start": 0,
+              "username": "chanhuixxs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116113004244947208",
+        "in_reply_to_user_id": "2105393916111687680",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116094445183545435",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chanhuixxs 脸肉。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105393916111687680",
+        "conversation_id": "2116060745968533693",
+        "created_at": "2026-10-30T09:06:45.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T10:06:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116094445183545435"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2043915964559835136",
+              "start": 0,
+              "username": "rain_kawaiiii1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116094445183545435",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116060745968533693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rain_kawaiiii1 老大你已经很瘦了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2116113004244947208",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1263,
+          "following_count": 220,
+          "like_count": 3135,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 1623
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T20:27:41.000Z",
+        "description": "新启点。\nip上海\n生产日期：08年11月\n可以叫我小学生？千层面也可以\n还是更喜欢小学生吧。。。。\n最喜欢的酒是Suntory -196柠檬味\n哦我很喜欢喷3和怪物猎人\n可以来过我家猫的门",
+        "id": "2105393916111687680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116094565073723789",
+        "name": "suntory-196°柠檬味小学生",
+        "pinned_tweet_id": "2105522135263560048",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105844301133684736/-WFSpQkt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 162,
+          "like_count": 26,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 223
+        },
+        "url": "",
+        "username": "chanhuixxs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

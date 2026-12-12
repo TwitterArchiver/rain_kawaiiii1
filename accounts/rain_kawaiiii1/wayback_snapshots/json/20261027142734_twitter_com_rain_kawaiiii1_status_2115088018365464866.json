@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2114687101723869195",
+    "created_at": "2026-10-27T14:27:34.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T15:27:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115088018365464866"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2098757864571699200",
+          "start": 0,
+          "username": "Xx_Renaaaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115088018365464866",
+    "in_reply_to_user_id": "2098757864571699200",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115082345141444703",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xx_Renaaaa 好！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2114687101723869195",
+        "created_at": "2026-10-27T14:27:34.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:27:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115088018365464866"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2098757864571699200",
+              "start": 0,
+              "username": "Xx_Renaaaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115088018365464866",
+        "in_reply_to_user_id": "2098757864571699200",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115082345141444703",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xx_Renaaaa 好！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098757864571699200",
+        "conversation_id": "2114687101723869195",
+        "created_at": "2026-10-27T14:05:02.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:05:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115082345141444703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2043915964559835136",
+              "start": 0,
+              "username": "rain_kawaiiii1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115082345141444703",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114687101723869195",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rain_kawaiiii1 互fo宝宝"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2115088018365464866",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 217,
+          "like_count": 3113,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1602
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T12:58:48.000Z",
+        "description": "前世@GuimuRena 寻回750fo中\n葛葉🩷梦女 CN|EN|JP 欢迎大家找我玩 #メンヘラ #双極性障害 #adhd #穿孔 #od #リスカ #病み垢",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 50,
+                "start": 45,
+                "tag": "メンヘラ"
+              },
+              {
+                "end": 57,
+                "start": 51,
+                "tag": "双極性障害"
+              },
+              {
+                "end": 63,
+                "start": 58,
+                "tag": "adhd"
+              },
+              {
+                "end": 67,
+                "start": 64,
+                "tag": "穿孔"
+              },
+              {
+                "end": 71,
+                "start": 68,
+                "tag": "od"
+              },
+              {
+                "end": 76,
+                "start": 72,
+                "tag": "リスカ"
+              },
+              {
+                "end": 81,
+                "start": 77,
+                "tag": "病み垢"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 12,
+                "start": 2,
+                "username": "GuimuRena"
+              }
+            ]
+          }
+        },
+        "id": "2098757864571699200",
+        "is_identity_verified": false,
+        "location": "夢",
+        "most_recent_tweet_id": "2115082345141444703",
+        "name": "氿木レナ2.0",
+        "pinned_tweet_id": "2100768692154053066",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098757864571699200/1789218470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100793562858438656/zpjEGxXv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 164,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "Xx_Renaaaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

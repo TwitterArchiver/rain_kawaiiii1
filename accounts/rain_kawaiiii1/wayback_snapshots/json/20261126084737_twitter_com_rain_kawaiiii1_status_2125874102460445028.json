@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125874102460445028",
+    "created_at": "2026-11-26T08:47:37.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T09:47:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125874102460445028"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lol19a/status/…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/lol19a/status/2125240790700212510",
+          "start": 3,
+          "url": "https://t.co/nmxSUGSE9x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125874102460445028",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125240790700212510",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "😻😻 https://t.co/nmxSUGSE9x"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10005,
+        "height": 720,
+        "media_key": "13_2125240765416886272",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125240765416886272/img/H26Qy13Fus6aeAsG.jpg",
+        "public_metrics": {
+          "view_count": 4519
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125240765416886272/vid/avc1/480x270/4x0DX_abqEgDt5Vf.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125240765416886272/vid/avc1/640x360/5dGnqBSSp1umHpy8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125240765416886272/vid/avc1/1280x720/oBMAmPs32wHuouDD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125240765416886272/pl/-EB9RVUG-YOdQnSF.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125874102460445028",
+        "created_at": "2026-11-26T08:47:37.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:47:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125874102460445028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lol19a/status/…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/lol19a/status/2125240790700212510",
+              "start": 3,
+              "url": "https://t.co/nmxSUGSE9x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125874102460445028",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125240790700212510",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "😻😻 https://t.co/nmxSUGSE9x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125240765416886272"
+          ]
+        },
+        "author_id": "849462884912549888",
+        "conversation_id": "2125240790700212510",
+        "created_at": "2026-11-24T14:51:04.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125240790700212510"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jyh4Bjc08H",
+              "end": 36,
+              "expanded_url": "https://x.com/Lol19A/status/2125240790700212510/video/1",
+              "media_key": "13_2125240765416886272",
+              "start": 13,
+              "url": "https://t.co/jyh4Bjc08H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125240790700212510",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2125240765416886272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 9666,
+          "like_count": 442,
+          "quote_count": 12,
+          "reply_count": 3,
+          "retweet_count": 96
+        },
+        "reply_settings": "everyone",
+        "text": "メジコンが攻めてきたぞー https://t.co/jyh4Bjc08H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125874102460445028",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1465,
+          "following_count": 254,
+          "like_count": 3566,
+          "listed_count": 3,
+          "media_count": 152,
+          "tweet_count": 2037
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-05T03:25:08.000Z",
+        "description": "ぬいぐるみを抱いて寝るおじ",
+        "id": "849462884912549888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125874043652030749",
+        "name": "aggなあおちゅー",
+        "pinned_tweet_id": "2120448002460619118",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/849462884912549888/1794391975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120444591078023168/7VBylvdb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 229,
+          "following_count": 247,
+          "like_count": 4464,
+          "listed_count": 4,
+          "media_count": 68,
+          "tweet_count": 977
+        },
+        "url": "",
+        "username": "Lol19A",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

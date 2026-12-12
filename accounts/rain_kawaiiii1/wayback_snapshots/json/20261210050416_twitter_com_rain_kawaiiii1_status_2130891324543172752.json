@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2130891324543172752",
+    "created_at": "2026-12-10T05:04:16.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T06:04:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130891324543172752"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qingmeishiovo/…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/qingmeishiovo/status/2130697279594270978",
+          "start": 25,
+          "url": "https://t.co/C2o07bTKVh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130891324543172752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130697279594270978",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我是那种星期四收到50也舍不得去吃肯德基的人 https://t.co/C2o07bTKVh"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2130891324543172752",
+        "created_at": "2026-12-10T05:04:16.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T06:04:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130891324543172752"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qingmeishiovo/…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/qingmeishiovo/status/2130697279594270978",
+              "start": 25,
+              "url": "https://t.co/C2o07bTKVh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130891324543172752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130697279594270978",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我是那种星期四收到50也舍不得去吃肯德基的人 https://t.co/C2o07bTKVh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1931395455306682368",
+        "conversation_id": "2130697279594270978",
+        "created_at": "2026-12-09T16:13:12.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T17:13:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130697279594270978"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nuo_ccc000/sta…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/nuo_ccc000/status/2130694015008034904",
+              "start": 25,
+              "url": "https://t.co/5CyespGQil"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130697279594270978",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18241,
+          "like_count": 451,
+          "quote_count": 61,
+          "reply_count": 14,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130694015008034904",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我是那种星期四收到50也舍不得去吃肯德基的人 https://t.co/5CyespGQil"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130891324543172752",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1571,
+          "following_count": 276,
+          "like_count": 3947,
+          "listed_count": 3,
+          "media_count": 171,
+          "tweet_count": 2351
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-07T16:59:12.000Z",
+        "description": "一个普通人类 一些日常碎碎念\n喜欢我就给我打钱吧(o^^o)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaofeng75990",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiaofeng75990",
+                "start": 0,
+                "url": "https://t.co/3hv2n3rxhq"
+              }
+            ]
+          }
+        },
+        "id": "1931395455306682368",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130880834081353901",
+        "name": "青梅誓",
+        "pinned_tweet_id": "2129225384273301910",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1931395455306682368/1796505058",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129323210865045504/yHmyU2nO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 116,
+          "like_count": 6288,
+          "listed_count": 0,
+          "media_count": 653,
+          "tweet_count": 5005
+        },
+        "url": "https://t.co/3hv2n3rxhq",
+        "username": "qingmeishiovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

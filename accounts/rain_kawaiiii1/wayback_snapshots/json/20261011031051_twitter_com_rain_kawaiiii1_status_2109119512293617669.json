@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109119481440329728"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2109119512293617669",
+    "created_at": "2026-10-11T03:10:51.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T04:10:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109119512293617669"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 97,
+          "start": 93,
+          "tag": "地雷系"
+        },
+        {
+          "end": 102,
+          "start": 98,
+          "tag": "门槛妹"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rQ4pfYRR9e",
+          "end": 126,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2109119512293617669/photo/1",
+          "media_key": "3_2109119481440329728",
+          "start": 103,
+          "url": "https://t.co/rQ4pfYRR9e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109119512293617669",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109119481440329728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🚪8.8嗯嗯没错我又重回黑奴价了。。因为赚不到钱\n开放两个号的朋友圈给我发消息会回\n小号不定期发福利（也是纯绿的就是一些互动啊什么的）\n投喂多了可以给你唱歌画画\n有🔪🩸💊内容会分组。。\n#地雷系 #门槛妹 https://t.co/rQ4pfYRR9e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109119481440329728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUY_mgbYAAkVW5.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109119481440329728"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2109119512293617669",
+        "created_at": "2026-10-11T03:10:51.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:10:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109119512293617669"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 97,
+              "start": 93,
+              "tag": "地雷系"
+            },
+            {
+              "end": 102,
+              "start": 98,
+              "tag": "门槛妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rQ4pfYRR9e",
+              "end": 126,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2109119512293617669/photo/1",
+              "media_key": "3_2109119481440329728",
+              "start": 103,
+              "url": "https://t.co/rQ4pfYRR9e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109119512293617669",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109119481440329728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🚪8.8嗯嗯没错我又重回黑奴价了。。因为赚不到钱\n开放两个号的朋友圈给我发消息会回\n小号不定期发福利（也是纯绿的就是一些互动啊什么的）\n投喂多了可以给你唱歌画画\n有🔪🩸💊内容会分组。。\n#地雷系 #门槛妹 https://t.co/rQ4pfYRR9e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊\n🚪8.8 仅好友位扩列纯乞讨\n已成年休学中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2109119512293617669",
+        "name": "tong_u._.u_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 812,
+          "following_count": 192,
+          "like_count": 2634,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 1287
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

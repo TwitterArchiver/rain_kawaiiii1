@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2129459617147076608"
+      ],
+      "media_source_tweet_id": [
+        "2129459628039602347"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129821717313032280",
+    "created_at": "2026-12-07T06:14:02.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:14:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129821717313032280"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1828134486380269568",
+          "start": 3,
+          "username": "rataqueque"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Z76TDK2GyP",
+          "end": 61,
+          "expanded_url": "https://x.com/rataqueque/status/2129459628039602347/photo/1",
+          "media_key": "16_2129459617147076608",
+          "start": 38,
+          "url": "https://t.co/Z76TDK2GyP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129821717313032280",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2129459617147076608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 394
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129459628039602347",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rataqueque: así escribo mis tuits https://t.co/Z76TDK2GyP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 124,
+        "media_key": "16_2129459617147076608",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HY1cPUuXQAAdEMs.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HY1cPUuXQAAdEMs.mp4"
+          }
+        ],
+        "width": 220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2129459617147076608"
+          ],
+          "media_source_tweet_id": [
+            "2129459628039602347"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129821717313032280",
+        "created_at": "2026-12-07T06:14:02.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:14:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129821717313032280"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1828134486380269568",
+              "start": 3,
+              "username": "rataqueque"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z76TDK2GyP",
+              "end": 61,
+              "expanded_url": "https://x.com/rataqueque/status/2129459628039602347/photo/1",
+              "media_key": "16_2129459617147076608",
+              "start": 38,
+              "url": "https://t.co/Z76TDK2GyP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129821717313032280",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2129459617147076608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 394
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129459628039602347",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rataqueque: así escribo mis tuits https://t.co/Z76TDK2GyP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2129459617147076608"
+          ]
+        },
+        "author_id": "1828134486380269568",
+        "conversation_id": "2129459628039602347",
+        "created_at": "2026-12-06T06:15:13.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:15:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129459628039602347"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z76TDK2GyP",
+              "end": 45,
+              "expanded_url": "https://x.com/rataqueque/status/2129459628039602347/photo/1",
+              "media_key": "16_2129459617147076608",
+              "start": 22,
+              "url": "https://t.co/Z76TDK2GyP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129459628039602347",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2129459617147076608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 109,
+          "impression_count": 8957,
+          "like_count": 1355,
+          "quote_count": 6,
+          "reply_count": 4,
+          "retweet_count": 394
+        },
+        "reply_settings": "everyone",
+        "text": "así escribo mis tuits https://t.co/Z76TDK2GyP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129821717313032280",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1548,
+          "following_count": 265,
+          "like_count": 3845,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2276
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T18:17:02.000Z",
+        "description": "Ahora tengo que decirte una cosa: ese P-chan, o como se llame, es una mala persona.",
+        "id": "1828134486380269568",
+        "is_identity_verified": false,
+        "location": "pien posting",
+        "most_recent_tweet_id": "2129818683576897779",
+        "name": "🧀",
+        "pinned_tweet_id": "2064827542159413708",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1828134486380269568/1795749034",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126140836945534976/17F4mAII_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 466,
+          "following_count": 62,
+          "like_count": 46022,
+          "listed_count": 1,
+          "media_count": 452,
+          "tweet_count": 4490
+        },
+        "url": "",
+        "username": "rataqueque",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

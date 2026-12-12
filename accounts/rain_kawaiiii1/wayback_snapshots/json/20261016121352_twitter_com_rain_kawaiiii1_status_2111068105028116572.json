@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2110701458882765056",
+    "created_at": "2026-10-16T12:13:52.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T13:13:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111068105028116572"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1171358492046675968",
+          "start": 0,
+          "username": "XiaoMiDaWang77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111068105028116572",
+    "in_reply_to_user_id": "1171358492046675968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110701458882765056",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XiaoMiDaWang77 我就这样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2110701458882765056",
+        "created_at": "2026-10-16T12:13:52.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:13:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111068105028116572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1171358492046675968",
+              "start": 0,
+              "username": "XiaoMiDaWang77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111068105028116572",
+        "in_reply_to_user_id": "1171358492046675968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110701458882765056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XiaoMiDaWang77 我就这样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1171358492046675968",
+        "conversation_id": "2110701458882765056",
+        "created_at": "2026-10-15T11:56:57.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T12:56:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110701458882765056"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110701458882765056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 27956,
+          "like_count": 1336,
+          "quote_count": 28,
+          "reply_count": 104,
+          "retweet_count": 203
+        },
+        "reply_settings": "everyone",
+        "text": "冻成孙子也要喝冰饮，热成狗也要喝冰饮。这就是我的四季观。痛经也要喝冰饮，发烧感冒也要喝冰饮。这就是我的人生观。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2111068105028116572",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2109119512293617669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 195,
+          "like_count": 2845,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1410
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-10T09:43:38.000Z",
+        "description": "小米大王💫号主是傻子 不接置顶\n永念：@mili07190\n日常号：@QuQ168\n📪：https://t.co/5SqnuHrWz5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "mili07190"
+              },
+              {
+                "end": 41,
+                "start": 34,
+                "username": "QuQ168"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaomidawang77",
+                "end": 67,
+                "expanded_url": "https://ngl.link/xiaomidawang77",
+                "start": 44,
+                "url": "https://t.co/5SqnuHrWz5"
+              }
+            ]
+          }
+        },
+        "id": "1171358492046675968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111062933753204821",
+        "name": "小米",
+        "pinned_tweet_id": "2106441718187114705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1171358492046675968/1789647774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100561081370284033/nQHOwUmr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3304,
+          "following_count": 166,
+          "like_count": 5595,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 3463
+        },
+        "url": "",
+        "username": "XiaoMiDaWang77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2116840800231514429",
+    "created_at": "2026-11-01T10:32:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:32:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116840800231514429"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1991686124880990208",
+          "start": 3,
+          "username": "BeserraLis13443"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116840800231514429",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115624298794864959",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BeserraLis13443: 可以叫我莓莓 在成都读大学喵\n三坑少女 lolita jk 偶尔搞一下考斯普雷…平时就是打打游戏看看番 很宅的一只\n现阶段厨力不足…求大人入🚪赞助我吃谷！给我买裙子的话可以给返图\n求msk大人不要下我置顶了 orz https://t.…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1707,
+        "media_key": "3_2115624281833132032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVw1E0Ta0AAC1Bk.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115624281833086976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVw1E0TaIAA-cUF.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2116840800231514429",
+        "created_at": "2026-11-01T10:32:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:32:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116840800231514429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1991686124880990208",
+              "start": 3,
+              "username": "BeserraLis13443"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116840800231514429",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115624298794864959",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BeserraLis13443: 可以叫我莓莓 在成都读大学喵\n三坑少女 lolita jk 偶尔搞一下考斯普雷…平时就是打打游戏看看番 很宅的一只\n现阶段厨力不足…求大人入🚪赞助我吃谷！给我买裙子的话可以给返图\n求msk大人不要下我置顶了 orz https://t.…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115624281833132032",
+            "3_2115624281833086976"
+          ]
+        },
+        "author_id": "1991686124880990208",
+        "conversation_id": "2115624298794864959",
+        "created_at": "2026-10-29T01:58:33.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T02:58:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115624298794864959"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QGjMI3LYbh",
+              "end": 131,
+              "expanded_url": "https://x.com/BeserraLis13443/status/2115624298794864959/photo/1",
+              "media_key": "3_2115624281833132032",
+              "start": 108,
+              "url": "https://t.co/QGjMI3LYbh"
+            },
+            {
+              "display_url": "pic.x.com/QGjMI3LYbh",
+              "end": 131,
+              "expanded_url": "https://x.com/BeserraLis13443/status/2115624298794864959/photo/1",
+              "media_key": "3_2115624281833086976",
+              "start": 108,
+              "url": "https://t.co/QGjMI3LYbh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115624298794864959",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115624281833132032"
+          },
+          {
+            "media_key": "3_2115624281833086976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 919,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "可以叫我莓莓 在成都读大学喵\n三坑少女 lolita jk 偶尔搞一下考斯普雷…平时就是打打游戏看看番 很宅的一只\n现阶段厨力不足…求大人入🚪赞助我吃谷！给我买裙子的话可以给返图\n求msk大人不要下我置顶了 orz https://t.co/QGjMI3LYbh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2116840800231514429",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1271,
+          "following_count": 223,
+          "like_count": 3183,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 1643
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T01:52:31.000Z",
+        "description": "我重生了｜📍成都｜infp｜19岁｜摩羯座｜不混字母圈 微M ｜Jk制服｜Lolita｜女儿服｜作息不稳定｜有🚪介意勿扰｜最爱的萌物是自嘲熊｜番剧：魔法少女小圆守护甜心元气少女缘结神中二病也要谈恋爱",
+        "id": "1991686124880990208",
+        "is_identity_verified": false,
+        "location": "私信会回请礼貌一点.不扩列（门槛除外",
+        "most_recent_tweet_id": "2116840001631887829",
+        "name": "莓粒绒2.0",
+        "pinned_tweet_id": "2115624298794864959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991686124880990208/1766942888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005329885527683073/lCa3Xz0H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 7,
+          "like_count": 1,
+          "listed_count": 3,
+          "media_count": 18,
+          "tweet_count": 183
+        },
+        "url": "",
+        "username": "BeserraLis13443",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

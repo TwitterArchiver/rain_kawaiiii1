@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2114254457311830418",
+    "created_at": "2026-10-25T07:15:18.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:15:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114254457311830418"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/konosuz/status…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/konosuz/status/2113834069029195815",
+          "start": 5,
+          "url": "https://t.co/zHyXNybqyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114254457311830418",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113834069029195815",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不行了 https://t.co/zHyXNybqyy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2114254457311830418",
+        "created_at": "2026-10-25T07:15:18.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:15:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114254457311830418"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/konosuz/status…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/konosuz/status/2113834069029195815",
+              "start": 5,
+              "url": "https://t.co/zHyXNybqyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114254457311830418",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113834069029195815",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不行了 https://t.co/zHyXNybqyy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1226126253893341184",
+        "conversation_id": "2113834069029195815",
+        "created_at": "2026-10-24T03:24:49.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:24:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113834069029195815"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113834069029195815",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5541,
+          "like_count": 125,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "妈的我一直以为雪吻是什么策划药的名字，我服了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2114254457311830418",
+        "name": "tong_u._.u_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 199,
+          "like_count": 3059,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1551
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-08T12:51:19.000Z",
+        "description": "中国人冷静一下💦💦",
+        "id": "1226126253893341184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114238582911099072",
+        "name": "小米粥",
+        "pinned_tweet_id": "1773027026632376702",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1226126253893341184/1665502917",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066222208255729665/HqLRhNww_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 373,
+          "like_count": 3758,
+          "listed_count": 1,
+          "media_count": 36,
+          "tweet_count": 1796
+        },
+        "url": "",
+        "username": "konosuz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

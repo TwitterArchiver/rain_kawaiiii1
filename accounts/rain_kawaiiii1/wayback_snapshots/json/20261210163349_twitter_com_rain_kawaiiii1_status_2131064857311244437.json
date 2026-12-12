@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2131064857311244437",
+    "created_at": "2026-12-10T16:33:49.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T17:33:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131064857311244437"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2105875533565157376",
+          "start": 3,
+          "username": "yimiTvT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131064857311244437",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130970961834869041",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yimiTvT: ^自介^\n♡我素薏米呀 请随意称呼♡\n-06/生理心理都是女/双相/💊/🩸/🚬/同类互fo大欢迎呀\n-🚪20/88/188/288(详细请dm我)\n-接鲜🦐纯绿/半绿 坐标沪(偶尔在成都)\n-内含大量碎碎念/（不敢发雪兔了）\n-评论/私信/匿名提问箱都…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130970941312118785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZK6x9-WsAETJhG.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2131064857311244437",
+        "created_at": "2026-12-10T16:33:49.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T17:33:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131064857311244437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2105875533565157376",
+              "start": 3,
+              "username": "yimiTvT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131064857311244437",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130970961834869041",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yimiTvT: ^自介^\n♡我素薏米呀 请随意称呼♡\n-06/生理心理都是女/双相/💊/🩸/🚬/同类互fo大欢迎呀\n-🚪20/88/188/288(详细请dm我)\n-接鲜🦐纯绿/半绿 坐标沪(偶尔在成都)\n-内含大量碎碎念/（不敢发雪兔了）\n-评论/私信/匿名提问箱都…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130970941312118785"
+          ]
+        },
+        "author_id": "2105875533565157376",
+        "conversation_id": "2130970961834869041",
+        "created_at": "2026-12-10T10:20:43.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:20:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130970961834869041"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/yimitvt",
+              "end": 155,
+              "expanded_url": "https://ngl.link/yimitvt",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2130971020093698048/i1fcn_wT?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130971020093698048/i1fcn_wT?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 132,
+              "status": 200,
+              "title": "@yimitvt: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/yimitvt",
+              "url": "https://t.co/uyfLsccImt"
+            },
+            {
+              "display_url": "pic.x.com/OdPynTZ2Sw",
+              "end": 179,
+              "expanded_url": "https://x.com/yimiTvT/status/2130970961834869041/photo/1",
+              "media_key": "3_2130970941312118785",
+              "start": 156,
+              "url": "https://t.co/OdPynTZ2Sw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130970961834869041",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130970941312118785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1776,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "^自介^\n♡我素薏米呀 请随意称呼♡\n-06/生理心理都是女/双相/💊/🩸/🚬/同类互fo大欢迎呀\n-🚪20/88/188/288(详细请dm我)\n-接鲜🦐纯绿/半绿 坐标沪(偶尔在成都)\n-内含大量碎碎念/（不敢发雪兔了）\n-评论/私信/匿名提问箱都会回复的\n-https://t.co/uyfLsccImt https://t.co/OdPynTZ2Sw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2131064857311244437",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1572,
+          "following_count": 278,
+          "like_count": 3971,
+          "listed_count": 3,
+          "media_count": 171,
+          "tweet_count": 2365
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T04:22:57.000Z",
+        "description": "我是薏米的备用号！\n前世被封@oTvTor 同类互fo请dm\n🚪20/88/188/288有鲜虾详细dm我\n我有严重恐屌晕屌症求你们别惹我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 14,
+                "username": "oTvTor"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yimitvt",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yimitvt",
+                "start": 0,
+                "url": "https://t.co/YENFJfDbgG"
+              }
+            ]
+          }
+        },
+        "id": "2105875533565157376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131057020749177033",
+        "name": "薏米2.0",
+        "pinned_tweet_id": "2130970961834869041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105875533565157376/1790915721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105876293346529280/nYYnddfu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 844,
+          "following_count": 111,
+          "like_count": 434,
+          "listed_count": 2,
+          "media_count": 18,
+          "tweet_count": 152
+        },
+        "url": "https://t.co/YENFJfDbgG",
+        "username": "yimiTvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

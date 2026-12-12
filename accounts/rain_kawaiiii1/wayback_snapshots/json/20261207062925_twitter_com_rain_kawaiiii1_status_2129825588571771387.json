@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129825588571771387",
+    "created_at": "2026-12-07T06:29:25.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:29:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129825588571771387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 49,
+          "id": "1720665183188922368",
+          "start": 44,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/synr_koroshite…",
+          "end": 73,
+          "expanded_url": "https://twitter.com/synr_koroshite/status/2129810683147747837",
+          "start": 50,
+          "url": "https://t.co/DY34243l24"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129825588571771387",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129810683147747837",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出她的名字即可。\n@grok https://t.co/DY34243l24"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129825588571771387",
+        "created_at": "2026-12-07T06:29:25.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:29:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129825588571771387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 49,
+              "id": "1720665183188922368",
+              "start": 44,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/synr_koroshite…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/synr_koroshite/status/2129810683147747837",
+              "start": 50,
+              "url": "https://t.co/DY34243l24"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129825588571771387",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129810683147747837",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出她的名字即可。\n@grok https://t.co/DY34243l24"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888185155946524672",
+        "conversation_id": "2129810683147747837",
+        "created_at": "2026-12-07T05:30:11.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T06:30:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129810683147747837"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 46,
+              "id": "1720665183188922368",
+              "start": 41,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/SpringlRain/st…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/SpringlRain/status/2129614798728138762",
+              "start": 47,
+              "url": "https://t.co/wgFwfpZ0sj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129810683147747837",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129614798728138762",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据我的所有帖子或我一个在与你长时间交谈中，最像我的人物。只需说出她的名字即可。\n@grok https://t.co/wgFwfpZ0sj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129825588571771387",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 267,
+          "like_count": 3866,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2292
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-08T11:17:01.000Z",
+        "description": "꒦꒷🇨🇳🇭🇰꒷꒦🎭 |×线下×约炮|\n=晓/あかつき⪩⪨_+._互fo同类/友跨\n🈹❤️‍🩹ASD/DPD/SzPD/精神障碍/抑郁\n术力口/pjsk/亚文化/痴迷系/非典型地雷系",
+        "id": "1888185155946524672",
+        "is_identity_verified": false,
+        "location": "†痛苦†",
+        "most_recent_tweet_id": "2129813237810250175",
+        "name": "₊+あかつきﾆｬ+₊",
+        "pinned_tweet_id": "2129588415893274846",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888185155946524672/1795529836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127039392611209216/RD0cp0Ln_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 117,
+          "following_count": 465,
+          "like_count": 5485,
+          "listed_count": 1,
+          "media_count": 7,
+          "tweet_count": 633
+        },
+        "url": "",
+        "username": "synr_koroshite",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129825604736364663",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9494343,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8373,
+          "media_count": 4140082,
+          "tweet_count": 155222806
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

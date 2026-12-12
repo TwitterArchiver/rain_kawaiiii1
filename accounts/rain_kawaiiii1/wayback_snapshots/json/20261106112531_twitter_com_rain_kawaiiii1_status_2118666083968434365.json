@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118127851128164352"
+      ],
+      "media_source_tweet_id": [
+        "2118127859621585369"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118666083968434365",
+    "created_at": "2026-11-06T11:25:31.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T12:25:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118666083968434365"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 14,
+          "tag": "maimai_art"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2089268189050081280",
+          "start": 3,
+          "username": "HKRKyai4"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZWbimL3AoT",
+          "end": 49,
+          "expanded_url": "https://x.com/HKRKyai4/status/2118127859621585369/photo/1",
+          "media_key": "3_2118127851128164352",
+          "start": 26,
+          "url": "https://t.co/ZWbimL3AoT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118666083968434365",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2118127851128164352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 92
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118127859621585369",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HKRKyai4: #maimai_art https://t.co/ZWbimL3AoT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1556,
+        "media_key": "3_2118127851128164352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWUaDutbEAA02_j.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118127851128164352"
+          ],
+          "media_source_tweet_id": [
+            "2118127859621585369"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118666083968434365",
+        "created_at": "2026-11-06T11:25:31.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:25:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118666083968434365"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 14,
+              "tag": "maimai_art"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2089268189050081280",
+              "start": 3,
+              "username": "HKRKyai4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZWbimL3AoT",
+              "end": 49,
+              "expanded_url": "https://x.com/HKRKyai4/status/2118127859621585369/photo/1",
+              "media_key": "3_2118127851128164352",
+              "start": 26,
+              "url": "https://t.co/ZWbimL3AoT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118666083968434365",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2118127851128164352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 92
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118127859621585369",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HKRKyai4: #maimai_art https://t.co/ZWbimL3AoT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118127851128164352"
+          ]
+        },
+        "author_id": "2089268189050081280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118127859621585369",
+        "created_at": "2026-11-04T23:46:49.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:46:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118127859621585369"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "maimai_art"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZWbimL3AoT",
+              "end": 35,
+              "expanded_url": "https://x.com/HKRKyai4/status/2118127859621585369/photo/1",
+              "media_key": "3_2118127851128164352",
+              "start": 12,
+              "url": "https://t.co/ZWbimL3AoT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118127859621585369",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2118127851128164352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 67,
+          "impression_count": 3771,
+          "like_count": 515,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 92
+        },
+        "reply_settings": "everyone",
+        "text": "#maimai_art https://t.co/ZWbimL3AoT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2118666083968434365",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 233,
+          "like_count": 3279,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 1719
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T08:29:58.000Z",
+        "description": "偶尔会画点東方Project/maimai/roblox同人",
+        "id": "2089268189050081280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118646755936125389",
+        "name": "HKRK☔️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089268189050081280/1786956535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089268797744287744/d8-dkqdH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 38,
+          "like_count": 506,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 186
+        },
+        "url": "",
+        "username": "HKRKyai4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

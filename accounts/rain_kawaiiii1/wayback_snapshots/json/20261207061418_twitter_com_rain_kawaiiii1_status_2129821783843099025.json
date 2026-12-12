@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126484770981109760"
+      ],
+      "media_source_tweet_id": [
+        "2129427108716072983"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129821783843099025",
+    "created_at": "2026-12-07T06:14:18.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:14:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129821783843099025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1313122922886643714",
+          "start": 3,
+          "username": "x_angelkawaii_x"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NOi4XaTRs4",
+          "end": 62,
+          "expanded_url": "https://x.com/x_angelkawaii_x/status/2129427108716072983/photo/1",
+          "media_key": "3_2126484770981109760",
+          "start": 39,
+          "url": "https://t.co/NOi4XaTRs4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129821783843099025",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126484770981109760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1936
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129427108716072983",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @x_angelkawaii_x: 🧬( ⁎ᵕᴗᵕ⁎ )🧬彡☆ミ☆彡☆ https://t.co/NOi4XaTRs4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 692,
+        "media_key": "3_2126484770981109760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLKofKbYAAjPYR.png",
+        "width": 596
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126484770981109760"
+          ],
+          "media_source_tweet_id": [
+            "2129427108716072983"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129821783843099025",
+        "created_at": "2026-12-07T06:14:18.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:14:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129821783843099025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1313122922886643714",
+              "start": 3,
+              "username": "x_angelkawaii_x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NOi4XaTRs4",
+              "end": 62,
+              "expanded_url": "https://x.com/x_angelkawaii_x/status/2129427108716072983/photo/1",
+              "media_key": "3_2126484770981109760",
+              "start": 39,
+              "url": "https://t.co/NOi4XaTRs4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129821783843099025",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126484770981109760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1936
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129427108716072983",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @x_angelkawaii_x: 🧬( ⁎ᵕᴗᵕ⁎ )🧬彡☆ミ☆彡☆ https://t.co/NOi4XaTRs4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126484770981109760"
+          ]
+        },
+        "author_id": "1313122922886643714",
+        "conversation_id": "2129427108716072983",
+        "created_at": "2026-12-06T04:06:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T05:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129427108716072983"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NOi4XaTRs4",
+              "end": 41,
+              "expanded_url": "https://x.com/x_angelkawaii_x/status/2129427108716072983/photo/1",
+              "media_key": "3_2126484770981109760",
+              "start": 18,
+              "url": "https://t.co/NOi4XaTRs4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129427108716072983",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126484770981109760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 470,
+          "impression_count": 110266,
+          "like_count": 12879,
+          "quote_count": 16,
+          "reply_count": 5,
+          "retweet_count": 1936
+        },
+        "reply_settings": "everyone",
+        "text": "🧬( ⁎ᵕᴗᵕ⁎ )🧬彡☆ミ☆彡☆ https://t.co/NOi4XaTRs4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129821783843099025",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1548,
+          "following_count": 265,
+          "like_count": 3845,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2277
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-05T14:24:53.000Z",
+        "description": "ほんとうは幸せを知っているのに 不幸なフリ辞められないね",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.com",
+                "end": 23,
+                "expanded_url": "https://angelkawaii.com/",
+                "start": 0,
+                "url": "https://t.co/vvQuMSgTJf"
+              }
+            ]
+          }
+        },
+        "id": "1313122922886643714",
+        "is_identity_verified": false,
+        "location": "キミのぱそこん",
+        "most_recent_tweet_id": "2129808371142267303",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2089188969435246918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1313122922886643714/1767944915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071122258123431936/Sz2KrF5P_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550172,
+          "following_count": 1,
+          "like_count": 43,
+          "listed_count": 1137,
+          "media_count": 930,
+          "tweet_count": 2121
+        },
+        "url": "https://t.co/vvQuMSgTJf",
+        "username": "x_angelkawaii_x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

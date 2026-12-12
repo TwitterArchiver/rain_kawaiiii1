@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2124516301599338925",
+    "created_at": "2026-11-23T06:25:43.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:25:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124751226965533023"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2046636878376673280",
+          "start": 0,
+          "username": "yuzuki_ame01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124751226965533023",
+    "in_reply_to_user_id": "2046636878376673280",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124516301599338925",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuzuki_ame01 不要吃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2124516279977660416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvMTOuaUAAfdIX.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2124516294565502976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvMUFEbIAA-45z.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2124516301599338925",
+        "created_at": "2026-11-23T06:25:43.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:25:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124751226965533023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2046636878376673280",
+              "start": 0,
+              "username": "yuzuki_ame01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124751226965533023",
+        "in_reply_to_user_id": "2046636878376673280",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124516301599338925",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuzuki_ame01 不要吃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124516279977660416",
+            "3_2124516294565502976"
+          ]
+        },
+        "author_id": "2046636878376673280",
+        "conversation_id": "2124516301599338925",
+        "created_at": "2026-11-22T14:52:12.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:52:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124516301599338925"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RtEOIOE7zD",
+              "end": 61,
+              "expanded_url": "https://x.com/yuzuki_ame01/status/2124516301599338925/photo/1",
+              "media_key": "3_2124516279977660416",
+              "start": 38,
+              "url": "https://t.co/RtEOIOE7zD"
+            },
+            {
+              "display_url": "pic.x.com/RtEOIOE7zD",
+              "end": 61,
+              "expanded_url": "https://x.com/yuzuki_ame01/status/2124516301599338925/photo/2",
+              "media_key": "3_2124516294565502976",
+              "start": 38,
+              "url": "https://t.co/RtEOIOE7zD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124516301599338925",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124516279977660416"
+          },
+          {
+            "media_key": "3_2124516294565502976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1988,
+          "like_count": 37,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人试过金パブ吗……我看不少樱花妹o……比白兔多了愈创甘油醚和扑热息痛。。 https://t.co/RtEOIOE7zD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2124751226965533023",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1422,
+          "following_count": 248,
+          "like_count": 3496,
+          "listed_count": 2,
+          "media_count": 144,
+          "tweet_count": 1906
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-21T17:08:06.000Z",
+        "description": "可以叫我yuzuki/柚希 你喜歡我我喜歡你\n不太建設賬號 基本都是自言自语 想和同類互fo呀……\n07/isfp/心病系/重焦/雙相/cptsd/💊/ed\n二次成分比較雜 主要是ボカロ/賽馬娘/音遊（移動端有的基本都玩 街機中二和mai）……",
+        "id": "2046636878376673280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124524269980037394",
+        "name": "Yuzuki_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046636878376673280/1777232579",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048488018802311169/odYfb0v9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 217,
+          "like_count": 315,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 144
+        },
+        "url": "",
+        "username": "yuzuki_ame01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

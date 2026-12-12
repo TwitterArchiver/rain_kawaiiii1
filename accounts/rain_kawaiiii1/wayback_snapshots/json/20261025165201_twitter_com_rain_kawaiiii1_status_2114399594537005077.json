@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2114399594537005077",
+    "created_at": "2026-10-25T16:52:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:52:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114399594537005077"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 105,
+          "start": 101,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 109,
+          "start": 106,
+          "tag": "门槛"
+        },
+        {
+          "end": 113,
+          "start": 110,
+          "tag": "纯绿"
+        },
+        {
+          "end": 118,
+          "start": 114,
+          "tag": "cos"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2043915964559835136",
+          "start": 3,
+          "username": "rain_kawaiiii1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/WLRHpeW",
+          "end": 139,
+          "start": 119,
+          "url": "https://t.co/WLRHpeW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114399594537005077",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114385102151233757",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rain_kawaiiii1: 可以助力这个可怜的女孩子吃饭吗\n🚪9.9 休学中宅家的时候全天在线 \n可以找我聊天会回复 但是投喂和情绪价值成正比哦\np2赞赏就有小涂鸦给你画\n口令赞赏码都可以\n#门槛妹 #门槛 #纯绿 #cos https://t.co/WLRHpeW…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114385058945703936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfOAjTaIAAe14s.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114385058966761472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfOAjYbcAA8aEd.jpg",
+        "width": 946
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2114385058933137408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfOAjQaYAAP6fw.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2114399594537005077",
+        "created_at": "2026-10-25T16:52:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:52:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114399594537005077"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 105,
+              "start": 101,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "门槛"
+            },
+            {
+              "end": 113,
+              "start": 110,
+              "tag": "纯绿"
+            },
+            {
+              "end": 118,
+              "start": 114,
+              "tag": "cos"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2043915964559835136",
+              "start": 3,
+              "username": "rain_kawaiiii1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/WLRHpeW",
+              "end": 139,
+              "start": 119,
+              "url": "https://t.co/WLRHpeW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114399594537005077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114385102151233757",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rain_kawaiiii1: 可以助力这个可怜的女孩子吃饭吗\n🚪9.9 休学中宅家的时候全天在线 \n可以找我聊天会回复 但是投喂和情绪价值成正比哦\np2赞赏就有小涂鸦给你画\n口令赞赏码都可以\n#门槛妹 #门槛 #纯绿 #cos https://t.co/WLRHpeW…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114385058945703936",
+            "3_2114385058966761472",
+            "3_2114385058933137408"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2114385102151233757",
+        "created_at": "2026-10-25T15:54:26.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:54:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114385102151233757"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 85,
+              "start": 81,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 89,
+              "start": 86,
+              "tag": "门槛"
+            },
+            {
+              "end": 93,
+              "start": 90,
+              "tag": "纯绿"
+            },
+            {
+              "end": 98,
+              "start": 94,
+              "tag": "cos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WLRHpeW4PR",
+              "end": 122,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114385102151233757/photo/1",
+              "media_key": "3_2114385058945703936",
+              "start": 99,
+              "url": "https://t.co/WLRHpeW4PR"
+            },
+            {
+              "display_url": "pic.x.com/WLRHpeW4PR",
+              "end": 122,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114385102151233757/photo/1",
+              "media_key": "3_2114385058966761472",
+              "start": 99,
+              "url": "https://t.co/WLRHpeW4PR"
+            },
+            {
+              "display_url": "pic.x.com/WLRHpeW4PR",
+              "end": 122,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114385102151233757/photo/1",
+              "media_key": "3_2114385058933137408",
+              "start": 99,
+              "url": "https://t.co/WLRHpeW4PR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114385102151233757",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114385058945703936"
+          },
+          {
+            "media_key": "3_2114385058966761472"
+          },
+          {
+            "media_key": "3_2114385058933137408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 520,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "可以助力这个可怜的女孩子吃饭吗\n🚪9.9 休学中宅家的时候全天在线 \n可以找我聊天会回复 但是投喂和情绪价值成正比哦\np2赞赏就有小涂鸦给你画\n口令赞赏码都可以\n#门槛妹 #门槛 #纯绿 #cos https://t.co/WLRHpeW4PR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2114399594537005077",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114263360636371400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1057,
+          "following_count": 204,
+          "like_count": 3082,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1573
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

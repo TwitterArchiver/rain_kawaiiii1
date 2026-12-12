@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2117602271399973019",
+    "created_at": "2026-11-03T12:58:19.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:58:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117602271399973019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1626242169181999106",
+          "start": 3,
+          "username": "deadstar_vino"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117602271399973019",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 775
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117174133238956146",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @deadstar_vino: 我已经分不清我现在该自慰还是自残还是自杀了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2117602271399973019",
+        "created_at": "2026-11-03T12:58:19.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117602271399973019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1626242169181999106",
+              "start": 3,
+              "username": "deadstar_vino"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117602271399973019",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 775
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117174133238956146",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @deadstar_vino: 我已经分不清我现在该自慰还是自残还是自杀了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1626242169181999106",
+        "conversation_id": "2117174133238956146",
+        "created_at": "2026-11-02T08:37:03.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T09:37:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117174133238956146"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117174133238956146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 39265,
+          "like_count": 2713,
+          "quote_count": 50,
+          "reply_count": 64,
+          "retweet_count": 775
+        },
+        "reply_settings": "everyone",
+        "text": "我已经分不清我现在该自慰还是自残还是自杀了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2117602271399973019",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1335,
+          "following_count": 228,
+          "like_count": 3269,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 1704
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T15:29:13.000Z",
+        "description": "上辈子： @DeadstarVino 此时此刻有多少人类在交配",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "DeadstarVino"
+              }
+            ]
+          }
+        },
+        "id": "1626242169181999106",
+        "is_identity_verified": false,
+        "location": "派出所",
+        "most_recent_tweet_id": "2117566190168219981",
+        "name": "周游",
+        "pinned_tweet_id": "1889556234132492542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626242169181999106/1774853167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1925893102398582784/Dxj4JB8E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 85,
+          "like_count": 801,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 1433
+        },
+        "url": "",
+        "username": "deadstar_vino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

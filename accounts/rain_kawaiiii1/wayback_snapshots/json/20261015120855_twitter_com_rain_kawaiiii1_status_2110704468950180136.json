@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2110663757336895996",
+    "created_at": "2026-10-15T12:08:55.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T13:08:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110704468950180136"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2079622802466869248",
+          "start": 0,
+          "username": "anno1234v"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110704468950180136",
+    "in_reply_to_user_id": "2079622802466869248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110704275731198157",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@anno1234v 对。真的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2110663757336895996",
+        "created_at": "2026-10-15T12:08:55.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:08:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110704468950180136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2079622802466869248",
+              "start": 0,
+              "username": "anno1234v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110704468950180136",
+        "in_reply_to_user_id": "2079622802466869248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110704275731198157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@anno1234v 对。真的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079622802466869248",
+        "conversation_id": "2110663757336895996",
+        "created_at": "2026-10-15T12:08:08.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:08:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110704275731198157"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2043915964559835136",
+              "start": 0,
+              "username": "rain_kawaiiii1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110704275731198157",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110663757336895996",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rain_kawaiiii1 确定"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊\n🚪8.8 仅好友位扩列纯乞讨\n已成年休学中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2110704468950180136",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2109119512293617669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 889,
+          "following_count": 195,
+          "like_count": 2801,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1387
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T17:43:14.000Z",
+        "description": "08︳168cm 46kg |辍学/社恐/精神病/od/自伤/情感漠视 随便发的推 交友🉑https://t.co/mqrh4oV2CO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anno1234v",
+                "end": 68,
+                "expanded_url": "https://ngl.link/anno1234v",
+                "start": 45,
+                "url": "https://t.co/mqrh4oV2CO"
+              }
+            ]
+          }
+        },
+        "id": "2079622802466869248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110704275731198157",
+        "name": "灰沉沉尘",
+        "pinned_tweet_id": "2095186650963788245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079622802466869248/1786156246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105549125223682048/hP2VBgxM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 37,
+          "like_count": 284,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 297
+        },
+        "url": "",
+        "username": "anno1234v",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

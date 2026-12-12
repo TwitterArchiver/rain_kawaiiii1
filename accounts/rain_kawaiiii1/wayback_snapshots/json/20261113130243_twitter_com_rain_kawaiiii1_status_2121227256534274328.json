@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120870465233395712"
+      ],
+      "media_source_tweet_id": [
+        "2120879144687013938"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2121227256534274328",
+    "created_at": "2026-11-13T13:02:43.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:02:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121227256534274328"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2076929845318336512",
+          "start": 3,
+          "username": "2rt85"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EPJ5Z5k1Xv",
+          "end": 39,
+          "expanded_url": "https://x.com/2rt85/status/2120879144687013938/photo/1",
+          "media_key": "3_2120870465233395712",
+          "start": 16,
+          "url": "https://t.co/EPJ5Z5k1Xv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121227256534274328",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120870465233395712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2355
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120879144687013938",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @2rt85: らくがき https://t.co/EPJ5Z5k1Xv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120870465233395712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7Yc4baoAAqMcW.jpg",
+        "width": 1965
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120870465233395712"
+          ],
+          "media_source_tweet_id": [
+            "2120879144687013938"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2121227256534274328",
+        "created_at": "2026-11-13T13:02:43.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121227256534274328"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2076929845318336512",
+              "start": 3,
+              "username": "2rt85"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EPJ5Z5k1Xv",
+              "end": 39,
+              "expanded_url": "https://x.com/2rt85/status/2120879144687013938/photo/1",
+              "media_key": "3_2120870465233395712",
+              "start": 16,
+              "url": "https://t.co/EPJ5Z5k1Xv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121227256534274328",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120870465233395712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2355
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120879144687013938",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @2rt85: らくがき https://t.co/EPJ5Z5k1Xv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120870465233395712"
+          ]
+        },
+        "author_id": "2076929845318336512",
+        "conversation_id": "2120879144687013938",
+        "created_at": "2026-11-12T13:59:26.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:59:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120879144687013938"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EPJ5Z5k1Xv",
+              "end": 28,
+              "expanded_url": "https://x.com/2rt85/status/2120879144687013938/photo/1",
+              "media_key": "3_2120870465233395712",
+              "start": 5,
+              "url": "https://t.co/EPJ5Z5k1Xv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120879144687013938",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120870465233395712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1017,
+          "impression_count": 71837,
+          "like_count": 14620,
+          "quote_count": 28,
+          "reply_count": 7,
+          "retweet_count": 2355
+        },
+        "reply_settings": "everyone",
+        "text": "らくがき https://t.co/EPJ5Z5k1Xv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2121227256534274328",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1404,
+          "following_count": 243,
+          "like_count": 3380,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 1797
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T07:22:07.000Z",
+        "description": "神聖かまってちゃん/その他\n新参者です、よろしくおねがいします！神聖かまってちゃん好きな人Fします(無言フォロー失礼いたします)",
+        "id": "2076929845318336512",
+        "is_identity_verified": false,
+        "location": "20↓",
+        "most_recent_tweet_id": "2121138173120336052",
+        "name": "先生の次回作にご期待ください！",
+        "pinned_tweet_id": "2115936582477951309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076929845318336512/1793229511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119034174434848768/INBk7czA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236,
+          "following_count": 36,
+          "like_count": 359,
+          "listed_count": 1,
+          "media_count": 13,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "2rt85",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114263026165772288",
+        "3_2114263026199388160",
+        "3_2114263026199318529",
+        "3_2114263026258018304"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2114263047510589607",
+    "created_at": "2026-10-25T07:49:26.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:49:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114263047510589607"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rkFzWPibIf",
+          "end": 120,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+          "media_key": "3_2114263026165772288",
+          "start": 97,
+          "url": "https://t.co/rkFzWPibIf"
+        },
+        {
+          "display_url": "pic.x.com/rkFzWPibIf",
+          "end": 120,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+          "media_key": "3_2114263026199388160",
+          "start": 97,
+          "url": "https://t.co/rkFzWPibIf"
+        },
+        {
+          "display_url": "pic.x.com/rkFzWPibIf",
+          "end": 120,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+          "media_key": "3_2114263026199318529",
+          "start": 97,
+          "url": "https://t.co/rkFzWPibIf"
+        },
+        {
+          "display_url": "pic.x.com/rkFzWPibIf",
+          "end": 120,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+          "media_key": "3_2114263026258018304",
+          "start": 97,
+          "url": "https://t.co/rkFzWPibIf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114263047510589607",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114263026165772288"
+      },
+      {
+        "media_key": "3_2114263026199388160"
+      },
+      {
+        "media_key": "3_2114263026199318529"
+      },
+      {
+        "media_key": "3_2114263026258018304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🚪9.9开放朋友圈 发消息会回哦！\n会画画唱歌\np3原相机后置\n投喂越多情绪价值越高\n经常发互动条 入个门留着当电子宠物也不亏的🥺\n互转直接转帖就好我会转回去的\n同类互关大欢迎\n🔪🩸💊内容分组 https://t.co/rkFzWPibIf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114263026165772288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdfBTxacAAs-LR.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114263026199388160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdfBT5bYAA28aO.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114263026199318529",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdfBT5aUAEHPh_.jpg",
+        "width": 1614
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114263026258018304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdfBUHaAAA2e4p.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114263026165772288",
+            "3_2114263026199388160",
+            "3_2114263026199318529",
+            "3_2114263026258018304"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2114263047510589607",
+        "created_at": "2026-10-25T07:49:26.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:49:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114263047510589607"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rkFzWPibIf",
+              "end": 120,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+              "media_key": "3_2114263026165772288",
+              "start": 97,
+              "url": "https://t.co/rkFzWPibIf"
+            },
+            {
+              "display_url": "pic.x.com/rkFzWPibIf",
+              "end": 120,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+              "media_key": "3_2114263026199388160",
+              "start": 97,
+              "url": "https://t.co/rkFzWPibIf"
+            },
+            {
+              "display_url": "pic.x.com/rkFzWPibIf",
+              "end": 120,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+              "media_key": "3_2114263026199318529",
+              "start": 97,
+              "url": "https://t.co/rkFzWPibIf"
+            },
+            {
+              "display_url": "pic.x.com/rkFzWPibIf",
+              "end": 120,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2114263047510589607/photo/1",
+              "media_key": "3_2114263026258018304",
+              "start": 97,
+              "url": "https://t.co/rkFzWPibIf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114263047510589607",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114263026165772288"
+          },
+          {
+            "media_key": "3_2114263026199388160"
+          },
+          {
+            "media_key": "3_2114263026199318529"
+          },
+          {
+            "media_key": "3_2114263026258018304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🚪9.9开放朋友圈 发消息会回哦！\n会画画唱歌\np3原相机后置\n投喂越多情绪价值越高\n经常发互动条 入个门留着当电子宠物也不亏的🥺\n互转直接转帖就好我会转回去的\n同类互关大欢迎\n🔪🩸💊内容分组 https://t.co/rkFzWPibIf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2114263047510589607",
+        "name": "tong_u._.u_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1026,
+          "following_count": 199,
+          "like_count": 3063,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 1555
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

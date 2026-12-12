@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125993141522317313"
+      ],
+      "media_source_tweet_id": [
+        "2125993168294559846"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126493592311238972",
+    "created_at": "2026-11-28T01:49:15.000Z",
+    "display_text_range": [
+      0,
+      147
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T02:49:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126493592311238972"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2071867601572282368",
+          "start": 3,
+          "username": "TomuraXi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/W9JfacGbxC",
+          "end": 147,
+          "expanded_url": "https://x.com/TomuraXi/status/2125993168294559846/photo/1",
+          "media_key": "3_2125993141522317313",
+          "start": 124,
+          "url": "https://t.co/W9JfacGbxC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126493592311238972",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125993141522317313"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125993168294559846",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TomuraXi: 我是熙儿 05年\n一个舟批 最近在孝火影\n🚪88聊天更新照片游戏陪玩 230接cos委托 cos拍摄 388 一个月女友 可以出门玩四次亲脸脸牵手手 线上我也是你的女朋友(っˊ⸝⸝&gt;ㅅ&lt;)ω&lt;ˋ⸝⸝) https://t.co/W9JfacGbxC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125993141522317313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYELf4tawAEDkC4.jpg",
+        "width": 1164
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125993141476139008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYELf4iaIAAXR45.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125993141534965760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYELf4wbwAAcNFv.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125993141522317313"
+          ],
+          "media_source_tweet_id": [
+            "2125993168294559846"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126493592311238972",
+        "created_at": "2026-11-28T01:49:15.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T02:49:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126493592311238972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071867601572282368",
+              "start": 3,
+              "username": "TomuraXi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/W9JfacGbxC",
+              "end": 147,
+              "expanded_url": "https://x.com/TomuraXi/status/2125993168294559846/photo/1",
+              "media_key": "3_2125993141522317313",
+              "start": 124,
+              "url": "https://t.co/W9JfacGbxC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126493592311238972",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125993141522317313"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125993168294559846",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TomuraXi: 我是熙儿 05年\n一个舟批 最近在孝火影\n🚪88聊天更新照片游戏陪玩 230接cos委托 cos拍摄 388 一个月女友 可以出门玩四次亲脸脸牵手手 线上我也是你的女朋友(っˊ⸝⸝&gt;ㅅ&lt;)ω&lt;ˋ⸝⸝) https://t.co/W9JfacGbxC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125993141522317313",
+            "3_2125993141476139008",
+            "3_2125993141534965760"
+          ]
+        },
+        "author_id": "2071867601572282368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125993168294559846",
+        "created_at": "2026-11-26T16:40:45.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:40:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125993168294559846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W9JfacGbxC",
+              "end": 133,
+              "expanded_url": "https://x.com/TomuraXi/status/2125993168294559846/photo/1",
+              "media_key": "3_2125993141522317313",
+              "start": 110,
+              "url": "https://t.co/W9JfacGbxC"
+            },
+            {
+              "display_url": "pic.x.com/W9JfacGbxC",
+              "end": 133,
+              "expanded_url": "https://x.com/TomuraXi/status/2125993168294559846/photo/2",
+              "media_key": "3_2125993141476139008",
+              "start": 110,
+              "url": "https://t.co/W9JfacGbxC"
+            },
+            {
+              "display_url": "pic.x.com/W9JfacGbxC",
+              "end": 133,
+              "expanded_url": "https://x.com/TomuraXi/status/2125993168294559846/photo/3",
+              "media_key": "3_2125993141534965760",
+              "start": 110,
+              "url": "https://t.co/W9JfacGbxC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125993168294559846",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125993141522317313"
+          },
+          {
+            "media_key": "3_2125993141476139008"
+          },
+          {
+            "media_key": "3_2125993141534965760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1488,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我是熙儿 05年\n一个舟批 最近在孝火影\n🚪88聊天更新照片游戏陪玩 230接cos委托 cos拍摄 388 一个月女友 可以出门玩四次亲脸脸牵手手 线上我也是你的女朋友(っˊ⸝⸝&gt;ㅅ&lt;)ω&lt;ˋ⸝⸝) https://t.co/W9JfacGbxC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2126493592311238972",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1476,
+          "following_count": 255,
+          "like_count": 3579,
+          "listed_count": 3,
+          "media_count": 154,
+          "tweet_count": 2054
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T08:05:32.000Z",
+        "description": "家里有四只小猫 时不时分享自己的生活\n生日5.5 重庆\n认识我请过🚪52/200\n我有抖音号 不是盗图的可以抖音回私信",
+        "id": "2071867601572282368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126333145171820839",
+        "name": "熙熙熙熙小宝宝",
+        "pinned_tweet_id": "2125993168294559846",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071867601572282368/1787823527",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121916319784415233/21Cpi8RT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 970,
+          "following_count": 90,
+          "like_count": 46,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 328
+        },
+        "url": "",
+        "username": "TomuraXi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

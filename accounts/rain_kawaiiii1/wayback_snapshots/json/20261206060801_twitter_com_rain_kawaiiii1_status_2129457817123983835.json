@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129372332544389183",
+    "created_at": "2026-12-06T06:08:01.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T07:08:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129457817123983835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113592456377958400",
+          "start": 0,
+          "username": "Amechan1alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129457817123983835",
+    "in_reply_to_user_id": "2113592456377958400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129372332544389183",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amechan1alter 喜欢和你们玩🥹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129372332544389183",
+        "created_at": "2026-12-06T06:08:01.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:08:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129457817123983835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113592456377958400",
+              "start": 0,
+              "username": "Amechan1alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129457817123983835",
+        "in_reply_to_user_id": "2113592456377958400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129372332544389183",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amechan1alter 喜欢和你们玩🥹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113592456377958400",
+        "conversation_id": "2129372332544389183",
+        "created_at": "2026-12-06T00:28:20.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T01:28:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129372332544389183"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129372332544389183",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 519,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操太牛逼了有一堆根本没见过面的精神病餐券妹oder跨出消肿逼v区狗地雷妹大毒枭愿意跟我玩\n永远爱你们..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129457817123983835",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1511,
+          "following_count": 254,
+          "like_count": 3797,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2247
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T11:28:06.000Z",
+        "description": "早以逝去之人，早已宽恕之罪\n互关寻回\n最大属性毒虫药蛆致幻鬼，随便搞搞...\n顺女\n杂食什么都搞；gl=gb=bl=bg一视同仁  偏爱人外虫子电视机等...\n脑叶公司ba | 绫主 | 黑红紫绿巧莲 | 言切 | all雷古\no割双修 | 友全部LGBTQA+\n雷：ai 生图创作等还有一切过激",
+        "id": "2113592456377958400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129457380442411411",
+        "name": "雨鈴3.0",
+        "pinned_tweet_id": "2120447468936868346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113592456377958400/1794389466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120449220042006528/KZuH2akJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 386,
+          "following_count": 316,
+          "like_count": 5789,
+          "listed_count": 2,
+          "media_count": 61,
+          "tweet_count": 1053
+        },
+        "url": "",
+        "username": "Amechan1alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120294607716339712"
+      ],
+      "media_source_tweet_id": [
+        "2120294613261144453"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2120440887394308436",
+    "created_at": "2026-11-11T08:57:58.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T09:57:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120440887394308436"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 17,
+          "tag": "SKC美術部"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1610311627521548289",
+          "start": 3,
+          "username": "you_0_miman"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5MHtbXXncn",
+          "end": 48,
+          "expanded_url": "https://x.com/you_0_miman/status/2120294613261144453/photo/1",
+          "media_key": "3_2120294607716339712",
+          "start": 25,
+          "url": "https://t.co/5MHtbXXncn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120440887394308436",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2120294607716339712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 297
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120294613261144453",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @you_0_miman: #SKC美術部 https://t.co/5MHtbXXncn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2120294607716339712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzMtkAb0AAgnye.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120294607716339712"
+          ],
+          "media_source_tweet_id": [
+            "2120294613261144453"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2120440887394308436",
+        "created_at": "2026-11-11T08:57:58.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T09:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120440887394308436"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 17,
+              "tag": "SKC美術部"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1610311627521548289",
+              "start": 3,
+              "username": "you_0_miman"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5MHtbXXncn",
+              "end": 48,
+              "expanded_url": "https://x.com/you_0_miman/status/2120294613261144453/photo/1",
+              "media_key": "3_2120294607716339712",
+              "start": 25,
+              "url": "https://t.co/5MHtbXXncn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120440887394308436",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120294607716339712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 297
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120294613261144453",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @you_0_miman: #SKC美術部 https://t.co/5MHtbXXncn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120294607716339712"
+          ]
+        },
+        "author_id": "1610311627521548289",
+        "conversation_id": "2120294613261144453",
+        "created_at": "2026-11-10T23:16:43.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T00:16:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120294613261144453"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "SKC美術部"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5MHtbXXncn",
+              "end": 31,
+              "expanded_url": "https://x.com/you_0_miman/status/2120294613261144453/photo/1",
+              "media_key": "3_2120294607716339712",
+              "start": 8,
+              "url": "https://t.co/5MHtbXXncn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120294613261144453",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120294607716339712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 151,
+          "impression_count": 11320,
+          "like_count": 1694,
+          "quote_count": 4,
+          "reply_count": 1,
+          "retweet_count": 297
+        },
+        "reply_settings": "everyone",
+        "text": "#SKC美術部 https://t.co/5MHtbXXncn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2120440887394308436",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1372,
+          "following_count": 236,
+          "like_count": 3358,
+          "listed_count": 1,
+          "media_count": 131,
+          "tweet_count": 1785
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-03T16:26:42.000Z",
+        "description": "依頼dmにください おしりんだよー https://t.co/jKPdcykoNL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/61512633",
+                "end": 41,
+                "expanded_url": "https://www.pixiv.net/users/61512633",
+                "start": 18,
+                "url": "https://t.co/jKPdcykoNL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/you_0_miman?md…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/you_0_miman?mdxt=MWVpbTFpMm9wazVhNg%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/88noCWX3Jk"
+              }
+            ]
+          }
+        },
+        "id": "1610311627521548289",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120417816033775926",
+        "name": "mejiiico",
+        "pinned_tweet_id": "2117250671280046199",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1610311627521548289/1771439988",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1974855473166995457/C0qHE16L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2172,
+          "following_count": 652,
+          "like_count": 53239,
+          "listed_count": 16,
+          "media_count": 174,
+          "tweet_count": 8191
+        },
+        "url": "https://t.co/88noCWX3Jk",
+        "username": "you_0_miman",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2112423418528420212",
+    "created_at": "2026-10-20T06:04:04.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T07:04:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112424592086294532"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2112424592086294532",
+    "in_reply_to_user_id": "2043915964559835136",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112423418528420212",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还有那种骗子拉人的拉一个人就结钱的 我没做 更离谱的是什么qq会议视频两个设备对着打电话一个小时200那种的有点太危险了没敢 到现在我都不知道他们在干什么"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2112423418528420212",
+        "created_at": "2026-10-20T06:04:04.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T07:04:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112424592086294532"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112424592086294532",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112423418528420212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有那种骗子拉人的拉一个人就结钱的 我没做 更离谱的是什么qq会议视频两个设备对着打电话一个小时200那种的有点太危险了没敢 到现在我都不知道他们在干什么"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2112423418528420212",
+        "created_at": "2026-10-20T05:59:24.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T06:59:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112423418528420212"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112423418528420212",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "其实我之前还注销过一个微信号 我当时缺钱就干游戏账号倒卖 光遇代跑送心跑蜡烛什么的 。。还有社交平台捡漏高粉丝账号再高价卖掉 导致列表一堆广告，还有中介什么的 太乱了就注销了 当水军也做过在小红书发一条评论好像是（0.5r 大概？有点忘了）但是那个人后来一直不给我结钱 我还封了好几个账号 注销也不让"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实我之前还注销过一个微信号 我当时缺钱就干游戏账号倒卖 光遇代跑送心跑蜡烛什么的 。。还有社交平台捡漏高粉丝账号再高价卖掉 导致列表一堆广告，还有中介什么的 太乱了就注销了 当水军也做过在小红书发一条评论好像是（0.5r 大概？有点忘了）但是那个人后来一直不给我结钱 我还封了好几个账号"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2112424592086294532",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2111304849631609047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1014,
+          "following_count": 194,
+          "like_count": 2937,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1479
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

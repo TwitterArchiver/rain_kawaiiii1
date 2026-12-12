@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129492587329499136"
+      ],
+      "media_source_tweet_id": [
+        "2129493601520582757"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129825911440884165",
+    "created_at": "2026-12-07T06:30:42.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:30:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129825911440884165"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2047283749809999872",
+          "start": 3,
+          "username": "TedRef46750"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7E6nEf4Xtk",
+          "end": 56,
+          "expanded_url": "https://x.com/TedRef46750/status/2129493601520582757/video/1",
+          "media_key": "13_2129492587329499136",
+          "start": 33,
+          "url": "https://t.co/7E6nEf4Xtk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129825911440884165",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2129492587329499136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2458
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129493601520582757",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TedRef46750: 这种视频只能刷到 你搜都搜不到 https://t.co/7E6nEf4Xtk"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 83384,
+        "height": 2622,
+        "media_key": "13_2129492587329499136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129492587329499136/img/ZA1LwucY5bM9HwTB.jpg",
+        "public_metrics": {
+          "view_count": 628511
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129492587329499136/vid/avc1/720x1564/VIV0Z2pirBtrgs4E.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129492587329499136/vid/avc1/320x694/8F2E4F5btepPcO8X.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129492587329499136/pl/p2YDQCOzuaNj3Z9o.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129492587329499136/vid/avc1/1206x2622/Lk0qCrlXRnX0_0xZ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129492587329499136/vid/avc1/480x1042/oRlzMDv7Zm-13t2C.mp4"
+          }
+        ],
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129492587329499136"
+          ],
+          "media_source_tweet_id": [
+            "2129493601520582757"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129825911440884165",
+        "created_at": "2026-12-07T06:30:42.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:30:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129825911440884165"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2047283749809999872",
+              "start": 3,
+              "username": "TedRef46750"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7E6nEf4Xtk",
+              "end": 56,
+              "expanded_url": "https://x.com/TedRef46750/status/2129493601520582757/video/1",
+              "media_key": "13_2129492587329499136",
+              "start": 33,
+              "url": "https://t.co/7E6nEf4Xtk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129825911440884165",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129492587329499136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2458
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129493601520582757",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TedRef46750: 这种视频只能刷到 你搜都搜不到 https://t.co/7E6nEf4Xtk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129492587329499136"
+          ]
+        },
+        "author_id": "2047283749809999872",
+        "conversation_id": "2129493601520582757",
+        "created_at": "2026-12-06T08:30:13.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:30:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129493601520582757"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7E6nEf4Xtk",
+              "end": 39,
+              "expanded_url": "https://x.com/TedRef46750/status/2129493601520582757/video/1",
+              "media_key": "13_2129492587329499136",
+              "start": 16,
+              "url": "https://t.co/7E6nEf4Xtk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129493601520582757",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129492587329499136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4249,
+          "impression_count": 1340491,
+          "like_count": 27602,
+          "quote_count": 126,
+          "reply_count": 378,
+          "retweet_count": 2458
+        },
+        "reply_settings": "everyone",
+        "text": "这种视频只能刷到 你搜都搜不到 https://t.co/7E6nEf4Xtk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129825911440884165",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 267,
+          "like_count": 3866,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2294
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T11:58:46.000Z",
+        "description": "自媒体创作者\n探索AI潜能，分享知识、工具\nai代充🔗https://t.co/H8QOlgxE92",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "16688.com.cn/shop/S808524",
+                "end": 50,
+                "expanded_url": "http://16688.com.cn/shop/S808524",
+                "start": 27,
+                "url": "https://t.co/H8QOlgxE92"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "16688.com.cn/shop/S808524",
+                "end": 23,
+                "expanded_url": "http://16688.com.cn/shop/S808524",
+                "start": 0,
+                "url": "https://t.co/H8QOlgxE92"
+              }
+            ]
+          }
+        },
+        "id": "2047283749809999872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129795655313064005",
+        "name": "星核零度",
+        "pinned_tweet_id": "2121793140420206839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047283749809999872/1795852679",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097486784267538432/nTGW459J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4706,
+          "following_count": 3251,
+          "like_count": 258,
+          "listed_count": 3,
+          "media_count": 171,
+          "tweet_count": 374
+        },
+        "url": "https://t.co/H8QOlgxE92",
+        "username": "TedRef46750",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

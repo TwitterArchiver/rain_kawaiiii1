@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116834848270876672"
+      ],
+      "media_source_tweet_id": [
+        "2116834852670685364"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2117178489875107935",
+    "created_at": "2026-11-02T08:54:21.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T09:54:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117178489875107935"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 14,
+          "tag": "maimai_art"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1551499348542128128",
+          "start": 3,
+          "username": "227_g3ki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/g7z4LTDvQO",
+          "end": 57,
+          "expanded_url": "https://x.com/227_g3ki/status/2116834852670685364/photo/1",
+          "media_key": "3_2116834848270876672",
+          "start": 34,
+          "url": "https://t.co/g7z4LTDvQO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117178489875107935",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2116834848270876672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116834852670685364",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @227_g3ki: #maimai_art\nしゃまみるく🥛 https://t.co/g7z4LTDvQO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1399,
+        "media_key": "3_2116834848270876672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCCFDtagAAR-bw.jpg",
+        "width": 1498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116834848270876672"
+          ],
+          "media_source_tweet_id": [
+            "2116834852670685364"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2117178489875107935",
+        "created_at": "2026-11-02T08:54:21.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T09:54:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117178489875107935"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 14,
+              "tag": "maimai_art"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1551499348542128128",
+              "start": 3,
+              "username": "227_g3ki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g7z4LTDvQO",
+              "end": 57,
+              "expanded_url": "https://x.com/227_g3ki/status/2116834852670685364/photo/1",
+              "media_key": "3_2116834848270876672",
+              "start": 34,
+              "url": "https://t.co/g7z4LTDvQO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117178489875107935",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116834848270876672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116834852670685364",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @227_g3ki: #maimai_art\nしゃまみるく🥛 https://t.co/g7z4LTDvQO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116834848270876672"
+          ]
+        },
+        "author_id": "1551499348542128128",
+        "conversation_id": "2116834852670685364",
+        "created_at": "2026-11-01T10:08:52.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116834852670685364"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "maimai_art"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/g7z4LTDvQO",
+              "end": 43,
+              "expanded_url": "https://x.com/227_g3ki/status/2116834852670685364/photo/1",
+              "media_key": "3_2116834848270876672",
+              "start": 20,
+              "url": "https://t.co/g7z4LTDvQO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116834852670685364",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116834848270876672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 5256,
+          "like_count": 624,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "#maimai_art\nしゃまみるく🥛 https://t.co/g7z4LTDvQO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2117178489875107935",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1271,
+          "following_count": 223,
+          "like_count": 3215,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 1648
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-25T09:27:48.000Z",
+        "description": "ヘッダーを参照。",
+        "id": "1551499348542128128",
+        "is_identity_verified": false,
+        "location": "うにもまいも下手！",
+        "most_recent_tweet_id": "2116834852670685364",
+        "name": "ぴゑん",
+        "pinned_tweet_id": "1789619133644263729",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1551499348542128128/1743510106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1698283847333646336/yg7VGxJ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 44,
+          "like_count": 4596,
+          "listed_count": 1,
+          "media_count": 292,
+          "tweet_count": 3058
+        },
+        "url": "",
+        "username": "227_g3ki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

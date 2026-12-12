@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127682129106760027",
+    "created_at": "2026-12-01T10:40:54.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T11:40:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127714550481084514"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2105393916111687680",
+          "start": 0,
+          "username": "X_X_soow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127714550481084514",
+    "in_reply_to_user_id": "2105393916111687680",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127714353654935752",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@X_X_soow 😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127682129106760027",
+        "created_at": "2026-12-01T10:40:54.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:40:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127714550481084514"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2105393916111687680",
+              "start": 0,
+              "username": "X_X_soow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127714550481084514",
+        "in_reply_to_user_id": "2105393916111687680",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127714353654935752",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@X_X_soow 😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105393916111687680",
+        "conversation_id": "2127682129106760027",
+        "created_at": "2026-12-01T10:40:07.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:40:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127714353654935752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2043915964559835136",
+              "start": 0,
+              "username": "rain_kawaiiii1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127714353654935752",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127682129106760027",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rain_kawaiiii1 笨蛋吧！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127714550481084514",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1480,
+          "following_count": 258,
+          "like_count": 3641,
+          "listed_count": 3,
+          "media_count": 160,
+          "tweet_count": 2120
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T20:27:41.000Z",
+        "description": "https://t.co/zyOVOjdNBs\nip上海\n生产日期：08年11月\n小学生的痛苦之地：@xxspainful\n可以叫我小学生？千层面也可以\n还是更喜欢小学生吧。。。。\n最喜欢的酒是Suntory -196柠檬味\n哦我很喜欢喷3和怪物猎人\n可以来过我家猫的门",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 50,
+                "username": "xxspainful"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+o1y5aa_Fbg45N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+o1y5aa_Fbg45NDY1",
+                "start": 0,
+                "url": "https://t.co/zyOVOjdNBs"
+              }
+            ]
+          }
+        },
+        "id": "2105393916111687680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127714353654935752",
+        "name": "suntory-196°柠檬味小学生",
+        "pinned_tweet_id": "2122322522905407523",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105393916111687680/1794109601",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119275305177391104/Sxhmpf46_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138,
+          "following_count": 371,
+          "like_count": 472,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 713
+        },
+        "url": "",
+        "username": "X_X_soow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

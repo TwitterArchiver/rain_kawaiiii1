@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2128766506721005760",
+    "created_at": "2026-12-04T08:21:00.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T09:21:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128766506721005760"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/reinai_2/statu…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/reinai_2/status/2128528471869825356",
+          "start": 25,
+          "url": "https://t.co/yGUxLRjXXP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128766506721005760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128528471869825356",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大家不要吸毒，也不要再od了，这些犯法 是不对的 https://t.co/yGUxLRjXXP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2128766506721005760",
+        "created_at": "2026-12-04T08:21:00.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T09:21:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128766506721005760"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/reinai_2/statu…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/reinai_2/status/2128528471869825356",
+              "start": 25,
+              "url": "https://t.co/yGUxLRjXXP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128766506721005760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128528471869825356",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大家不要吸毒，也不要再od了，这些犯法 是不对的 https://t.co/yGUxLRjXXP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1787489070383521792",
+        "conversation_id": "2128528471869825356",
+        "created_at": "2026-12-03T16:35:08.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:35:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128528471869825356"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YamiioooOO/sta…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/YamiioooOO/status/2128483250884808704",
+              "start": 25,
+              "url": "https://t.co/KoVjqzLapp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128528471869825356",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3557,
+          "like_count": 32,
+          "quote_count": 15,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128483250884808704",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大家不要吸毒，也不要再od了，这些犯法 是不对的 https://t.co/KoVjqzLapp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2128766506721005760",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1484,
+          "following_count": 251,
+          "like_count": 3731,
+          "listed_count": 3,
+          "media_count": 163,
+          "tweet_count": 2201
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-06T14:26:48.000Z",
+        "description": "備用號@Reinai_3\n前世@Reinai_\n2011｜💊🩸｜生理女｜泛\n查成分回fo回私信 黃推別找我\n不聊騷不賣福不約\n直fo就是喜歡你呀！\n.\n聽團重度依賴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 3,
+                "username": "Reinai_3"
+              },
+              {
+                "end": 23,
+                "start": 15,
+                "username": "Reinai_"
+              }
+            ]
+          }
+        },
+        "id": "1787489070383521792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128644992923283500",
+        "name": "魚2.0",
+        "pinned_tweet_id": "2108229593429918145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1787489070383521792/1795806196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108227356284600320/7w6ciqAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 789,
+          "following_count": 718,
+          "like_count": 4712,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 842
+        },
+        "url": "",
+        "username": "Reinai_2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109988040785502209"
+      ],
+      "media_source_tweet_id": [
+        "2109988079834448144"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2110217177815228778",
+    "created_at": "2026-10-14T03:52:35.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T04:52:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110217177815228778"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2103458884392562688",
+          "start": 3,
+          "username": "KawaiiQwQsama"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dyftofp0X2",
+          "end": 68,
+          "expanded_url": "https://x.com/KawaiiQwQsama/status/2109988079834448144/photo/1",
+          "media_key": "3_2109988040785502209",
+          "start": 45,
+          "url": "https://t.co/dyftofp0X2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110217177815228778",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109988040785502209"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109988079834448144",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KawaiiQwQsama: 身为极品抖S四爱地雷妹皮下竟然长这样…..好失望😞 https://t.co/dyftofp0X2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1433,
+        "media_key": "3_2109988040785502209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUgu8aNXoAEr6X-.jpg",
+        "width": 1117
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109988040785502209"
+          ],
+          "media_source_tweet_id": [
+            "2109988079834448144"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2110217177815228778",
+        "created_at": "2026-10-14T03:52:35.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:52:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110217177815228778"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2103458884392562688",
+              "start": 3,
+              "username": "KawaiiQwQsama"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dyftofp0X2",
+              "end": 68,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2109988079834448144/photo/1",
+              "media_key": "3_2109988040785502209",
+              "start": 45,
+              "url": "https://t.co/dyftofp0X2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110217177815228778",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109988040785502209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109988079834448144",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KawaiiQwQsama: 身为极品抖S四爱地雷妹皮下竟然长这样…..好失望😞 https://t.co/dyftofp0X2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109988040785502209"
+          ]
+        },
+        "author_id": "2103458884392562688",
+        "conversation_id": "2109988079834448144",
+        "created_at": "2026-10-13T12:42:14.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:42:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109988079834448144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dyftofp0X2",
+              "end": 49,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2109988079834448144/photo/1",
+              "media_key": "3_2109988040785502209",
+              "start": 26,
+              "url": "https://t.co/dyftofp0X2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109988079834448144",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109988040785502209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1577,
+          "like_count": 22,
+          "quote_count": 10,
+          "reply_count": 10,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "身为极品抖S四爱地雷妹皮下竟然长这样…..好失望😞 https://t.co/dyftofp0X2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊\n🚪8.8 仅好友位扩列纯乞讨\n已成年休学中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2110217177815228778",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2109119512293617669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 196,
+          "like_count": 2743,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1347
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T12:19:28.000Z",
+        "description": "地雷系女子 有🚪88口令直接发or赞赏 原号8kfo\n 出原味袜orCOS服 闲置鞋 \n 四爱女S 状态之下可收锁奴 atm奴 刑奴…..各种\n私信已读不回磨磨唧唧会毕业",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KawaiiYukari",
+                "end": 23,
+                "expanded_url": "https://t.me/KawaiiYukari",
+                "start": 0,
+                "url": "https://t.co/Eju3QGUTq4"
+              }
+            ]
+          }
+        },
+        "id": "2103458884392562688",
+        "is_identity_verified": false,
+        "location": "距离你1.3k m",
+        "most_recent_tweet_id": "2110184447505043564",
+        "name": "牧濑由香里",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103458884392562688/1790338889",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459623990968321/rFq9GP7c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 49,
+          "like_count": 921,
+          "listed_count": 2,
+          "media_count": 41,
+          "tweet_count": 314
+        },
+        "url": "https://t.co/Eju3QGUTq4",
+        "username": "KawaiiQwQsama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

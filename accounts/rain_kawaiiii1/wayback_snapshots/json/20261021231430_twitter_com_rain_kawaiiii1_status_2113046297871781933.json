@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2113046297871781933",
+    "created_at": "2026-10-21T23:14:30.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T00:14:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113046297871781933"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/synthesizercha…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/synthesizerchan/status/2112461318766882875",
+          "start": 7,
+          "url": "https://t.co/s90GNwAzOK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113046297871781933",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112461318766882875",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个我真想要 https://t.co/s90GNwAzOK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2480,
+        "media_key": "3_2112411569502265345",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDLIWOboAEdxRQ.jpg",
+        "width": 3508
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2113046297871781933",
+        "created_at": "2026-10-21T23:14:30.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T00:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113046297871781933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/synthesizercha…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/synthesizerchan/status/2112461318766882875",
+              "start": 7,
+              "url": "https://t.co/s90GNwAzOK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113046297871781933",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112461318766882875",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个我真想要 https://t.co/s90GNwAzOK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112411569502265345"
+          ]
+        },
+        "author_id": "1967855920198848520",
+        "conversation_id": "2112461318766882875",
+        "created_at": "2026-10-20T08:30:00.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T09:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112461318766882875"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 156,
+              "start": 147,
+              "tag": "M3秋20206"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zMKRVwemw1",
+              "end": 180,
+              "expanded_url": "https://x.com/Synthesizerchan/status/2112461318766882875/photo/1",
+              "media_key": "3_2112411569502265345",
+              "start": 157,
+              "url": "https://t.co/zMKRVwemw1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112461318766882875",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112411569502265345"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 112,
+          "impression_count": 14705,
+          "like_count": 312,
+          "quote_count": 8,
+          "reply_count": 1,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "【M3イベント情報】\n\n①サイン会\n当日EP購入してくれた人に私がサインするよ。\n13時～14時にブースに来てね。\n\n②福引\n当日EP購入してくれたスタンプ付きポイントカードプレゼント。\n14時～15時半にブースに来てくれたら、福引ができるよ。\n当たった人には好きなグッズとか上げようかな。\n\n#M3秋20206 https://t.co/zMKRVwemw1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2113046297871781933",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2111304849631609047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 198,
+          "like_count": 2998,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 1512
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T07:40:28.000Z",
+        "description": "https://t.co/Pi9BQy0EXS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@synthesizerch…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@synthesizerchan",
+                "start": 0,
+                "url": "https://t.co/Pi9BQy0EXS"
+              }
+            ]
+          }
+        },
+        "id": "1967855920198848520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112763913603568025",
+        "name": "テクノポップ・有機・シンセサイザーちゃん",
+        "pinned_tweet_id": "2112461318766882875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967855920198848520/1761197695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980169480895418368/gNsBVPWD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8864,
+          "following_count": 0,
+          "like_count": 15,
+          "listed_count": 37,
+          "media_count": 147,
+          "tweet_count": 240
+        },
+        "url": "",
+        "username": "Synthesizerchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

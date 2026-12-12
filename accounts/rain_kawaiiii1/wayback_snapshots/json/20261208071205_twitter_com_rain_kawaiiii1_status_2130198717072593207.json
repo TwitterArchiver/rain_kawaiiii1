@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2130198717072593207",
+    "created_at": "2026-12-08T07:12:05.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T08:12:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130198717072593207"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mimisama_8964/…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/mimisama_8964/status/2130126538821840972",
+          "start": 17,
+          "url": "https://t.co/jGb5aUI2r0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130198717072593207",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130126538821840972",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我宣布药圈解散了，大家都去细读吧 https://t.co/jGb5aUI2r0"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2130198717072593207",
+        "created_at": "2026-12-08T07:12:05.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T08:12:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130198717072593207"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mimisama_8964/…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/mimisama_8964/status/2130126538821840972",
+              "start": 17,
+              "url": "https://t.co/jGb5aUI2r0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130198717072593207",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130126538821840972",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我宣布药圈解散了，大家都去细读吧 https://t.co/jGb5aUI2r0"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113023691852591104",
+        "conversation_id": "2130126538821840972",
+        "created_at": "2026-12-08T02:25:17.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:25:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130126538821840972"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130126538821840972",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 857,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我宣布药圈解散了，大家都去细读吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130198717072593207",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1571,
+          "following_count": 277,
+          "like_count": 3910,
+          "listed_count": 3,
+          "media_count": 166,
+          "tweet_count": 2327
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T21:45:42.000Z",
+        "description": "都是随便瞎几把发的，lgbtia+全友好\n雷傻逼和粉红/isfp 纯黄推请别fo我\nMIMI UP 碎碎念/荒野求生/戒day8\n余额为一个hamburger\n哦对了",
+        "id": "2113023691852591104",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2130161608957833687",
+        "name": "米哥，梦想哭了。",
+        "pinned_tweet_id": "2118991614492422226",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113023691852591104/1793800984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113032953794334720/xCobtvqR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 95,
+          "like_count": 1322,
+          "listed_count": 1,
+          "media_count": 85,
+          "tweet_count": 837
+        },
+        "url": "",
+        "username": "MIMIsama_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

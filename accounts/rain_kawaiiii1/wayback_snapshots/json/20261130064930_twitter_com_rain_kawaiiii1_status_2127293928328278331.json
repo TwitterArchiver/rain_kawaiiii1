@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127026215810973696"
+      ],
+      "media_source_tweet_id": [
+        "2127026221561348153"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127293928328278331",
+    "created_at": "2026-11-30T06:49:30.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T07:49:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127293928328278331"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1355861536976248836",
+          "start": 3,
+          "username": "hamafugu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LvUvAaFsh2",
+          "end": 96,
+          "expanded_url": "https://x.com/hamafugu/status/2127026221561348153/photo/1",
+          "media_key": "3_2127026215810973696",
+          "start": 73,
+          "url": "https://t.co/LvUvAaFsh2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127293928328278331",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2127026215810973696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1135
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127026221561348153",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hamafugu: 𝗸𝗮𝘄𝗮𝗶𝗶文化財♾𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚ഒ·⸌̟͂̋⸍̑⸜̑⸝͂ ໋🎀🍓🎶 https://t.co/LvUvAaFsh2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127026215810973696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYS3EuVbQAAd_Pl.jpg",
+        "width": 1768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127026215810973696"
+          ],
+          "media_source_tweet_id": [
+            "2127026221561348153"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127293928328278331",
+        "created_at": "2026-11-30T06:49:30.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:49:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127293928328278331"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1355861536976248836",
+              "start": 3,
+              "username": "hamafugu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LvUvAaFsh2",
+              "end": 96,
+              "expanded_url": "https://x.com/hamafugu/status/2127026221561348153/photo/1",
+              "media_key": "3_2127026215810973696",
+              "start": 73,
+              "url": "https://t.co/LvUvAaFsh2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127293928328278331",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2127026215810973696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1135
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127026221561348153",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hamafugu: 𝗸𝗮𝘄𝗮𝗶𝗶文化財♾𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚ഒ·⸌̟͂̋⸍̑⸜̑⸝͂ ໋🎀🍓🎶 https://t.co/LvUvAaFsh2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127026215810973696"
+          ]
+        },
+        "author_id": "1355861536976248836",
+        "conversation_id": "2127026221561348153",
+        "created_at": "2026-11-29T13:05:44.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:05:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127026221561348153"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LvUvAaFsh2",
+              "end": 82,
+              "expanded_url": "https://x.com/hamafugu/status/2127026221561348153/photo/1",
+              "media_key": "3_2127026215810973696",
+              "start": 59,
+              "url": "https://t.co/LvUvAaFsh2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127026221561348153",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2127026215810973696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1456,
+          "impression_count": 693884,
+          "like_count": 18115,
+          "quote_count": 20,
+          "reply_count": 4,
+          "retweet_count": 1136
+        },
+        "reply_settings": "everyone",
+        "text": "𝗸𝗮𝘄𝗮𝗶𝗶文化財♾𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚ഒ·⸌̟͂̋⸍̑⸜̑⸝͂ ໋🎀🍓🎶 https://t.co/LvUvAaFsh2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127293928328278331",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 256,
+          "like_count": 3611,
+          "listed_count": 3,
+          "media_count": 158,
+          "tweet_count": 2091
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-31T12:52:50.000Z",
+        "description": "illustration/animation/characterdesign 経歴・連絡先等の情報は下記リンクからご確認いただけます。 リプ・DMあまり返せませんが元気をいただいています、ありがとうございます。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "potofu.me/hamafugu",
+                "end": 23,
+                "expanded_url": "https://potofu.me/hamafugu",
+                "start": 0,
+                "url": "https://t.co/i5KLP8QLw6"
+              }
+            ]
+          }
+        },
+        "id": "1355861536976248836",
+        "is_identity_verified": true,
+        "location": "連絡先、ポートフォリオ(過去のお仕事)、グッズ、他SNS等→",
+        "most_recent_tweet_id": "2127175185463980441",
+        "name": "はまふぐ",
+        "pinned_tweet_id": "2113977838365970610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1355861536976248836/1739074502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1588907980346400768/B7Ee9YiH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183814,
+          "following_count": 864,
+          "like_count": 45068,
+          "listed_count": 1202,
+          "media_count": 373,
+          "tweet_count": 8110
+        },
+        "url": "https://t.co/i5KLP8QLw6",
+        "username": "hamafugu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

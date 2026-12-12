@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124012734006398976"
+      ],
+      "media_source_tweet_id": [
+        "2124012749009395940"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125199775926772106",
+    "created_at": "2026-11-24T12:08:05.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:08:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125199775926772106"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2123343622938697728",
+          "start": 3,
+          "username": "Haoduoshiwang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CD6A7uHBHx",
+          "end": 121,
+          "expanded_url": "https://x.com/Haoduoshiwang/status/2124012749009395940/photo/1",
+          "media_key": "3_2124012734006398976",
+          "start": 98,
+          "url": "https://t.co/CD6A7uHBHx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125199775926772106",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124012734006398976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124012749009395940",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @Haoduoshiwang: 等待被拯救\n父母离婚 没人疼没人爱\n自己在外租房 患有精神就类疾病的小女孩 \n💊/🚬/🍺重度依赖\n很乖情绪价值很足风格多变 我很喜欢聊天  惨惨的一个小女孩 https://t.co/CD6A7uHBHx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2124012734006398976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoCU_zbkAAfQUf.jpg",
+        "width": 1440
+      },
+      {
+        "height": 965,
+        "media_key": "3_2124012734006390784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoCU_zbcAAYRHu.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124012734006398976"
+          ],
+          "media_source_tweet_id": [
+            "2124012749009395940"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125199775926772106",
+        "created_at": "2026-11-24T12:08:05.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:08:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125199775926772106"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2123343622938697728",
+              "start": 3,
+              "username": "Haoduoshiwang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CD6A7uHBHx",
+              "end": 121,
+              "expanded_url": "https://x.com/Haoduoshiwang/status/2124012749009395940/photo/1",
+              "media_key": "3_2124012734006398976",
+              "start": 98,
+              "url": "https://t.co/CD6A7uHBHx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125199775926772106",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124012734006398976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124012749009395940",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @Haoduoshiwang: 等待被拯救\n父母离婚 没人疼没人爱\n自己在外租房 患有精神就类疾病的小女孩 \n💊/🚬/🍺重度依赖\n很乖情绪价值很足风格多变 我很喜欢聊天  惨惨的一个小女孩 https://t.co/CD6A7uHBHx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124012734006398976",
+            "3_2124012734006390784"
+          ]
+        },
+        "author_id": "2123343622938697728",
+        "conversation_id": "2124012749009395940",
+        "created_at": "2026-11-21T05:31:16.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:31:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124012749009395940"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CD6A7uHBHx",
+              "end": 102,
+              "expanded_url": "https://x.com/Haoduoshiwang/status/2124012749009395940/photo/1",
+              "media_key": "3_2124012734006398976",
+              "start": 79,
+              "url": "https://t.co/CD6A7uHBHx"
+            },
+            {
+              "display_url": "pic.x.com/CD6A7uHBHx",
+              "end": 102,
+              "expanded_url": "https://x.com/Haoduoshiwang/status/2124012749009395940/photo/2",
+              "media_key": "3_2124012734006390784",
+              "start": 79,
+              "url": "https://t.co/CD6A7uHBHx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124012749009395940",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124012734006398976"
+          },
+          {
+            "media_key": "3_2124012734006390784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 8579,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "等待被拯救\n父母离婚 没人疼没人爱\n自己在外租房 患有精神就类疾病的小女孩 \n💊/🚬/🍺重度依赖\n很乖情绪价值很足风格多变 我很喜欢聊天  惨惨的一个小女孩 https://t.co/CD6A7uHBHx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125199775926772106",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1437,
+          "following_count": 253,
+          "like_count": 3520,
+          "listed_count": 3,
+          "media_count": 146,
+          "tweet_count": 1937
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-19T09:13:47.000Z",
+        "description": "不在依赖哥哥算长大嘛\n抑郁 焦虑 出原味 🚪52 接线下非绿",
+        "id": "2123343622938697728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125181194740674693",
+        "name": "好多失望",
+        "pinned_tweet_id": "2124012749009395940",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123344482452250624/IrKlDuvU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 68,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 195
+        },
+        "url": "",
+        "username": "Haoduoshiwang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

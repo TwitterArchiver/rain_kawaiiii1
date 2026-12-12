@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2104922773722476544"
+      ],
+      "media_source_tweet_id": [
+        "2104922799207031166"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2109142707818123401",
+    "created_at": "2026-10-11T04:43:02.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:43:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109142707818123401"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 14,
+          "tag": "SKC美術部"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2021274890083631106",
+          "start": 3,
+          "username": "icn12san"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IuYy36XYaB",
+          "end": 45,
+          "expanded_url": "https://x.com/icn12san/status/2104922799207031166/video/1",
+          "media_key": "13_2104922773722476544",
+          "start": 22,
+          "url": "https://t.co/IuYy36XYaB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109142707818123401",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2104922773722476544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 461
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104922799207031166",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @icn12san: #SKC美術部 https://t.co/IuYy36XYaB"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14400,
+        "height": 1080,
+        "media_key": "13_2104922773722476544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2104922773722476544/img/6s5MpSVrCR5tWOvY.jpg",
+        "public_metrics": {
+          "view_count": 11329
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104922773722476544/vid/avc1/960x720/DqbwhpDIjm_KnRp8.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2104922773722476544/pl/-Ta_Nh4jgDAEyjfZ.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104922773722476544/vid/avc1/1440x1080/ktNHuPbTzJfqQD0R.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104922773722476544/vid/avc1/480x360/OTrUv0tUvlgs1mNG.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104922773722476544/vid/avc1/360x270/a22-qeNUHLlomlJ3.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104922773722476544"
+          ],
+          "media_source_tweet_id": [
+            "2104922799207031166"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2109142707818123401",
+        "created_at": "2026-10-11T04:43:02.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:43:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109142707818123401"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 14,
+              "tag": "SKC美術部"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2021274890083631106",
+              "start": 3,
+              "username": "icn12san"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IuYy36XYaB",
+              "end": 45,
+              "expanded_url": "https://x.com/icn12san/status/2104922799207031166/video/1",
+              "media_key": "13_2104922773722476544",
+              "start": 22,
+              "url": "https://t.co/IuYy36XYaB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109142707818123401",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2104922773722476544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 461
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104922799207031166",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @icn12san: #SKC美術部 https://t.co/IuYy36XYaB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104922773722476544"
+          ]
+        },
+        "author_id": "2021274890083631106",
+        "conversation_id": "2104922799207031166",
+        "created_at": "2026-09-29T13:14:37.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T14:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104922799207031166"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "SKC美術部"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IuYy36XYaB",
+              "end": 31,
+              "expanded_url": "https://x.com/icn12san/status/2104922799207031166/video/1",
+              "media_key": "13_2104922773722476544",
+              "start": 8,
+              "url": "https://t.co/IuYy36XYaB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104922799207031166",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2104922773722476544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 343,
+          "impression_count": 27863,
+          "like_count": 2317,
+          "quote_count": 7,
+          "reply_count": 1,
+          "retweet_count": 461
+        },
+        "reply_settings": "everyone",
+        "text": "#SKC美術部 https://t.co/IuYy36XYaB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊\n🚪8.8 仅好友位扩列纯乞讨\n已成年休学中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2109142707818123401",
+        "name": "tong_u._.u_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 817,
+          "following_count": 193,
+          "like_count": 2641,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 1297
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T17:27:49.000Z",
+        "description": "SKC",
+        "id": "2021274890083631106",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109109731562537112",
+        "name": "いちに",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021274890083631106/1791451975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108128449298853888/pJA6Zty9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 448,
+          "following_count": 73,
+          "like_count": 12005,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 531
+        },
+        "url": "",
+        "username": "icn12san",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

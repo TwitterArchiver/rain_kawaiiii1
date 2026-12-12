@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125579039922667603",
+    "created_at": "2026-11-25T13:15:09.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:15:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125579039922667603"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 78,
+          "start": 73,
+          "tag": "餐券定制"
+        },
+        {
+          "end": 82,
+          "start": 79,
+          "tag": "餐券"
+        },
+        {
+          "end": 86,
+          "start": 83,
+          "tag": "金主"
+        },
+        {
+          "end": 90,
+          "start": 87,
+          "tag": "定制"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1903653228291694592",
+          "start": 3,
+          "username": "uink1125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125579039922667603",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121192475792711756",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uink1125: 好想要米米呀…\n10 歌一道\n50 纸坊层\n100🚬🔥\n88 yummy💊talk\n500 定制\n有没有人接济一下🥺\n#餐券定制 #餐券 #金主 #定制\n \n详情小窗🥺🉑互fo"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125579039922667603",
+        "created_at": "2026-11-25T13:15:09.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:15:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125579039922667603"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 78,
+              "start": 73,
+              "tag": "餐券定制"
+            },
+            {
+              "end": 82,
+              "start": 79,
+              "tag": "餐券"
+            },
+            {
+              "end": 86,
+              "start": 83,
+              "tag": "金主"
+            },
+            {
+              "end": 90,
+              "start": 87,
+              "tag": "定制"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1903653228291694592",
+              "start": 3,
+              "username": "uink1125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125579039922667603",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121192475792711756",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uink1125: 好想要米米呀…\n10 歌一道\n50 纸坊层\n100🚬🔥\n88 yummy💊talk\n500 定制\n有没有人接济一下🥺\n#餐券定制 #餐券 #金主 #定制\n \n详情小窗🥺🉑互fo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903653228291694592",
+        "conversation_id": "2121192475792711756",
+        "created_at": "2026-11-13T10:44:30.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121192475792711756"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 64,
+              "start": 59,
+              "tag": "餐券定制"
+            },
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "餐券"
+            },
+            {
+              "end": 72,
+              "start": 69,
+              "tag": "金主"
+            },
+            {
+              "end": 76,
+              "start": 73,
+              "tag": "定制"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121192475792711756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 43639,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "好想要米米呀…\n10 歌一道\n50 纸坊层\n100🚬🔥\n88 yummy💊talk\n500 定制\n有没有人接济一下🥺\n#餐券定制 #餐券 #金主 #定制\n \n详情小窗🥺🉑互fo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125579039922667603",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1459,
+          "following_count": 254,
+          "like_count": 3561,
+          "listed_count": 3,
+          "media_count": 152,
+          "tweet_count": 2039
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-23T03:41:21.000Z",
+        "description": "jsb♀💟丨oder💊丨🔪🩸丨wmc丨08\n🩷欢迎扩列互fo丨你可以叫我橘子🍊！\n你喜欢我＝我喜欢你💖\n请不要拿我的学历攻击我！\n加好友🚪99",
+        "id": "1903653228291694592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125574900874358904",
+        "name": "Uink🦭",
+        "pinned_tweet_id": "2121192475792711756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903653228291694592/1794732044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944047487939174400/CpIRd1P2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1498,
+          "following_count": 488,
+          "like_count": 4377,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 399
+        },
+        "url": "",
+        "username": "uink1125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

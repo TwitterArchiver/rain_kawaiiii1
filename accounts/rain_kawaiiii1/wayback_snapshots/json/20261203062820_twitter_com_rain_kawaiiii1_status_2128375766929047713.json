@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2128066477018554722",
+    "created_at": "2026-12-03T06:28:20.000Z",
+    "display_text_range": [
+      10,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T07:28:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128375766929047713"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "3057724353",
+          "start": 0,
+          "username": "yyylaney"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128375766929047713",
+    "in_reply_to_user_id": "3057724353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128066477018554722",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yyylaney 没关系。我搞这个风格四年归来仍是土雷"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2128066477018554722",
+        "created_at": "2026-12-03T06:28:20.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T07:28:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128375766929047713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "3057724353",
+              "start": 0,
+              "username": "yyylaney"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128375766929047713",
+        "in_reply_to_user_id": "3057724353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128066477018554722",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yyylaney 没关系。我搞这个风格四年归来仍是土雷"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3057724353",
+        "conversation_id": "2128066477018554722",
+        "created_at": "2026-12-02T09:59:20.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:59:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128066477018554722"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128066477018554722",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 4105,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我在看了无数抖音地雷系高赞视频后，发现我根本没啥地雷味卧槽，就很像他们说的那种春雨女大，我也感觉，那很坏了。\n你说萌吧，确实带点萌，但就感觉像是圈外人为了嗯蹭地雷系搞出来的萌，就是缺少那个味，挺内啥的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2128375766929047713",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 248,
+          "like_count": 3682,
+          "listed_count": 3,
+          "media_count": 160,
+          "tweet_count": 2155
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-24T01:13:16.000Z",
+        "description": "67",
+        "id": "3057724353",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128372133051167150",
+        "name": "渚夜椰葉",
+        "pinned_tweet_id": "2089624042743484828",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3057724353/1772605140",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024862641852948480/nbvOteXt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3447,
+          "following_count": 211,
+          "like_count": 2645,
+          "listed_count": 19,
+          "media_count": 182,
+          "tweet_count": 1512
+        },
+        "url": "",
+        "username": "yyylaney",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

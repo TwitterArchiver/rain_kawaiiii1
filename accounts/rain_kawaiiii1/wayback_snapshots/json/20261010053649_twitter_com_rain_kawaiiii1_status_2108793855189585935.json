@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2108793855189585935",
+    "created_at": "2026-10-10T05:36:49.000Z",
+    "display_text_range": [
+      0,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T06:36:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108793855189585935"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nekono14/statu…",
+          "end": 138,
+          "expanded_url": "https://twitter.com/nekono14/status/2108778002993791253",
+          "start": 115,
+          "url": "https://t.co/vTokm8E7ex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108793855189585935",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108778002993791253",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/vTokm8E7ex"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2108793855189585935",
+        "created_at": "2026-10-10T05:36:49.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:36:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108793855189585935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nekono14/statu…",
+              "end": 138,
+              "expanded_url": "https://twitter.com/nekono14/status/2108778002993791253",
+              "start": 115,
+              "url": "https://t.co/vTokm8E7ex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108793855189585935",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108778002993791253",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/vTokm8E7ex"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1257977880841080832",
+        "conversation_id": "2108778002993791253",
+        "created_at": "2026-10-10T04:33:49.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T05:33:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108778002993791253"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eclia121739922…",
+              "end": 138,
+              "expanded_url": "https://twitter.com/eclia121739922/status/2108772777004322816",
+              "start": 115,
+              "url": "https://t.co/E1Mifzzw41"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108778002993791253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 73,
+          "like_count": 2,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108772777004322816",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天是10月10日世界精神病日，无论你是:地雷门槛餐卷妹、哭丧右美小毒虫、去雄计划跨性别、精神病院常驻npc、县城文艺小众比、网络问卷自诊断、初四来福爱好者、吃感康可以看见爱的人，还是其他精神病，甚至是一只鸡，我都要祝你节日快乐 https://t.co/E1Mifzzw41"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊\n🚪8.8 仅好友位扩列纯乞讨\n已成年休学中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2108793855189585935",
+        "name": "tong_u._.u_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 188,
+          "like_count": 2611,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 1277
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-06T10:18:06.000Z",
+        "description": "私は妃宮千早／O割クーポン／再フォーカス・再抑圧／ADHD／C-PTSD／薬理学と心理学が好き／同じような人には無限に親切／性別はお姉さん大人／お姉さんは永遠にあなたを愛します",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mantoka",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mantoka",
+                "start": 0,
+                "url": "https://t.co/RIH6N1kVpb"
+              }
+            ]
+          }
+        },
+        "id": "1257977880841080832",
+        "is_identity_verified": false,
+        "location": "惠泉女子学院",
+        "most_recent_tweet_id": "2108780866038276173",
+        "name": "御门千早",
+        "pinned_tweet_id": "2108654935210610761",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1257977880841080832/1790600695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108657426862084096/pTXXddh7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 131,
+          "like_count": 174,
+          "listed_count": 1,
+          "media_count": 84,
+          "tweet_count": 507
+        },
+        "url": "https://t.co/RIH6N1kVpb",
+        "username": "NEKONO14",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125190429020917760"
+      ],
+      "media_source_tweet_id": [
+        "2125190445638819919"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125208465996136686",
+    "created_at": "2026-11-24T12:42:37.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125208465996136686"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 38,
+          "tag": "非绿"
+        },
+        {
+          "end": 45,
+          "start": 42,
+          "tag": "门槛"
+        },
+        {
+          "end": 50,
+          "start": 46,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 54,
+          "start": 51,
+          "tag": "女高"
+        },
+        {
+          "end": 59,
+          "start": 55,
+          "tag": "地雷系"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2104005272721371136",
+          "start": 3,
+          "username": "qia2_n"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rqhojlQ1ME",
+          "end": 83,
+          "expanded_url": "https://x.com/qia2_n/status/2125190445638819919/photo/1",
+          "media_key": "3_2125190429020917760",
+          "start": 60,
+          "url": "https://t.co/rqhojlQ1ME"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125208465996136686",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125190429020917760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125190445638819919",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qia2_n: 想玩rc 求求你们过我门吧🥺\n欢迎同类互fo互转～\n#非绿 #门槛 #门槛妹 #女高 #地雷系 https://t.co/rqhojlQ1ME"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125190429020917760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4xb3naEAALF_9.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125190429020917760"
+          ],
+          "media_source_tweet_id": [
+            "2125190445638819919"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125208465996136686",
+        "created_at": "2026-11-24T12:42:37.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125208465996136686"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 38,
+              "tag": "非绿"
+            },
+            {
+              "end": 45,
+              "start": 42,
+              "tag": "门槛"
+            },
+            {
+              "end": 50,
+              "start": 46,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 54,
+              "start": 51,
+              "tag": "女高"
+            },
+            {
+              "end": 59,
+              "start": 55,
+              "tag": "地雷系"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2104005272721371136",
+              "start": 3,
+              "username": "qia2_n"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rqhojlQ1ME",
+              "end": 83,
+              "expanded_url": "https://x.com/qia2_n/status/2125190445638819919/photo/1",
+              "media_key": "3_2125190429020917760",
+              "start": 60,
+              "url": "https://t.co/rqhojlQ1ME"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125208465996136686",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125190429020917760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125190445638819919",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qia2_n: 想玩rc 求求你们过我门吧🥺\n欢迎同类互fo互转～\n#非绿 #门槛 #门槛妹 #女高 #地雷系 https://t.co/rqhojlQ1ME"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125190429020917760"
+          ]
+        },
+        "author_id": "2104005272721371136",
+        "conversation_id": "2125190445638819919",
+        "created_at": "2026-11-24T11:31:01.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T12:31:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125190445638819919"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 26,
+              "tag": "非绿"
+            },
+            {
+              "end": 33,
+              "start": 30,
+              "tag": "门槛"
+            },
+            {
+              "end": 38,
+              "start": 34,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 42,
+              "start": 39,
+              "tag": "女高"
+            },
+            {
+              "end": 47,
+              "start": 43,
+              "tag": "地雷系"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rqhojlQ1ME",
+              "end": 71,
+              "expanded_url": "https://x.com/qia2_n/status/2125190445638819919/photo/1",
+              "media_key": "3_2125190429020917760",
+              "start": 48,
+              "url": "https://t.co/rqhojlQ1ME"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125190445638819919",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125190429020917760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 445,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "想玩rc 求求你们过我门吧🥺\n欢迎同类互fo互转～\n#非绿 #门槛 #门槛妹 #女高 #地雷系 https://t.co/rqhojlQ1ME"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125208465996136686",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1436,
+          "following_count": 253,
+          "like_count": 3520,
+          "listed_count": 3,
+          "media_count": 146,
+          "tweet_count": 1938
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-27T00:31:54.000Z",
+        "description": "=yuki/小u\n🩹🍬🚬|lgptq|激左|惨圈|arg|网页解密|模拟恐怖|oc",
+        "id": "2104005272721371136",
+        "is_identity_verified": false,
+        "location": "🚪52-188-520",
+        "most_recent_tweet_id": "2125195566053536222",
+        "name": "yuki🪽",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104005272721371136/1793544759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119011633456721921/pA8naziX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243,
+          "following_count": 140,
+          "like_count": 3202,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 578
+        },
+        "url": "",
+        "username": "qia2_n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

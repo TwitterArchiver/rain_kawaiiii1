@@ -1,0 +1,579 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129845828655390720",
+        "3_2129845828655452160",
+        "3_2129845828655443968",
+        "3_2129845828676386816"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2129845921097924816",
+    "created_at": "2026-12-07T07:50:12.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T08:49:58.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129845861211672898",
+      "2129845921097924816"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 56,
+          "start": 52,
+          "tag": "地雷系"
+        },
+        {
+          "end": 61,
+          "start": 57,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 66,
+          "start": 62,
+          "tag": "地雷女"
+        },
+        {
+          "end": 77,
+          "start": 67,
+          "tag": "cosplayer"
+        },
+        {
+          "end": 82,
+          "start": 78,
+          "tag": "餐券妹"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7YYLZk0QFl",
+          "end": 106,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/1",
+          "media_key": "3_2129845828655390720",
+          "start": 83,
+          "url": "https://t.co/7YYLZk0QFl"
+        },
+        {
+          "display_url": "pic.x.com/7YYLZk0QFl",
+          "end": 106,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/2",
+          "media_key": "3_2129845828655452160",
+          "start": 83,
+          "url": "https://t.co/7YYLZk0QFl"
+        },
+        {
+          "display_url": "pic.x.com/7YYLZk0QFl",
+          "end": 106,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/3",
+          "media_key": "3_2129845828655443968",
+          "start": 83,
+          "url": "https://t.co/7YYLZk0QFl"
+        },
+        {
+          "display_url": "pic.x.com/7YYLZk0QFl",
+          "end": 106,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/4",
+          "media_key": "3_2129845828676386816",
+          "start": 83,
+          "url": "https://t.co/7YYLZk0QFl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129845921097924816",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129845828655390720"
+      },
+      {
+        "media_key": "3_2129845828655452160"
+      },
+      {
+        "media_key": "3_2129845828655443968"
+      },
+      {
+        "media_key": "3_2129845828676386816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "讨口子 🚪20纯绿聊天来嘛🥺\n可以给你唱歌呀 来我这里发泄情绪都可以\n接伤口定制🩸\n请助力我生存下去！\n#地雷系 #门槛妹 #地雷女 #cosplayer #餐券妹 https://t.co/7YYLZk0QFl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2129845828655390720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY67fytaIAA07dX.jpg",
+        "width": 1152
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129845828655452160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY67fytbEAA4VkE.jpg",
+        "width": 3048
+      },
+      {
+        "height": 3088,
+        "media_key": "3_2129845828655443968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY67fyta8AAE6z9.jpg",
+        "width": 2316
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129845828676386816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY67fyyagAAig2d.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129845828655390720",
+            "3_2129845828655452160",
+            "3_2129845828655443968",
+            "3_2129845828676386816"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2129845861211672898",
+        "created_at": "2026-12-07T07:49:58.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T08:49:58.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129845861211672898",
+          "2129845921097924816"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 52,
+              "tag": "地雷系"
+            },
+            {
+              "end": 61,
+              "start": 57,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 66,
+              "start": 62,
+              "tag": "地雷女"
+            },
+            {
+              "end": 77,
+              "start": 67,
+              "tag": "cosplayer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CWE0Jdn3zr",
+              "end": 101,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845861211672898/photo/1",
+              "media_key": "3_2129845828655390720",
+              "start": 78,
+              "url": "https://t.co/CWE0Jdn3zr"
+            },
+            {
+              "display_url": "pic.x.com/CWE0Jdn3zr",
+              "end": 101,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845861211672898/photo/2",
+              "media_key": "3_2129845828655452160",
+              "start": 78,
+              "url": "https://t.co/CWE0Jdn3zr"
+            },
+            {
+              "display_url": "pic.x.com/CWE0Jdn3zr",
+              "end": 101,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845861211672898/photo/3",
+              "media_key": "3_2129845828655443968",
+              "start": 78,
+              "url": "https://t.co/CWE0Jdn3zr"
+            },
+            {
+              "display_url": "pic.x.com/CWE0Jdn3zr",
+              "end": 101,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845861211672898/photo/4",
+              "media_key": "3_2129845828676386816",
+              "start": 78,
+              "url": "https://t.co/CWE0Jdn3zr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129845861211672898",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129845828655390720"
+          },
+          {
+            "media_key": "3_2129845828655452160"
+          },
+          {
+            "media_key": "3_2129845828655443968"
+          },
+          {
+            "media_key": "3_2129845828676386816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "讨口子 🚪20纯绿聊天来嘛🥺\n可以给你唱歌呀 来我这里发泄情绪都可以\n接伤口定制🩸\n请助力我生存下去！\n#地雷系 #门槛妹 #地雷女 #cosplayer https://t.co/CWE0Jdn3zr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129845828655390720",
+            "3_2129845828655452160",
+            "3_2129845828655443968",
+            "3_2129845828676386816"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2129845921097924816",
+        "created_at": "2026-12-07T07:50:12.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T08:49:58.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129845861211672898",
+          "2129845921097924816"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 52,
+              "tag": "地雷系"
+            },
+            {
+              "end": 61,
+              "start": 57,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 66,
+              "start": 62,
+              "tag": "地雷女"
+            },
+            {
+              "end": 77,
+              "start": 67,
+              "tag": "cosplayer"
+            },
+            {
+              "end": 82,
+              "start": 78,
+              "tag": "餐券妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7YYLZk0QFl",
+              "end": 106,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/1",
+              "media_key": "3_2129845828655390720",
+              "start": 83,
+              "url": "https://t.co/7YYLZk0QFl"
+            },
+            {
+              "display_url": "pic.x.com/7YYLZk0QFl",
+              "end": 106,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/2",
+              "media_key": "3_2129845828655452160",
+              "start": 83,
+              "url": "https://t.co/7YYLZk0QFl"
+            },
+            {
+              "display_url": "pic.x.com/7YYLZk0QFl",
+              "end": 106,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/3",
+              "media_key": "3_2129845828655443968",
+              "start": 83,
+              "url": "https://t.co/7YYLZk0QFl"
+            },
+            {
+              "display_url": "pic.x.com/7YYLZk0QFl",
+              "end": 106,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2129845921097924816/photo/4",
+              "media_key": "3_2129845828676386816",
+              "start": 83,
+              "url": "https://t.co/7YYLZk0QFl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129845921097924816",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129845828655390720"
+          },
+          {
+            "media_key": "3_2129845828655452160"
+          },
+          {
+            "media_key": "3_2129845828655443968"
+          },
+          {
+            "media_key": "3_2129845828676386816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "讨口子 🚪20纯绿聊天来嘛🥺\n可以给你唱歌呀 来我这里发泄情绪都可以\n接伤口定制🩸\n请助力我生存下去！\n#地雷系 #门槛妹 #地雷女 #cosplayer #餐券妹 https://t.co/7YYLZk0QFl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129845921097924816",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1548,
+          "following_count": 269,
+          "like_count": 3876,
+          "listed_count": 3,
+          "media_count": 166,
+          "tweet_count": 2307
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

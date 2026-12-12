@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2121866444782891095",
+    "created_at": "2026-11-15T07:22:37.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T08:22:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121866444782891095"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1505767450385690625",
+          "start": 3,
+          "username": "Alistai33955292"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121866444782891095",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118852482415923463",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Alistai33955292: 我是🌰  \n叫我栗子，或者其他也ok\n\n18↑丨已确诊双相二型丨戒od丨ed丨自伤\n性取向：未知但接受广泛\n\n阶段性刷推，喜欢互动！  欢迎小窗找我玩！\n重度网瘾少女，游戏宅宅，可以一起玩游戏\n真皮脂肪层抽血爱好者\n\n欢迎互fo！…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2118852438526742528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWetERHbUAAfE8E.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2118852471934337024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWetGNkawAATwgQ.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2121866444782891095",
+        "created_at": "2026-11-15T07:22:37.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:22:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121866444782891095"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1505767450385690625",
+              "start": 3,
+              "username": "Alistai33955292"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121866444782891095",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118852482415923463",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Alistai33955292: 我是🌰  \n叫我栗子，或者其他也ok\n\n18↑丨已确诊双相二型丨戒od丨ed丨自伤\n性取向：未知但接受广泛\n\n阶段性刷推，喜欢互动！  欢迎小窗找我玩！\n重度网瘾少女，游戏宅宅，可以一起玩游戏\n真皮脂肪层抽血爱好者\n\n欢迎互fo！…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118852438526742528",
+            "3_2118852471934337024"
+          ]
+        },
+        "author_id": "1505767450385690625",
+        "conversation_id": "2118852482415923463",
+        "created_at": "2026-11-06T23:46:12.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T00:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118852482415923463"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m4TgIaECKQ",
+              "end": 187,
+              "expanded_url": "https://x.com/Alistai33955292/status/2118852482415923463/photo/1",
+              "media_key": "3_2118852438526742528",
+              "start": 164,
+              "url": "https://t.co/m4TgIaECKQ"
+            },
+            {
+              "display_url": "pic.x.com/m4TgIaECKQ",
+              "end": 187,
+              "expanded_url": "https://x.com/Alistai33955292/status/2118852482415923463/photo/2",
+              "media_key": "3_2118852471934337024",
+              "start": 164,
+              "url": "https://t.co/m4TgIaECKQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118852482415923463",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118852438526742528"
+          },
+          {
+            "media_key": "3_2118852471934337024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3613,
+          "like_count": 47,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "我是🌰  \n叫我栗子，或者其他也ok\n\n18↑丨已确诊双相二型丨戒od丨ed丨自伤\n性取向：未知但接受广泛\n\n阶段性刷推，喜欢互动！  欢迎小窗找我玩！\n重度网瘾少女，游戏宅宅，可以一起玩游戏\n真皮脂肪层抽血爱好者\n\n欢迎互fo！  \n会查成分ovo\n\n谢谢宝宝支持！祝你天天开心&gt;ㅅ&lt;\n↓这些钱将用于改善我的生活 https://t.co/m4TgIaECKQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2121866444782891095",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1419,
+          "following_count": 245,
+          "like_count": 3420,
+          "listed_count": 1,
+          "media_count": 140,
+          "tweet_count": 1831
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-21T04:45:18.000Z",
+        "description": "餐券丨od丨全性别友好丨欢迎互fo丨希望爱我的我爱的人永远幸福/终生@youciAishiuu丨雪兔负能见@Tbloodtrip",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "youciAishiuu"
+              },
+              {
+                "end": 64,
+                "start": 53,
+                "username": "Tbloodtrip"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nnbn17594",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nnbn17594",
+                "start": 0,
+                "url": "https://t.co/Xu9CGM7srL"
+              }
+            ]
+          }
+        },
+        "id": "1505767450385690625",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2121842236812087640",
+        "name": "🌰",
+        "pinned_tweet_id": "2118852482415923463",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045141613958340608/DmfkJuqE_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 800,
+          "like_count": 2678,
+          "listed_count": 3,
+          "media_count": 171,
+          "tweet_count": 3712
+        },
+        "url": "https://t.co/Xu9CGM7srL",
+        "username": "Alistai33955292",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

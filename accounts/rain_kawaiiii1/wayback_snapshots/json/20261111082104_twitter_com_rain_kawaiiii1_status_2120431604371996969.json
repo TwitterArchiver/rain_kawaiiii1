@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120041548289306624"
+      ],
+      "media_source_tweet_id": [
+        "2120041554446516643"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2120431604371996969",
+    "created_at": "2026-11-11T08:21:04.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T09:21:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120431604371996969"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 18,
+          "start": 14,
+          "tag": "無加工"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1529112019013861376",
+          "start": 3,
+          "username": "skura_ku"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yY5QurkHBL",
+          "end": 42,
+          "expanded_url": "https://x.com/skura_ku/status/2120041554446516643/photo/1",
+          "media_key": "3_2120041548289306624",
+          "start": 19,
+          "url": "https://t.co/yY5QurkHBL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120431604371996969",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2120041548289306624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120041554446516643",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @skura_ku: #無加工 https://t.co/yY5QurkHBL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1264,
+        "media_key": "3_2120041548289306624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvmjkLacAA-dE_.jpg",
+        "width": 948
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120041548289306624"
+          ],
+          "media_source_tweet_id": [
+            "2120041554446516643"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2120431604371996969",
+        "created_at": "2026-11-11T08:21:04.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T09:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120431604371996969"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 14,
+              "tag": "無加工"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1529112019013861376",
+              "start": 3,
+              "username": "skura_ku"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yY5QurkHBL",
+              "end": 42,
+              "expanded_url": "https://x.com/skura_ku/status/2120041554446516643/photo/1",
+              "media_key": "3_2120041548289306624",
+              "start": 19,
+              "url": "https://t.co/yY5QurkHBL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120431604371996969",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120041548289306624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120041554446516643",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @skura_ku: #無加工 https://t.co/yY5QurkHBL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120041548289306624"
+          ]
+        },
+        "author_id": "1529112019013861376",
+        "conversation_id": "2120041554446516643",
+        "created_at": "2026-11-10T06:31:09.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:31:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120041554446516643"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "無加工"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yY5QurkHBL",
+              "end": 28,
+              "expanded_url": "https://x.com/skura_ku/status/2120041554446516643/photo/1",
+              "media_key": "3_2120041548289306624",
+              "start": 5,
+              "url": "https://t.co/yY5QurkHBL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120041554446516643",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120041548289306624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 832,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "following",
+        "text": "#無加工 https://t.co/yY5QurkHBL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2120431604371996969",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1367,
+          "following_count": 236,
+          "like_count": 3356,
+          "listed_count": 1,
+          "media_count": 131,
+          "tweet_count": 1781
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-24T14:48:21.000Z",
+        "description": "あやなHELLO ᝯ◂ ࠫ‘֊‘ ࠫ▾ಎ➹とSAKURA444444444444ꧦ𐅁𐀸𐋠𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚 \n全世界最喜欢@kami07322 💙🌍 神@7gK1vC9s",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 83,
+                "username": "kami07322"
+              },
+              {
+                "end": 107,
+                "start": 98,
+                "username": "7gK1vC9s"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "amazon.jp/hz/wishlist/ls…",
+                "end": 23,
+                "expanded_url": "https://www.amazon.jp/hz/wishlist/ls/1UFB7LOMI2R6F?ref_=wl_share",
+                "start": 0,
+                "url": "https://t.co/uTbdtOmqa8"
+              }
+            ]
+          }
+        },
+        "id": "1529112019013861376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120379088045240793",
+        "name": "アヤナྀིྀི 𓉸ྀི ༘⋆",
+        "pinned_tweet_id": "2058535241468592366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1529112019013861376/1743151634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116318406962253824/T8ITh4vh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20735,
+          "following_count": 383,
+          "like_count": 17122,
+          "listed_count": 67,
+          "media_count": 1063,
+          "tweet_count": 7436
+        },
+        "url": "https://t.co/uTbdtOmqa8",
+        "username": "skura_ku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

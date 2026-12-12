@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2117244574209102116",
+    "created_at": "2026-11-02T13:16:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T14:16:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117244574209102116"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 112,
+          "start": 108,
+          "tag": "地雷系"
+        },
+        {
+          "end": 117,
+          "start": 113,
+          "tag": "cos"
+        },
+        {
+          "end": 122,
+          "start": 118,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 126,
+          "start": 123,
+          "tag": "互推"
+        },
+        {
+          "end": 130,
+          "start": 127,
+          "tag": "纯绿"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2114400407053385728",
+          "start": 3,
+          "username": "yumesama_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117244574209102116",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114863440875634814",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yumesama_8964: 🚪20\n开放朋友圈 发消息会回哦！\n会画画唱歌\n投喂越多情绪价值越高\n经常发互动条 入个门留着当电子宠物也不亏的🥺\n互转直接转帖就好我会转回去的\n同类互关大欢迎\n🔪🩸💊内容分组\n#地雷系 #cos #门槛妹 #互推 #纯绿 https://…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114863421124734976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVmBE5SbcAAN8yt.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2117244574209102116",
+        "created_at": "2026-11-02T13:16:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:16:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117244574209102116"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 112,
+              "start": 108,
+              "tag": "地雷系"
+            },
+            {
+              "end": 117,
+              "start": 113,
+              "tag": "cos"
+            },
+            {
+              "end": 122,
+              "start": 118,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 126,
+              "start": 123,
+              "tag": "互推"
+            },
+            {
+              "end": 130,
+              "start": 127,
+              "tag": "纯绿"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2114400407053385728",
+              "start": 3,
+              "username": "yumesama_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117244574209102116",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114863440875634814",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yumesama_8964: 🚪20\n开放朋友圈 发消息会回哦！\n会画画唱歌\n投喂越多情绪价值越高\n经常发互动条 入个门留着当电子宠物也不亏的🥺\n互转直接转帖就好我会转回去的\n同类互关大欢迎\n🔪🩸💊内容分组\n#地雷系 #cos #门槛妹 #互推 #纯绿 https://…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114863421124734976"
+          ]
+        },
+        "author_id": "2114400407053385728",
+        "conversation_id": "2114863440875634814",
+        "created_at": "2026-10-26T23:35:11.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:35:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114863440875634814"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 93,
+              "start": 89,
+              "tag": "地雷系"
+            },
+            {
+              "end": 98,
+              "start": 94,
+              "tag": "cos"
+            },
+            {
+              "end": 103,
+              "start": 99,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 107,
+              "start": 104,
+              "tag": "互推"
+            },
+            {
+              "end": 111,
+              "start": 108,
+              "tag": "纯绿"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dF61whldro",
+              "end": 135,
+              "expanded_url": "https://x.com/yumesama_8964/status/2114863440875634814/photo/1",
+              "media_key": "3_2114863421124734976",
+              "start": 112,
+              "url": "https://t.co/dF61whldro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114863440875634814",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114863421124734976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2068,
+          "like_count": 42,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "🚪20\n开放朋友圈 发消息会回哦！\n会画画唱歌\n投喂越多情绪价值越高\n经常发互动条 入个门留着当电子宠物也不亏的🥺\n互转直接转帖就好我会转回去的\n同类互关大欢迎\n🔪🩸💊内容分组\n#地雷系 #cos #门槛妹 #互推 #纯绿 https://t.co/dF61whldro"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2117244589648359544",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1280,
+          "following_count": 223,
+          "like_count": 3230,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1666
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T16:56:37.000Z",
+        "description": "用来乞讨的号\n我活不下去了请帮帮我",
+        "id": "2114400407053385728",
+        "is_identity_verified": false,
+        "location": "🚪20",
+        "most_recent_tweet_id": "2117244247023944190",
+        "name": "愿赴死的向日葵",
+        "pinned_tweet_id": "2114863440875634814",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114400407053385728/1792996278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114401468057079808/5QtZfqaL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 1,
+          "like_count": 49,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "yumesama_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127511954549780481"
+      ],
+      "media_source_tweet_id": [
+        "2127511967216873588"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127697730843893979",
+    "created_at": "2026-12-01T09:34:04.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:34:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127697730843893979"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1461765861241458691",
+          "start": 3,
+          "username": "masturbleeding"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ltDtTIXNkc",
+          "end": 70,
+          "expanded_url": "https://x.com/masturbleeding/status/2127511967216873588/photo/1",
+          "media_key": "3_2127511954549780481",
+          "start": 47,
+          "url": "https://t.co/ltDtTIXNkc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127697730843893979",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2127511954549780481"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 250
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127511967216873588",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @masturbleeding: Cosseira no olho q n PASSA https://t.co/ltDtTIXNkc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2127511954549780481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZw2cJWMAEFp4c.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127511954549780481"
+          ],
+          "media_source_tweet_id": [
+            "2127511967216873588"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127697730843893979",
+        "created_at": "2026-12-01T09:34:04.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127697730843893979"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1461765861241458691",
+              "start": 3,
+              "username": "masturbleeding"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ltDtTIXNkc",
+              "end": 70,
+              "expanded_url": "https://x.com/masturbleeding/status/2127511967216873588/photo/1",
+              "media_key": "3_2127511954549780481",
+              "start": 47,
+              "url": "https://t.co/ltDtTIXNkc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127697730843893979",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2127511954549780481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 250
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127511967216873588",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @masturbleeding: Cosseira no olho q n PASSA https://t.co/ltDtTIXNkc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127511954549780481"
+          ]
+        },
+        "author_id": "1461765861241458691",
+        "conversation_id": "2127511967216873588",
+        "created_at": "2026-11-30T21:15:54.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T22:15:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127511967216873588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ltDtTIXNkc",
+              "end": 50,
+              "expanded_url": "https://x.com/masturbleeding/status/2127511967216873588/photo/1",
+              "media_key": "3_2127511954549780481",
+              "start": 27,
+              "url": "https://t.co/ltDtTIXNkc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127511967216873588",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2127511954549780481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 252,
+          "impression_count": 16011,
+          "like_count": 2171,
+          "quote_count": 7,
+          "reply_count": 4,
+          "retweet_count": 250
+        },
+        "reply_settings": "everyone",
+        "text": "Cosseira no olho q n PASSA https://t.co/ltDtTIXNkc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127697730843893979",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1480,
+          "following_count": 258,
+          "like_count": 3637,
+          "listed_count": 3,
+          "media_count": 160,
+          "tweet_count": 2116
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-19T18:39:01.000Z",
+        "description": "I’m scum, I can’t be considered a human, I’m human trash, the shame of society. Everyone who looks at me is sneering, pouching their lips, shaking their heads.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "guns.lol/masturbacao",
+                "end": 23,
+                "expanded_url": "http://guns.lol/masturbacao",
+                "start": 0,
+                "url": "https://t.co/seAwX0uRH2"
+              }
+            ]
+          }
+        },
+        "id": "1461765861241458691",
+        "is_identity_verified": false,
+        "location": "Lucaschorro",
+        "most_recent_tweet_id": "2127536771701628960",
+        "name": "necwose",
+        "pinned_tweet_id": "1991922925327593928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1461765861241458691/1795880177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122792588499369984/UOXel-q2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 221,
+          "like_count": 4376,
+          "listed_count": 0,
+          "media_count": 1562,
+          "tweet_count": 10656
+        },
+        "url": "https://t.co/seAwX0uRH2",
+        "username": "masturbleeding",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

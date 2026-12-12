@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127697660174115079",
+    "created_at": "2026-12-01T09:33:47.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:33:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127697660174115079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1924352193047465984",
+          "start": 3,
+          "username": "74Yawata0502"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127697660174115079",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127243266383032384",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @74Yawata0502: 我打舞萌简直是在浪费币"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127697660174115079",
+        "created_at": "2026-12-01T09:33:47.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:33:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127697660174115079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1924352193047465984",
+              "start": 3,
+              "username": "74Yawata0502"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127697660174115079",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127243266383032384",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @74Yawata0502: 我打舞萌简直是在浪费币"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1924352193047465984",
+        "conversation_id": "2127243266383032384",
+        "created_at": "2026-11-30T03:28:11.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:28:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127243266383032384"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127243266383032384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 6897,
+          "like_count": 177,
+          "quote_count": 5,
+          "reply_count": 41,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "我打舞萌简直是在浪费币"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127697660174115079",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1480,
+          "following_count": 258,
+          "like_count": 3637,
+          "listed_count": 3,
+          "media_count": 160,
+          "tweet_count": 2114
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-19T06:31:50.000Z",
+        "description": "74｜中文/其他语言会使用机器翻译｜18↑\n匿名提问箱↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/74yawata0502",
+                "end": 23,
+                "expanded_url": "https://ngl.link/74yawata0502",
+                "start": 0,
+                "url": "https://t.co/DwBl87mUip"
+              }
+            ]
+          }
+        },
+        "id": "1924352193047465984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127651173155094586",
+        "name": "ななよん",
+        "pinned_tweet_id": "2126997103763140997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1924352193047465984/1796017879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126997700042477568/2OHNyiY5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 120,
+          "like_count": 769,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 494
+        },
+        "url": "https://t.co/DwBl87mUip",
+        "username": "74Yawata0502",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

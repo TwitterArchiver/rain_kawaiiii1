@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120532763707387904"
+      ],
+      "media_source_tweet_id": [
+        "2120532788214673558"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2121420660962672743",
+    "created_at": "2026-11-14T01:51:14.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T02:51:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121420660962672743"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1628243471021789184",
+          "start": 3,
+          "username": "HdRy_7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hpJo1BlA8O",
+          "end": 42,
+          "expanded_url": "https://x.com/HdRy_7/status/2120532788214673558/video/1",
+          "media_key": "13_2120532763707387904",
+          "start": 19,
+          "url": "https://t.co/hpJo1BlA8O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121420660962672743",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "13_2120532763707387904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 255
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120532788214673558",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HdRy_7: MWAH‼️ https://t.co/hpJo1BlA8O"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6388,
+        "height": 960,
+        "media_key": "13_2120532763707387904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120532763707387904/img/OB7nlHfxrkqGuPGS.jpg",
+        "public_metrics": {
+          "view_count": 3589
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120532763707387904/vid/avc1/320x426/1VVvlWE_TkBgJ1Af.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120532763707387904/vid/avc1/480x640/tgxC0BS1mb-b13DB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120532763707387904/vid/avc1/720x960/jkSzyx5Crysu4q7I.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120532763707387904/pl/9sVvzoQtd1fcpR3X.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120532763707387904"
+          ],
+          "media_source_tweet_id": [
+            "2120532788214673558"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2121420660962672743",
+        "created_at": "2026-11-14T01:51:14.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T02:51:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121420660962672743"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1628243471021789184",
+              "start": 3,
+              "username": "HdRy_7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hpJo1BlA8O",
+              "end": 42,
+              "expanded_url": "https://x.com/HdRy_7/status/2120532788214673558/video/1",
+              "media_key": "13_2120532763707387904",
+              "start": 19,
+              "url": "https://t.co/hpJo1BlA8O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121420660962672743",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "13_2120532763707387904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 255
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120532788214673558",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HdRy_7: MWAH‼️ https://t.co/hpJo1BlA8O"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120532763707387904"
+          ]
+        },
+        "author_id": "1628243471021789184",
+        "conversation_id": "2120532788214673558",
+        "created_at": "2026-11-11T15:03:08.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T16:03:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120532788214673558"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hpJo1BlA8O",
+              "end": 30,
+              "expanded_url": "https://x.com/HdRy_7/status/2120532788214673558/video/1",
+              "media_key": "13_2120532763707387904",
+              "start": 7,
+              "url": "https://t.co/hpJo1BlA8O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120532788214673558",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "13_2120532763707387904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 204,
+          "impression_count": 12931,
+          "like_count": 1504,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 255
+        },
+        "reply_settings": "everyone",
+        "text": "MWAH‼️ https://t.co/hpJo1BlA8O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2121420660962672743",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1406,
+          "following_count": 244,
+          "like_count": 3389,
+          "listed_count": 1,
+          "media_count": 133,
+          "tweet_count": 1803
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-22T04:01:19.000Z",
+        "description": "Illustrator♡̴⟡.個人・企業様問わずお仕事受付中！hdry7illust@gmail.com or DMにて承ります。skeb→https://t.co/WZXQoju4Vw sub→@hdry_397",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "hdry_397"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@HdRy_7",
+                "end": 93,
+                "expanded_url": "https://skeb.jp/@HdRy_7",
+                "start": 70,
+                "url": "https://t.co/WZXQoju4Vw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hdry.booth.pm",
+                "end": 23,
+                "expanded_url": "https://hdry.booth.pm/",
+                "start": 0,
+                "url": "https://t.co/s6V7UL1IHc"
+              }
+            ]
+          }
+        },
+        "id": "1628243471021789184",
+        "is_identity_verified": false,
+        "location": "8/15 コミケ108 BOOTH→",
+        "most_recent_tweet_id": "2121403975086014951",
+        "name": "内出血過多@skeb 11/9 23:00〜(11PM)",
+        "pinned_tweet_id": "2088629183316701671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628243471021789184/1707136727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834262982697910273/hhqLNiGZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13648,
+          "following_count": 66,
+          "like_count": 12022,
+          "listed_count": 53,
+          "media_count": 1005,
+          "tweet_count": 3592
+        },
+        "url": "https://t.co/s6V7UL1IHc",
+        "username": "HdRy_7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

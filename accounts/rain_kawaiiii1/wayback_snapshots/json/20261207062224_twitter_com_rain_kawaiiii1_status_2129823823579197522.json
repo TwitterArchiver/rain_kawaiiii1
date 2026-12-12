@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129823823579197522",
+    "created_at": "2026-12-07T06:22:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:22:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129823823579197522"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "949885601444020224",
+          "start": 3,
+          "username": "AnarchyUnity3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129823823579197522",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 68
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129443874674516077",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AnarchyUnity3: 让我们恭喜一下中国现在把普瑞巴林搞的网络禁售，把dxm变成精二的禁毒政策让我们的未成年小孩精神病地雷妹药娘接触到丧尸烟弹，毒理神经毒性皆不明确的研究性化学品，rc，与掺了不知道什么辅料的策划药甚至有些hard drug。\n恭喜中国禁毒政策圆…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129823823579197522",
+        "created_at": "2026-12-07T06:22:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:22:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129823823579197522"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "949885601444020224",
+              "start": 3,
+              "username": "AnarchyUnity3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129823823579197522",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129443874674516077",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AnarchyUnity3: 让我们恭喜一下中国现在把普瑞巴林搞的网络禁售，把dxm变成精二的禁毒政策让我们的未成年小孩精神病地雷妹药娘接触到丧尸烟弹，毒理神经毒性皆不明确的研究性化学品，rc，与掺了不知道什么辅料的策划药甚至有些hard drug。\n恭喜中国禁毒政策圆…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "949885601444020224",
+        "conversation_id": "2129443874674516077",
+        "created_at": "2026-12-06T05:12:37.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:12:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129443874674516077"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129443874674516077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 38440,
+          "like_count": 468,
+          "quote_count": 9,
+          "reply_count": 20,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "让我们恭喜一下中国现在把普瑞巴林搞的网络禁售，把dxm变成精二的禁毒政策让我们的未成年小孩精神病地雷妹药娘接触到丧尸烟弹，毒理神经毒性皆不明确的研究性化学品，rc，与掺了不知道什么辅料的策划药甚至有些hard drug。\n恭喜中国禁毒政策圆满成功"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129823823579197522",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 265,
+          "like_count": 3856,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2287
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-07T06:09:10.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️恋人@8yellowmika8/正在期盼大麻与致幻剂合法化/提问https://t.co/Q0NvoZO8xm\ndis群组：https://t.co/qo02O9G4mC",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 59,
+                "username": "8yellowmika8"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 112,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 89,
+                "url": "https://t.co/Q0NvoZO8xm"
+              },
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 142,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 119,
+                "url": "https://t.co/qo02O9G4mC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/rdnIyxYAJs"
+              }
+            ]
+          }
+        },
+        "id": "949885601444020224",
+        "is_identity_verified": false,
+        "location": "tg找我",
+        "most_recent_tweet_id": "2129818804847063290",
+        "name": "安那其联盟的三次方🎭",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/949885601444020224/1796375636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117099876479799296/EDIOGUox_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 386,
+          "like_count": 475,
+          "listed_count": 3,
+          "media_count": 56,
+          "tweet_count": 459
+        },
+        "url": "https://t.co/rdnIyxYAJs",
+        "username": "AnarchyUnity3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

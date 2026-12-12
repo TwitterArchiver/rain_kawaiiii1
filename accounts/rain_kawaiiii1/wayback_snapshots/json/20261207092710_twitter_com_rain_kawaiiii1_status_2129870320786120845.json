@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129870320786120845",
+    "created_at": "2026-12-07T09:27:10.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T10:27:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129870320786120845"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "938283527082266624",
+          "start": 3,
+          "username": "JasonaXZX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129870320786120845",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 230
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129722165146554870",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JasonaXZX: 杀死一两个中国人叫罪犯\n\n杀死几十个中国人叫事故\n\n杀死几万个中国人叫风波\n\n杀死数千万中国人叫主席"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129870320786120845",
+        "created_at": "2026-12-07T09:27:10.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T10:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129870320786120845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "938283527082266624",
+              "start": 3,
+              "username": "JasonaXZX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129870320786120845",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 230
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129722165146554870",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JasonaXZX: 杀死一两个中国人叫罪犯\n\n杀死几十个中国人叫事故\n\n杀死几万个中国人叫风波\n\n杀死数千万中国人叫主席"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "938283527082266624",
+        "conversation_id": "2129722165146554870",
+        "created_at": "2026-12-06T23:38:27.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T00:38:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129722165146554870"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129722165146554870",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 89,
+          "impression_count": 74919,
+          "like_count": 3061,
+          "quote_count": 5,
+          "reply_count": 53,
+          "retweet_count": 230
+        },
+        "reply_settings": "everyone",
+        "text": "杀死一两个中国人叫罪犯\n\n杀死几十个中国人叫事故\n\n杀死几万个中国人叫风波\n\n杀死数千万中国人叫主席"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129870320786120845",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1552,
+          "following_count": 272,
+          "like_count": 3887,
+          "listed_count": 3,
+          "media_count": 167,
+          "tweet_count": 2318
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-06T05:46:40.000Z",
+        "description": "中国人权活动家\n自由人",
+        "id": "938283527082266624",
+        "is_identity_verified": false,
+        "location": "Frankfurt on the Main, Germany",
+        "most_recent_tweet_id": "2129735084584399029",
+        "name": "ZhangChong",
+        "pinned_tweet_id": "2116233672076460529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/938283527082266624/1789389671",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066815808639045632/eJfK11tH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1287,
+          "following_count": 142,
+          "like_count": 433,
+          "listed_count": 17,
+          "media_count": 364,
+          "tweet_count": 2549
+        },
+        "url": "",
+        "username": "JasonaXZX",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

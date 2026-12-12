@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2011024695790067712",
+        "3_2011024695815192576"
+      ],
+      "media_source_tweet_id": [
+        "2011024702882627615",
+        "2011024702882627615"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2122575515681014076",
+    "created_at": "2026-11-17T06:20:13.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T07:20:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122575515681014076"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 66,
+          "start": 62,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 72,
+          "start": 68,
+          "tag": "门槛哥"
+        },
+        {
+          "end": 76,
+          "start": 73,
+          "tag": "白虎"
+        },
+        {
+          "end": 83,
+          "start": 78,
+          "tag": "女高中生"
+        },
+        {
+          "end": 89,
+          "start": 84,
+          "tag": "线下约会"
+        },
+        {
+          "end": 94,
+          "start": 91,
+          "tag": "陪聊"
+        },
+        {
+          "end": 98,
+          "start": 95,
+          "tag": "陪玩"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1919819184860758020",
+          "start": 3,
+          "username": "gu04ym"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/D9mEvJqpEj",
+          "end": 122,
+          "expanded_url": "https://x.com/gu04ym/status/2011024702882627615/photo/1",
+          "media_key": "3_2011024695790067712",
+          "start": 99,
+          "url": "https://t.co/D9mEvJqpEj"
+        },
+        {
+          "display_url": "pic.x.com/D9mEvJqpEj",
+          "end": 122,
+          "expanded_url": "https://x.com/gu04ym/status/2011024702882627615/photo/2",
+          "media_key": "3_2011024695815192576",
+          "start": 99,
+          "url": "https://t.co/D9mEvJqpEj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122575515681014076",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2011024695790067712"
+      },
+      {
+        "media_key": "3_2011024695815192576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2011024702882627615",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @gu04ym: 07抑郁休学妹来推特生活 没有人管我我真的很缺钱 求求好心人过我门槛 只要过了门槛什么都好说🥹🥹🥹 #门槛妹  #门槛哥 #白虎  #女高中生 #线下约会  #陪聊 #陪玩 https://t.co/D9mEvJqpEj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2011024695790067712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G-iYTlMa4AATsDt.jpg",
+        "width": 1536
+      },
+      {
+        "height": 985,
+        "media_key": "3_2011024695815192576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G-iYTlSaQAAc2Ou.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2011024695790067712",
+            "3_2011024695815192576"
+          ],
+          "media_source_tweet_id": [
+            "2011024702882627615",
+            "2011024702882627615"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2122575515681014076",
+        "created_at": "2026-11-17T06:20:13.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T07:20:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122575515681014076"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 66,
+              "start": 62,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 72,
+              "start": 68,
+              "tag": "门槛哥"
+            },
+            {
+              "end": 76,
+              "start": 73,
+              "tag": "白虎"
+            },
+            {
+              "end": 83,
+              "start": 78,
+              "tag": "女高中生"
+            },
+            {
+              "end": 89,
+              "start": 84,
+              "tag": "线下约会"
+            },
+            {
+              "end": 94,
+              "start": 91,
+              "tag": "陪聊"
+            },
+            {
+              "end": 98,
+              "start": 95,
+              "tag": "陪玩"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1919819184860758020",
+              "start": 3,
+              "username": "gu04ym"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/D9mEvJqpEj",
+              "end": 122,
+              "expanded_url": "https://x.com/gu04ym/status/2011024702882627615/photo/1",
+              "media_key": "3_2011024695790067712",
+              "start": 99,
+              "url": "https://t.co/D9mEvJqpEj"
+            },
+            {
+              "display_url": "pic.x.com/D9mEvJqpEj",
+              "end": 122,
+              "expanded_url": "https://x.com/gu04ym/status/2011024702882627615/photo/2",
+              "media_key": "3_2011024695815192576",
+              "start": 99,
+              "url": "https://t.co/D9mEvJqpEj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122575515681014076",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2011024695790067712"
+          },
+          {
+            "media_key": "3_2011024695815192576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2011024702882627615",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @gu04ym: 07抑郁休学妹来推特生活 没有人管我我真的很缺钱 求求好心人过我门槛 只要过了门槛什么都好说🥹🥹🥹 #门槛妹  #门槛哥 #白虎  #女高中生 #线下约会  #陪聊 #陪玩 https://t.co/D9mEvJqpEj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2011024695790067712",
+            "3_2011024695815192576"
+          ]
+        },
+        "author_id": "1919819184860758020",
+        "conversation_id": "2011024702882627615",
+        "created_at": "2026-01-13T10:37:06.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-01-13T11:37:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2011024702882627615"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 50,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 60,
+              "start": 56,
+              "tag": "门槛哥"
+            },
+            {
+              "end": 64,
+              "start": 61,
+              "tag": "白虎"
+            },
+            {
+              "end": 71,
+              "start": 66,
+              "tag": "女高中生"
+            },
+            {
+              "end": 77,
+              "start": 72,
+              "tag": "线下约会"
+            },
+            {
+              "end": 82,
+              "start": 79,
+              "tag": "陪聊"
+            },
+            {
+              "end": 86,
+              "start": 83,
+              "tag": "陪玩"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/D9mEvJqpEj",
+              "end": 110,
+              "expanded_url": "https://x.com/gu04ym/status/2011024702882627615/photo/1",
+              "media_key": "3_2011024695790067712",
+              "start": 87,
+              "url": "https://t.co/D9mEvJqpEj"
+            },
+            {
+              "display_url": "pic.x.com/D9mEvJqpEj",
+              "end": 110,
+              "expanded_url": "https://x.com/gu04ym/status/2011024702882627615/photo/2",
+              "media_key": "3_2011024695815192576",
+              "start": 87,
+              "url": "https://t.co/D9mEvJqpEj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2011024702882627615",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2011024695790067712"
+          },
+          {
+            "media_key": "3_2011024695815192576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 33331,
+          "like_count": 108,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "reply_settings": "following",
+        "text": "07抑郁休学妹来推特生活 没有人管我我真的很缺钱 求求好心人过我门槛 只要过了门槛什么都好说🥹🥹🥹 #门槛妹  #门槛哥 #白虎  #女高中生 #线下约会  #陪聊 #陪玩 https://t.co/D9mEvJqpEj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2122575515681014076",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1427,
+          "following_count": 247,
+          "like_count": 3442,
+          "listed_count": 2,
+          "media_count": 141,
+          "tweet_count": 1849
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-06T18:19:04.000Z",
+        "description": "",
+        "id": "1919819184860758020",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121976279297819079",
+        "name": "肚子好饿",
+        "pinned_tweet_id": "2011024702882627615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919819184860758020/1768042508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009941985780797440/RzCXL382_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 926,
+          "following_count": 36,
+          "like_count": 130,
+          "listed_count": 3,
+          "media_count": 13,
+          "tweet_count": 110
+        },
+        "url": "",
+        "username": "gu04ym",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

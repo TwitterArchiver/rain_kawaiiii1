@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2126816650590650676",
+    "created_at": "2026-11-30T03:10:05.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T04:10:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127238709649309930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1720251173091860480",
+          "start": 0,
+          "username": "nyx_nyxexe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127238709649309930",
+    "in_reply_to_user_id": "1720251173091860480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126816650590650676",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nyx_nyxexe 笑死我了这不是吉他张"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2126816646127833088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYP4eKbWUAAOTFY.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2126816650590650676",
+        "created_at": "2026-11-30T03:10:05.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:10:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127238709649309930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720251173091860480",
+              "start": 0,
+              "username": "nyx_nyxexe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127238709649309930",
+        "in_reply_to_user_id": "1720251173091860480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126816650590650676",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nyx_nyxexe 笑死我了这不是吉他张"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126816646127833088"
+          ]
+        },
+        "author_id": "1720251173091860480",
+        "conversation_id": "2126816650590650676",
+        "created_at": "2026-11-28T23:12:58.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126816650590650676"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/egqfttqrjm",
+              "end": 47,
+              "expanded_url": "https://x.com/nyx_nyxexe/status/2126816650590650676/photo/1",
+              "media_key": "3_2126816646127833088",
+              "start": 24,
+              "url": "https://t.co/egqfttqrjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126816650590650676",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2126816646127833088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1339,
+          "impression_count": 262442,
+          "like_count": 45237,
+          "quote_count": 64,
+          "reply_count": 42,
+          "retweet_count": 6889
+        },
+        "reply_settings": "everyone",
+        "text": "Yo en cualquier cámara: https://t.co/egqfttqrjm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127238709649309930",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 257,
+          "like_count": 3604,
+          "listed_count": 3,
+          "media_count": 158,
+          "tweet_count": 2080
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T01:27:29.000Z",
+        "description": "|  DNI: cuentas porno/NSFW | ig: nyxx_nyxx.exe\nvendeme un cigarro suelto | muerte a los p2filos\n#subtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 103,
+                "start": 96,
+                "tag": "subtwt"
+              }
+            ]
+          }
+        },
+        "id": "1720251173091860480",
+        "is_identity_verified": false,
+        "location": "el fracaso",
+        "most_recent_tweet_id": "2127218262140182904",
+        "name": "Luxty novio de Lorna 🧣",
+        "pinned_tweet_id": "2120257406546665769",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720251173091860480/1794461227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120743871768416256/vvK96Hx7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 958,
+          "like_count": 27971,
+          "listed_count": 14,
+          "media_count": 362,
+          "tweet_count": 4378
+        },
+        "url": "",
+        "username": "nyx_nyxexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

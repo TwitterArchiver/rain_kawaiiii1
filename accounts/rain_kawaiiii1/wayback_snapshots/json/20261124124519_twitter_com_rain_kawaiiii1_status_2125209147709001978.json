@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125209147709001978",
+    "created_at": "2026-11-24T12:45:19.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:45:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125209147709001978"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ovocutey/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/ovocutey/status/2124848839035416720",
+          "start": 5,
+          "url": "https://t.co/kUriIZb8n5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125209147709001978",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124848839035416720",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "👿我也要 https://t.co/kUriIZb8n5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125209147709001978",
+        "created_at": "2026-11-24T12:45:19.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:45:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125209147709001978"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ovocutey/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/ovocutey/status/2124848839035416720",
+              "start": 5,
+              "url": "https://t.co/kUriIZb8n5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125209147709001978",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124848839035416720",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "👿我也要 https://t.co/kUriIZb8n5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065049001528025088",
+        "conversation_id": "2124848839035416720",
+        "created_at": "2026-11-23T12:53:35.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:53:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124848839035416720"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124848839035416720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 13584,
+          "like_count": 48,
+          "quote_count": 10,
+          "reply_count": 9,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我命令推特上的贱狗臭m现在立刻都来当我的atm奴，我缺钱花了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125209147709001978",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1436,
+          "following_count": 253,
+          "like_count": 3520,
+          "listed_count": 3,
+          "media_count": 146,
+          "tweet_count": 1940
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "奶家萌妹 奶龙是我老公（热恋中💕）\n一个什么都发的账号   蓝v卢关💍\n谢谢你的关注和喜欢 ♡\n恶意举报我的人这辈子不能发财💢\n祝你天天开心心想事成呀！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ovocutey/pop",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ovocutey/pop",
+                "start": 0,
+                "url": "https://t.co/BGRh4lGIzb"
+              }
+            ]
+          }
+        },
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "location": "奶蛙帝国",
+        "most_recent_tweet_id": "2125200646123253777",
+        "name": "优乐美",
+        "pinned_tweet_id": "2124750829844681124",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119727993618829312/SPvWGaw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4506,
+          "following_count": 1353,
+          "like_count": 12259,
+          "listed_count": 3,
+          "media_count": 1441,
+          "tweet_count": 8164
+        },
+        "url": "https://t.co/BGRh4lGIzb",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

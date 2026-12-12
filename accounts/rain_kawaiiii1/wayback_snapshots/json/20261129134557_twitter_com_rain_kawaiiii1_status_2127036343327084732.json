@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127036343327084732",
+    "created_at": "2026-11-29T13:45:57.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T14:45:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127036343327084732"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1839429620489437184",
+          "start": 3,
+          "username": "lovexuyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127036343327084732",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126324884280352951",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lovexuyu: xhs上的重力系轻浮系好像就是发一堆尬的要死的弱智小文案 感觉你们玩光遇"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127036343327084732",
+        "created_at": "2026-11-29T13:45:57.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:45:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127036343327084732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1839429620489437184",
+              "start": 3,
+              "username": "lovexuyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127036343327084732",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126324884280352951",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lovexuyu: xhs上的重力系轻浮系好像就是发一堆尬的要死的弱智小文案 感觉你们玩光遇"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839429620489437184",
+        "conversation_id": "2126324884280352951",
+        "created_at": "2026-11-27T14:38:52.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:38:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126324884280352951"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126324884280352951",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 77903,
+          "like_count": 3279,
+          "quote_count": 11,
+          "reply_count": 68,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "xhs上的重力系轻浮系好像就是发一堆尬的要死的弱智小文案 感觉你们玩光遇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127036343327084732",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 257,
+          "like_count": 3597,
+          "listed_count": 3,
+          "media_count": 157,
+          "tweet_count": 2069
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T22:19:44.000Z",
+        "description": "no人 ə^o7！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lovexuyu/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lovexuyu/bit",
+                "start": 0,
+                "url": "https://t.co/J08CZhT4VG"
+              }
+            ]
+          }
+        },
+        "id": "1839429620489437184",
+        "is_identity_verified": false,
+        "location": "神总是忧郁的",
+        "most_recent_tweet_id": "2126996402563887593",
+        "name": "稚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839429620489437184/1795695653",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125927723008688128/S2e95PUd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1791,
+          "following_count": 50,
+          "like_count": 2293,
+          "listed_count": 1,
+          "media_count": 143,
+          "tweet_count": 2013
+        },
+        "url": "https://t.co/J08CZhT4VG",
+        "username": "lovexuyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

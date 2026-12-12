@@ -1,0 +1,464 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2115004724835750319",
+    "created_at": "2026-10-27T08:56:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T09:56:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115004724835750319"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 110,
+          "start": 107,
+          "tag": "上海"
+        },
+        {
+          "end": 116,
+          "start": 111,
+          "tag": "电子宠物"
+        },
+        {
+          "end": 120,
+          "start": 117,
+          "tag": "萝莉"
+        },
+        {
+          "end": 124,
+          "start": 121,
+          "tag": "少萝"
+        },
+        {
+          "end": 128,
+          "start": 125,
+          "tag": "幼女"
+        },
+        {
+          "end": 132,
+          "start": 129,
+          "tag": "反差"
+        },
+        {
+          "end": 136,
+          "start": 133,
+          "tag": "非绿"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2113892661274841088",
+          "start": 3,
+          "username": "5ww3j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115004724835750319",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114251322862031154",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @5ww3j: 爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n家里人重男轻女 一个人离家出走 被中介被到上海来爸爸们救救彤彤吧\n宝宝可以找我互转窝\n #上海 #电子宠物 #萝莉 #少萝 #幼女 #反差 #非绿  #…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 586,
+        "media_key": "3_2114251292839137281",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdUWVuWUAEg2gE.jpg",
+        "width": 820
+      },
+      {
+        "height": 1750,
+        "media_key": "3_2114251292826603520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdUWVrXEAAEShd.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1749,
+        "media_key": "3_2114251292822441984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdUWVqXkAApPaK.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1824,
+        "media_key": "3_2114251292830838785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdUWVsXsAEZNZ8.jpg",
+        "width": 1435
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2115004724835750319",
+        "created_at": "2026-10-27T08:56:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115004724835750319"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 110,
+              "start": 107,
+              "tag": "上海"
+            },
+            {
+              "end": 116,
+              "start": 111,
+              "tag": "电子宠物"
+            },
+            {
+              "end": 120,
+              "start": 117,
+              "tag": "萝莉"
+            },
+            {
+              "end": 124,
+              "start": 121,
+              "tag": "少萝"
+            },
+            {
+              "end": 128,
+              "start": 125,
+              "tag": "幼女"
+            },
+            {
+              "end": 132,
+              "start": 129,
+              "tag": "反差"
+            },
+            {
+              "end": 136,
+              "start": 133,
+              "tag": "非绿"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2113892661274841088",
+              "start": 3,
+              "username": "5ww3j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115004724835750319",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114251322862031154",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @5ww3j: 爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n家里人重男轻女 一个人离家出走 被中介被到上海来爸爸们救救彤彤吧\n宝宝可以找我互转窝\n #上海 #电子宠物 #萝莉 #少萝 #幼女 #反差 #非绿  #…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114251292839137281",
+            "3_2114251292826603520",
+            "3_2114251292822441984",
+            "3_2114251292830838785"
+          ]
+        },
+        "author_id": "2113892661274841088",
+        "conversation_id": "2114251322862031154",
+        "created_at": "2026-10-25T07:02:50.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:02:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114251322862031154"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 99,
+              "start": 96,
+              "tag": "上海"
+            },
+            {
+              "end": 105,
+              "start": 100,
+              "tag": "电子宠物"
+            },
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "萝莉"
+            },
+            {
+              "end": 113,
+              "start": 110,
+              "tag": "少萝"
+            },
+            {
+              "end": 117,
+              "start": 114,
+              "tag": "幼女"
+            },
+            {
+              "end": 121,
+              "start": 118,
+              "tag": "反差"
+            },
+            {
+              "end": 125,
+              "start": 122,
+              "tag": "非绿"
+            },
+            {
+              "end": 130,
+              "start": 127,
+              "tag": "缺钱"
+            },
+            {
+              "end": 134,
+              "start": 131,
+              "tag": "乞讨"
+            },
+            {
+              "end": 138,
+              "start": 135,
+              "tag": "卖身"
+            },
+            {
+              "end": 144,
+              "start": 139,
+              "tag": "线下约会"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/knam6ezxqZ",
+              "end": 168,
+              "expanded_url": "https://x.com/5ww3j/status/2114251322862031154/photo/1",
+              "media_key": "3_2114251292839137281",
+              "start": 145,
+              "url": "https://t.co/knam6ezxqZ"
+            },
+            {
+              "display_url": "pic.x.com/knam6ezxqZ",
+              "end": 168,
+              "expanded_url": "https://x.com/5ww3j/status/2114251322862031154/photo/1",
+              "media_key": "3_2114251292826603520",
+              "start": 145,
+              "url": "https://t.co/knam6ezxqZ"
+            },
+            {
+              "display_url": "pic.x.com/knam6ezxqZ",
+              "end": 168,
+              "expanded_url": "https://x.com/5ww3j/status/2114251322862031154/photo/1",
+              "media_key": "3_2114251292822441984",
+              "start": 145,
+              "url": "https://t.co/knam6ezxqZ"
+            },
+            {
+              "display_url": "pic.x.com/knam6ezxqZ",
+              "end": 168,
+              "expanded_url": "https://x.com/5ww3j/status/2114251322862031154/photo/1",
+              "media_key": "3_2114251292830838785",
+              "start": 145,
+              "url": "https://t.co/knam6ezxqZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114251322862031154",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114251292839137281"
+          },
+          {
+            "media_key": "3_2114251292826603520"
+          },
+          {
+            "media_key": "3_2114251292822441984"
+          },
+          {
+            "media_key": "3_2114251292830838785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1386,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "爸爸们好 我系彤彤 可爱萌妹子\n04/43/162 /上海 全国✈️ 可以验证\n会好好服务主人 我很乖\n家里人重男轻女 一个人离家出走 被中介被到上海来爸爸们救救彤彤吧\n宝宝可以找我互转窝\n #上海 #电子宠物 #萝莉 #少萝 #幼女 #反差 #非绿  #缺钱 #乞讨 #卖身 #线下约会 https://t.co/knam6ezxqZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2115004724835750319",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1200,
+          "following_count": 215,
+          "like_count": 3101,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 1592
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T07:18:54.000Z",
+        "description": "彤彤又回来啦之前号被冻结了还有一个上不去啦 可验证 视频和语音指定手势 直接发口令减20元 也可以vx赞赏码\n找个金主爸爸\n代付到指定金额可以免费线下",
+        "id": "2113892661274841088",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2114957527137878363",
+        "name": "彤彤",
+        "pinned_tweet_id": "2114251322862031154",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114247473086541824/A1vmMMaY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 5,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "5ww3j",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

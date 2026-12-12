@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2123698738204209355",
+    "created_at": "2026-11-20T08:43:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T09:43:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123698738204209355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2054891776046137345",
+          "start": 3,
+          "username": "CelestanLovers_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123698738204209355",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123464079239237772",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CelestanLovers_: 前世账号被msk所害 转评赞抽3个25r \nWant to be moots\n想要互fo...这是我的照片建政/餐券/药圈oder/亚文化神人都来\n🚪25聊天位 52图包 可谈线下 有意私信\n我是个精神病割o抽吸喝\n我是Stan Msr…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123464054748430337",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgPTqSXQAEcrXk.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2123698738204209355",
+        "created_at": "2026-11-20T08:43:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T09:43:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123698738204209355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2054891776046137345",
+              "start": 3,
+              "username": "CelestanLovers_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123698738204209355",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123464079239237772",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CelestanLovers_: 前世账号被msk所害 转评赞抽3个25r \nWant to be moots\n想要互fo...这是我的照片建政/餐券/药圈oder/亚文化神人都来\n🚪25聊天位 52图包 可谈线下 有意私信\n我是个精神病割o抽吸喝\n我是Stan Msr…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123464054748430337"
+          ]
+        },
+        "author_id": "2054891776046137345",
+        "conversation_id": "2123464079239237772",
+        "created_at": "2026-11-19T17:11:03.000Z",
+        "display_text_range": [
+          0,
+          190
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T18:11:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123464079239237772"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 145,
+              "start": 139,
+              "tag": "病み垢女子"
+            },
+            {
+              "end": 158,
+              "start": 146,
+              "tag": "病み垢さんと繋がりたい"
+            },
+            {
+              "end": 165,
+              "start": 159,
+              "tag": "地雷系女子"
+            },
+            {
+              "end": 170,
+              "start": 166,
+              "tag": "地雷系"
+            },
+            {
+              "end": 180,
+              "start": 171,
+              "tag": "jiraikei"
+            },
+            {
+              "end": 190,
+              "start": 181,
+              "tag": "jiraitwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u2LXUiRgPC",
+              "end": 214,
+              "expanded_url": "https://x.com/CelestanLovers_/status/2123464079239237772/photo/1",
+              "media_key": "3_2123464054748430337",
+              "start": 191,
+              "url": "https://t.co/u2LXUiRgPC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123464079239237772",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123464054748430337"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2392,
+          "like_count": 50,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "前世账号被msk所害 转评赞抽3个25r \nWant to be moots\n想要互fo...这是我的照片建政/餐券/药圈oder/亚文化神人都来\n🚪25聊天位 52图包 可谈线下 有意私信\n我是个精神病割o抽吸喝\n我是Stan Msrsh梦女 non sharing 最重要\n#病み垢女子 #病み垢さんと繋がりたい #地雷系女子 #地雷系 #jiraikei #jiraitwt https://t.co/u2LXUiRgPC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2123698738204209355",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1425,
+          "following_count": 248,
+          "like_count": 3474,
+          "listed_count": 2,
+          "media_count": 141,
+          "tweet_count": 1880
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-14T11:50:03.000Z",
+        "description": "Stan Marsh's GF | I love STYLE | CHN/ENG | She/Her | LGBTQ+Friendly | oder/Mental Illness | 重抑重焦精神病 讨厌健全逼粉蛆 | 毒虫/药圈/餐券/鉴证/同人 欢迎互fo 直fo会回 | 过🚪私 25聊天 52图包加线下纯绿半绿",
+        "id": "2054891776046137345",
+        "is_identity_verified": false,
+        "location": "宇宙保養センター",
+        "most_recent_tweet_id": "2123464100793466880",
+        "name": "Celesteさとう🇺🇸🇺🇸",
+        "pinned_tweet_id": "2123464079239237772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054891776046137345/1778759596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112435813405380608/aEoWMTWM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 58,
+          "like_count": 16,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "CelestanLovers_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129822834465861736",
+    "created_at": "2026-12-07T06:18:28.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:18:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129822834465861736"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1832635046458748932",
+          "start": 3,
+          "username": "Xisne008"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129822834465861736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 283
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129494667960135921",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xisne008: 都是同一个生殖器咋还分高低贵贱？我说你长得很屌，你听了高兴。我说你长得像个鸡巴，你就骂我？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129822834465861736",
+        "created_at": "2026-12-07T06:18:28.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:18:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129822834465861736"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1832635046458748932",
+              "start": 3,
+              "username": "Xisne008"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129822834465861736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 283
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129494667960135921",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xisne008: 都是同一个生殖器咋还分高低贵贱？我说你长得很屌，你听了高兴。我说你长得像个鸡巴，你就骂我？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1832635046458748932",
+        "conversation_id": "2129494667960135921",
+        "created_at": "2026-12-06T08:34:27.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129494667960135921"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129494667960135921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 302267,
+          "like_count": 6137,
+          "quote_count": 14,
+          "reply_count": 148,
+          "retweet_count": 283
+        },
+        "reply_settings": "everyone",
+        "text": "都是同一个生殖器咋还分高低贵贱？我说你长得很屌，你听了高兴。我说你长得像个鸡巴，你就骂我？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129822834465861736",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1548,
+          "following_count": 265,
+          "like_count": 3850,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2280
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T04:20:32.000Z",
+        "description": "老子爱发啥发啥。骂我的人死全家\n不聊骚，女孩子可以来找我互关呀。",
+        "id": "1832635046458748932",
+        "is_identity_verified": false,
+        "location": "加v有🚪",
+        "most_recent_tweet_id": "2129821987677798434",
+        "name": "猫猫泪",
+        "pinned_tweet_id": "2128071748583395416",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832635046458748932/1752658504",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127778195004882944/ku7q9jfe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2491,
+          "following_count": 92,
+          "like_count": 77,
+          "listed_count": 3,
+          "media_count": 8,
+          "tweet_count": 478
+        },
+        "url": "",
+        "username": "Xisne008",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2119783673310675222",
+    "created_at": "2026-11-09T13:26:26.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T14:26:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119783673310675222"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/_dimmoire_/sta…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/_dimmoire_/status/2119746854464458953",
+          "start": 10,
+          "url": "https://t.co/aWsSAKEunp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119783673310675222",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119746854464458953",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "没有喜欢的我一直哭 https://t.co/aWsSAKEunp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2119746845824176129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrahn8a0AE2ypp.jpg",
+        "width": 3276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2119783673310675222",
+        "created_at": "2026-11-09T13:26:26.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:26:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119783673310675222"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_dimmoire_/sta…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/_dimmoire_/status/2119746854464458953",
+              "start": 10,
+              "url": "https://t.co/aWsSAKEunp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119783673310675222",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119746854464458953",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没有喜欢的我一直哭 https://t.co/aWsSAKEunp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119746845824176129"
+          ]
+        },
+        "author_id": "1334982574754516992",
+        "conversation_id": "2119746854464458953",
+        "created_at": "2026-11-09T11:00:07.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:00:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119746854464458953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "過去のSSシーズンに発売されたDimMoireアイテムの中で、再販を希望するアイテムにチェックを入れて送信してください。 アンケートの結果は、今後の再販ラインナップを検討する際の参考とさせていただきます。 ・複数選択可 ・お一人様一回限りのご回答でお願いいたします ・※ご回答いただいたアイテムが必ず再販されるわけではありません。あらかじめご了承ください",
+              "display_url": "forms.gle/EncQZE8WmUrghC…",
+              "end": 93,
+              "expanded_url": "https://forms.gle/EncQZE8WmUrghCVs6",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2119746901725806592/8uGDXBYo?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119746901725806592/8uGDXBYo?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 70,
+              "status": 200,
+              "title": "あなたの“欲しい！”を聞かせて♥︎ DimMoire再販リクエストアンケート❢",
+              "unwound_url": "https://docs.google.com/forms/d/e/1FAIpQLSeUQTjnWYNhO4F8auSHPO8oXjY8YoE2oSWdlrtPdkuf_1ZyUQ/viewform?usp=send_form",
+              "url": "https://t.co/qu00EyYPIM"
+            },
+            {
+              "display_url": "pic.x.com/LULUX5uIwN",
+              "end": 161,
+              "expanded_url": "https://x.com/_DimMoire_/status/2119746854464458953/photo/1",
+              "media_key": "3_2119746845824176129",
+              "start": 138,
+              "url": "https://t.co/LULUX5uIwN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119746854464458953",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119746845824176129"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 9058,
+          "like_count": 145,
+          "quote_count": 12,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "【あなたの“欲しい！”を聞かせて❤︎\nDimMoire再販リクエストアンケート❢】\n\nぜひこちらからアンケートにご参加ください💀🖤\n↓↓↓\nhttps://t.co/qu00EyYPIM\n\nアンケートの結果は、今後の再販ラインナップを検討する際の参考とさせていただきます❤︎ https://t.co/LULUX5uIwN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2119783673310675222",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1359,
+          "following_count": 235,
+          "like_count": 3328,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1760
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-04T22:07:17.000Z",
+        "description": "魅せびらかしたくなるお洋服 .. “ディムモアール‘’",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dimmoire.jp",
+                "end": 23,
+                "expanded_url": "https://www.dimmoire.jp/",
+                "start": 0,
+                "url": "https://t.co/7HrQNTi7UL"
+              }
+            ]
+          }
+        },
+        "id": "1334982574754516992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119746854464458953",
+        "name": "DimMoire",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1334982574754516992/1707565144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995451225329008640/iTkZd1jI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37801,
+          "following_count": 182,
+          "like_count": 4152,
+          "listed_count": 278,
+          "media_count": 971,
+          "tweet_count": 3602
+        },
+        "url": "https://t.co/7HrQNTi7UL",
+        "username": "_DimMoire_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125097936879255552"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2125098226818908207",
+    "created_at": "2026-11-24T05:24:34.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T06:23:51.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125098048770695561",
+      "2125098226818908207"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/wOHvdJ4692",
+          "end": 88,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2125098226818908207/video/1",
+          "media_key": "13_2125097936879255552",
+          "start": 65,
+          "url": "https://t.co/wOHvdJ4692"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125098226818908207",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2125097936879255552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这是这个人在脑子里学了半个月二步的成果 完全不会跳等我练一下再学成归来\n世界上最不标准的二步 很傻 仅供娱乐\n不要骂我 谢谢你们 https://t.co/wOHvdJ4692"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13419,
+        "height": 1920,
+        "media_key": "13_2125097936879255552",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125097936879255552/img/zjDB0C2Vo9sG-Riz.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125097936879255552/vid/avc1/320x568/rN8gebbOGpRqtGJJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125097936879255552/vid/avc1/720x1280/NpcdFO1CiG4ZnH7I.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125097936879255552/vid/avc1/480x852/iJEu9lcPfE54bBfk.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125097936879255552/vid/avc1/1080x1920/QltaWBZ4tKvCCrWo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125097936879255552/pl/sWPTJSSb5A8utfZn.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125097936879255552"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125098048770695561",
+        "created_at": "2026-11-24T05:23:51.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:23:51.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125098048770695561",
+          "2125098226818908207"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0vvdkKGRZy",
+              "end": 89,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2125098048770695561/video/1",
+              "media_key": "13_2125097936879255552",
+              "start": 66,
+              "url": "https://t.co/0vvdkKGRZy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125098048770695561",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125097936879255552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是这个人在脑子里学了半个月二步的成果 完全不会跳等我练一下再学成\n归来\n世界上最不标准的二步 很傻 仅供娱乐\n不要骂我 谢谢你们 https://t.co/0vvdkKGRZy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125097936879255552"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2125098226818908207",
+        "created_at": "2026-11-24T05:24:34.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:23:51.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125098048770695561",
+          "2125098226818908207"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wOHvdJ4692",
+              "end": 88,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2125098226818908207/video/1",
+              "media_key": "13_2125097936879255552",
+              "start": 65,
+              "url": "https://t.co/wOHvdJ4692"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125098226818908207",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125097936879255552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是这个人在脑子里学了半个月二步的成果 完全不会跳等我练一下再学成归来\n世界上最不标准的二步 很傻 仅供娱乐\n不要骂我 谢谢你们 https://t.co/wOHvdJ4692"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125098226818908207",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 248,
+          "like_count": 3501,
+          "listed_count": 2,
+          "media_count": 146,
+          "tweet_count": 1918
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

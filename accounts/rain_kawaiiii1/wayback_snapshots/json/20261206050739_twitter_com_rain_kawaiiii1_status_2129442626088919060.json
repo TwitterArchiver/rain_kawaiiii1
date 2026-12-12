@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2129163457383780403",
+    "created_at": "2026-12-06T05:07:39.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T06:07:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129442626088919060"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2003823911029583872",
+          "start": 0,
+          "username": "AAlex86083"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129442626088919060",
+    "in_reply_to_user_id": "2003823911029583872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129163457383780403",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AAlex86083 苹果奶绿我记得挺好喝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129163457383780403",
+        "created_at": "2026-12-06T05:07:39.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:07:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129442626088919060"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2003823911029583872",
+              "start": 0,
+              "username": "AAlex86083"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129442626088919060",
+        "in_reply_to_user_id": "2003823911029583872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129163457383780403",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AAlex86083 苹果奶绿我记得挺好喝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2003823911029583872",
+        "conversation_id": "2129163457383780403",
+        "created_at": "2026-12-05T10:38:20.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T11:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129163457383780403"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129163457383780403",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 298,
+          "impression_count": 105117,
+          "like_count": 779,
+          "quote_count": 9,
+          "reply_count": 529,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "一点点有什么推荐的奶茶呀。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2129442626088919060",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 254,
+          "like_count": 3791,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 2239
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-24T13:43:59.000Z",
+        "description": "不聊骚不卡泡。只是一个傻逼。",
+        "id": "2003823911029583872",
+        "is_identity_verified": false,
+        "location": "玄武中专",
+        "most_recent_tweet_id": "2129373229014012058",
+        "name": "一只坤。",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2003823911029583872/1780702027",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063468222901616640/uEWnNXXv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 52,
+          "like_count": 2445,
+          "listed_count": 0,
+          "media_count": 324,
+          "tweet_count": 3044
+        },
+        "url": "",
+        "username": "AAlex86083",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

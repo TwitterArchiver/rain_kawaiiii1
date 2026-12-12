@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2126682305599336738",
+    "created_at": "2026-11-29T05:46:04.000Z",
+    "display_text_range": [
+      29,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:46:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126915577637953788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "622968759",
+          "start": 0,
+          "username": "dreamolly2026"
+        },
+        {
+          "end": 28,
+          "id": "2061887387266125824",
+          "start": 15,
+          "username": "Kumorimomoko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126915577637953788",
+    "in_reply_to_user_id": "622968759",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126891339581395309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dreamolly2026 @Kumorimomoko 我靠笑死我了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2126682305599336738",
+        "created_at": "2026-11-29T05:46:04.000Z",
+        "display_text_range": [
+          29,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126915577637953788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "622968759",
+              "start": 0,
+              "username": "dreamolly2026"
+            },
+            {
+              "end": 28,
+              "id": "2061887387266125824",
+              "start": 15,
+              "username": "Kumorimomoko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126915577637953788",
+        "in_reply_to_user_id": "622968759",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126891339581395309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dreamolly2026 @Kumorimomoko 我靠笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "622968759",
+        "conversation_id": "2126682305599336738",
+        "created_at": "2026-11-29T04:09:45.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:09:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126891339581395309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2061887387266125824",
+              "start": 0,
+              "username": "Kumorimomoko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126891339581395309",
+        "in_reply_to_user_id": "2061887387266125824",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126682305599336738",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kumorimomoko 沐鸡卡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2126915577637953788",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 257,
+          "like_count": 3591,
+          "listed_count": 3,
+          "media_count": 157,
+          "tweet_count": 2060
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-30T15:09:15.000Z",
+        "description": "无性别小蛇\n飘飘\n随心🎹💊📖🩸\n蛇飘飘是一只锦鲤，游走似蛇，无拘无束，故名蛇飘飘。",
+        "id": "622968759",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126892531820691749",
+        "name": "蛇飘飘",
+        "pinned_tweet_id": "2118212931276181592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/622968759/1794535669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121270861936386048/RNEEijPB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 379,
+          "following_count": 1083,
+          "like_count": 9506,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 4485
+        },
+        "url": "",
+        "username": "dreamolly2026",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T19:08:37.000Z",
+        "description": "桃糍/Kumori｜爱好欧迪歌手日风早巽｜你的态度=我的态度｜不回你评论是因为我智商低不知道该回什么｜友一切除了对我有恶意的\n希望大家都能幸福\n🚪52纯绿可以获得一个电子宠物\n男朋友@zka2in",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 91,
+                "username": "zka2in"
+              }
+            ]
+          }
+        },
+        "id": "2061887387266125824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126834094231404974",
+        "name": "普瑞巴林女儿8964",
+        "pinned_tweet_id": "2124785165797138718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061887387266125824/1793435006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1018,
+          "following_count": 552,
+          "like_count": 748,
+          "listed_count": 1,
+          "media_count": 199,
+          "tweet_count": 1748
+        },
+        "url": "",
+        "username": "Kumorimomoko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

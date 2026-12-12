@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2121639981957652588",
+    "created_at": "2026-11-16T02:02:38.000Z",
+    "display_text_range": [
+      8,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T03:02:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122148307757936724"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2105918859022860288",
+          "start": 0,
+          "username": "wintcb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122148307757936724",
+    "in_reply_to_user_id": "2105918859022860288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121939245938176464",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wintcb 草（（纯糊的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2121639981957652588",
+        "created_at": "2026-11-16T02:02:38.000Z",
+        "display_text_range": [
+          8,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:02:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122148307757936724"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2105918859022860288",
+              "start": 0,
+              "username": "wintcb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122148307757936724",
+        "in_reply_to_user_id": "2105918859022860288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121939245938176464",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wintcb 草（（纯糊的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105918859022860288",
+        "conversation_id": "2121639981957652588",
+        "created_at": "2026-11-15T12:11:54.000Z",
+        "display_text_range": [
+          26,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:11:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121939245938176464"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2043915964559835136",
+              "start": 0,
+              "username": "rain_kawaiiii1"
+            },
+            {
+              "end": 25,
+              "id": "1903653228291694592",
+              "start": 16,
+              "username": "uink1125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121939245938176464",
+        "in_reply_to_user_id": "2043915964559835136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121814624358244775",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rain_kawaiiii1 @uink1125 !?潘?!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2122148307757936724",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1428,
+          "following_count": 245,
+          "like_count": 3431,
+          "listed_count": 1,
+          "media_count": 140,
+          "tweet_count": 1840
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T07:13:35.000Z",
+        "description": "ena推，主要玩音游和方舟，爱听术曲(≖֊≖)\n在读大学生，maimaidx爱好者",
+        "id": "2105918859022860288",
+        "is_identity_verified": false,
+        "location": "滚木",
+        "most_recent_tweet_id": "2122147554536436197",
+        "name": "wintcb",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105918859022860288/1793720493",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117643348513308673/IB8XwkGu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 118,
+          "like_count": 5330,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 870
+        },
+        "url": "",
+        "username": "wintcb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

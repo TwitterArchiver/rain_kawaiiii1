@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2124101336799334554",
+    "created_at": "2026-11-21T11:23:17.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:23:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124101336799334554"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2118365387645726720",
+          "start": 3,
+          "username": "17sisyphus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124101336799334554",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123678293639753963",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @17sisyphus: 药商们 你们可以尝试给担心列管的精活物质起名刁迈乎或者8964什么的 这样墙内就不敢乱禁公然宣称《刁迈乎是什么毒品》"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2124101336799334554",
+        "created_at": "2026-11-21T11:23:17.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:23:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124101336799334554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2118365387645726720",
+              "start": 3,
+              "username": "17sisyphus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124101336799334554",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123678293639753963",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @17sisyphus: 药商们 你们可以尝试给担心列管的精活物质起名刁迈乎或者8964什么的 这样墙内就不敢乱禁公然宣称《刁迈乎是什么毒品》"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118365387645726720",
+        "conversation_id": "2123678293639753963",
+        "created_at": "2026-11-20T07:22:15.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:22:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123678293639753963"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123678293639753963",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 4738,
+          "like_count": 228,
+          "quote_count": 8,
+          "reply_count": 29,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "药商们 你们可以尝试给担心列管的精活物质起名刁迈乎或者8964什么的 这样墙内就不敢乱禁公然宣称《刁迈乎是什么毒品》"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2124101336799334554",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1422,
+          "following_count": 248,
+          "like_count": 3482,
+          "listed_count": 2,
+          "media_count": 142,
+          "tweet_count": 1894
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T15:36:46.000Z",
+        "description": "无性别enby/🛸Trip report🛸/偏爱@Numiouoo \n药理help/互动互fo/友全部💞/社交障碍(私信若慢回致歉)\n所有内容仅供参考科普⚠️支持科学减害⚠️提倡遵循医嘱！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fanwei_17/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fanwei_17/pub",
+                "start": 0,
+                "url": "https://t.co/VK1iHCTZ0s"
+              }
+            ]
+          }
+        },
+        "id": "2118365387645726720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124029237237805171",
+        "name": "反冑的Sisyphus (3.0互fo寻回",
+        "pinned_tweet_id": "2118445191988449763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118365387645726720/1793902829",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118867069320224768/Kn5nFHLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 368,
+          "following_count": 168,
+          "like_count": 408,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 105
+        },
+        "url": "https://t.co/VK1iHCTZ0s",
+        "username": "17sisyphus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

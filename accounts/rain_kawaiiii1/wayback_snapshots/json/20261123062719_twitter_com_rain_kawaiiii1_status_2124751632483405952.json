@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2124751632483405952",
+    "created_at": "2026-11-23T06:27:19.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:27:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124751632483405952"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yuki_asukai/st…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/yuki_asukai/status/2124361479382323361",
+          "start": 4,
+          "url": "https://t.co/mWK1OqKdIB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124751632483405952",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124361479382323361",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也想 https://t.co/mWK1OqKdIB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2124751632483405952",
+        "created_at": "2026-11-23T06:27:19.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:27:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124751632483405952"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuki_asukai/st…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/yuki_asukai/status/2124361479382323361",
+              "start": 4,
+              "url": "https://t.co/mWK1OqKdIB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124751632483405952",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124361479382323361",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也想 https://t.co/mWK1OqKdIB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033502740002000898",
+        "conversation_id": "2124361479382323361",
+        "created_at": "2026-11-22T04:37:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:37:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124361479382323361"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124361479382323361",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4627,
+          "like_count": 149,
+          "quote_count": 0,
+          "reply_count": 51,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "我想和割手手嗑药药的人互关"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2124751632483405952",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 248,
+          "like_count": 3496,
+          "listed_count": 2,
+          "media_count": 144,
+          "tweet_count": 1908
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T11:16:56.000Z",
+        "description": "＝飞鸟井郁希| enby | 餐券女 | 🎸🎨 | 🚪15 | oc相关@Sunset_rock_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 36,
+                "username": "Sunset_rock_"
+              }
+            ]
+          }
+        },
+        "id": "2033502740002000898",
+        "is_identity_verified": false,
+        "location": "日本 東京",
+        "most_recent_tweet_id": "2124721762395115767",
+        "name": "郁希（2.0）",
+        "pinned_tweet_id": "2108535203434299901",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033502740002000898/1790004973",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088887521216446465/XxVZnA1W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 491,
+          "following_count": 251,
+          "like_count": 206,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 1359
+        },
+        "url": "",
+        "username": "Yuki_asukai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

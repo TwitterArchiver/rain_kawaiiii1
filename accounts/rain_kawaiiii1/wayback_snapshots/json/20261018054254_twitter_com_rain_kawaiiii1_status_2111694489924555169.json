@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2111694489924555169",
+    "created_at": "2026-10-18T05:42:54.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T06:42:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111694489924555169"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/otvtor/status/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/otvtor/status/2111687541007200755",
+          "start": 9,
+          "url": "https://t.co/Kgg6d4NSXK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111694489924555169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111687541007200755",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我来推推这个薏米 https://t.co/Kgg6d4NSXK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111687518559113217",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU44nCRXkAEnWGl.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1651,
+        "media_key": "3_2111687518626189312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU44nChXEAANl5j.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2111694489924555169",
+        "created_at": "2026-10-18T05:42:54.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:42:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111694489924555169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/otvtor/status/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/otvtor/status/2111687541007200755",
+              "start": 9,
+              "url": "https://t.co/Kgg6d4NSXK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111694489924555169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111687541007200755",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我来推推这个薏米 https://t.co/Kgg6d4NSXK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111687518559113217",
+            "3_2111687518626189312"
+          ]
+        },
+        "author_id": "2102797599933923328",
+        "conversation_id": "2111687541007200755",
+        "created_at": "2026-10-18T05:15:17.000Z",
+        "display_text_range": [
+          0,
+          181
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:15:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111687541007200755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/yimitvt",
+              "end": 181,
+              "expanded_url": "https://ngl.link/yimitvt",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2111479042344148993/WS44pEjk?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111479042344148993/WS44pEjk?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 158,
+              "status": 200,
+              "title": "@yimitvt: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/yimitvt",
+              "url": "https://t.co/vcUE4utJ4t"
+            },
+            {
+              "display_url": "pic.x.com/bTyCJW8sa1",
+              "end": 205,
+              "expanded_url": "https://x.com/oTvTor/status/2111687541007200755/photo/1",
+              "media_key": "3_2111687518559113217",
+              "start": 182,
+              "url": "https://t.co/bTyCJW8sa1"
+            },
+            {
+              "display_url": "pic.x.com/bTyCJW8sa1",
+              "end": 205,
+              "expanded_url": "https://x.com/oTvTor/status/2111687541007200755/photo/1",
+              "media_key": "3_2111687518626189312",
+              "start": 182,
+              "url": "https://t.co/bTyCJW8sa1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111687541007200755",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111687518559113217"
+          },
+          {
+            "media_key": "3_2111687518626189312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "🔝^自介^2.0\n♡我素薏米呀 请随意称呼♡\n礼貌申请互转互fo&gt;_&lt;\n-06/生理心理都是女/双相/od💊/🔪🩸/戒烟中/同类互fo大欢迎呀\n-碎碎念/（不敢发雪兔了）TT/打码果照/评论私信匿名箱都会回复的!!!!​/墙内认出我求你不要告诉别人\n-🚪请看p2!!!!\n-这是我的ngl 请随意使用!\nhttps://t.co/vcUE4utJ4t https://t.co/bTyCJW8sa1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2111694489924555169",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2111304849631609047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 193,
+          "like_count": 2870,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1428
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T16:35:16.000Z",
+        "description": "娥是薏米！\n突然解封了！备用@yimiTvT\n06/心理生理都是女/双相/od/自伤/同类互fo大欢迎呀",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 14,
+                "username": "yimiTvT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yimitvt",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yimitvt",
+                "start": 0,
+                "url": "https://t.co/dmDJo7IXTl"
+              }
+            ]
+          }
+        },
+        "id": "2102797599933923328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111694092950253915",
+        "name": "薏米TvT",
+        "pinned_tweet_id": "2111687541007200755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102797599933923328/1790362012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 159,
+          "like_count": 2904,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 719
+        },
+        "url": "https://t.co/dmDJo7IXTl",
+        "username": "oTvTor",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

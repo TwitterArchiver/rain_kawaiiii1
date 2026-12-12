@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2117120612888125703",
+    "created_at": "2026-11-02T05:04:22.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:04:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117120612888125703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2035327620112658432",
+          "start": 3,
+          "username": "hh1364915645639"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117120612888125703",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 414
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116815893758202322",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hh1364915645639: 自杀最恶心的就是落下残疾，如果怎样自杀都能直接死就好了，截瘫或者什么的后遗症太恶心了，连再次选择自杀都做不到"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2117120612888125703",
+        "created_at": "2026-11-02T05:04:22.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:04:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117120612888125703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2035327620112658432",
+              "start": 3,
+              "username": "hh1364915645639"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117120612888125703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 414
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116815893758202322",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hh1364915645639: 自杀最恶心的就是落下残疾，如果怎样自杀都能直接死就好了，截瘫或者什么的后遗症太恶心了，连再次选择自杀都做不到"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035327620112658432",
+        "conversation_id": "2116815893758202322",
+        "created_at": "2026-11-01T08:53:32.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T09:53:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116815893758202322"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116815893758202322",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 114,
+          "impression_count": 29005,
+          "like_count": 2547,
+          "quote_count": 14,
+          "reply_count": 35,
+          "retweet_count": 414
+        },
+        "reply_settings": "everyone",
+        "text": "自杀最恶心的就是落下残疾，如果怎样自杀都能直接死就好了，截瘫或者什么的后遗症太恶心了，连再次选择自杀都做不到"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2117120612888125703",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1269,
+          "following_count": 223,
+          "like_count": 3189,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 1646
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T12:09:07.000Z",
+        "description": "至高之物 @6324llbtv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "6324llbtv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hh136491564563…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hh13649156456391",
+                "start": 0,
+                "url": "https://t.co/dLk2UnfU4g"
+              }
+            ]
+          }
+        },
+        "id": "2035327620112658432",
+        "is_identity_verified": false,
+        "location": "河尾",
+        "most_recent_tweet_id": "2117091974742450566",
+        "name": "徐寒风",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035327620112658432/1774098064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075574197980692480/aAlWG56O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 266,
+          "like_count": 3837,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 1101
+        },
+        "url": "https://t.co/dLk2UnfU4g",
+        "username": "hh1364915645639",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

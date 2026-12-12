@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116885430817927168"
+      ],
+      "media_source_tweet_id": [
+        "2116885493757743474"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2117178930792894909",
+    "created_at": "2026-11-02T08:56:07.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T09:56:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117178930792894909"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "842278046748966912",
+          "start": 3,
+          "username": "rnatataki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8lcuGJtUTT",
+          "end": 41,
+          "expanded_url": "https://x.com/rnatataki/status/2116885493757743474/photo/1",
+          "media_key": "3_2116885430817927168",
+          "start": 18,
+          "url": "https://t.co/8lcuGJtUTT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117178930792894909",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2116885430817927168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 108
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116885493757743474",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rnatataki: 再掲 https://t.co/8lcuGJtUTT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2600,
+        "media_key": "3_2116885430817927168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCwFWYaMAA6R3h.jpg",
+        "width": 1735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116885430817927168"
+          ],
+          "media_source_tweet_id": [
+            "2116885493757743474"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2117178930792894909",
+        "created_at": "2026-11-02T08:56:07.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T09:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117178930792894909"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "842278046748966912",
+              "start": 3,
+              "username": "rnatataki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8lcuGJtUTT",
+              "end": 41,
+              "expanded_url": "https://x.com/rnatataki/status/2116885493757743474/photo/1",
+              "media_key": "3_2116885430817927168",
+              "start": 18,
+              "url": "https://t.co/8lcuGJtUTT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117178930792894909",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116885430817927168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 108
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116885493757743474",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rnatataki: 再掲 https://t.co/8lcuGJtUTT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116885430817927168"
+          ]
+        },
+        "author_id": "842278046748966912",
+        "conversation_id": "2116885493757743474",
+        "created_at": "2026-11-01T13:30:06.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:30:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116885493757743474"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8lcuGJtUTT",
+              "end": 26,
+              "expanded_url": "https://x.com/rnatataki/status/2116885493757743474/photo/1",
+              "media_key": "3_2116885430817927168",
+              "start": 3,
+              "url": "https://t.co/8lcuGJtUTT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116885493757743474",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116885430817927168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 11353,
+          "like_count": 1323,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 108
+        },
+        "reply_settings": "everyone",
+        "text": "再掲 https://t.co/8lcuGJtUTT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2117178930792894909",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1271,
+          "following_count": 223,
+          "like_count": 3215,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 1655
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-16T07:35:09.000Z",
+        "description": "渦になる / お仕事募集中 / skeb https://t.co/z7gZVwaSqq / FANBOX https://t.co/o3E3qVVfFZ / FA等 #のろたんあーと",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 92,
+                "start": 84,
+                "tag": "のろたんあーと"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@rnatataki",
+                "end": 44,
+                "expanded_url": "https://skeb.jp/@rnatataki",
+                "start": 21,
+                "url": "https://t.co/z7gZVwaSqq"
+              },
+              {
+                "display_url": "rnatataki.fanbox.cc",
+                "end": 77,
+                "expanded_url": "https://rnatataki.fanbox.cc/",
+                "start": 54,
+                "url": "https://t.co/o3E3qVVfFZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/rnatataki",
+                "end": 23,
+                "expanded_url": "https://lit.link/rnatataki",
+                "start": 0,
+                "url": "https://t.co/Of0neav5p8"
+              }
+            ]
+          }
+        },
+        "id": "842278046748966912",
+        "is_identity_verified": false,
+        "location": "お仕事 ▶︎ rnatataki.exe@gmail.com",
+        "most_recent_tweet_id": "2117071681680449576",
+        "name": "のろヰ COMITIA158【C30b】",
+        "pinned_tweet_id": "2116351270101643533",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/842278046748966912/1787552274",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1137491982404603906/iRcXCVNY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66378,
+          "following_count": 94,
+          "like_count": 1443,
+          "listed_count": 425,
+          "media_count": 748,
+          "tweet_count": 3277
+        },
+        "url": "https://t.co/Of0neav5p8",
+        "username": "rnatataki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

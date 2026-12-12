@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2127417914462756865",
+    "created_at": "2026-12-01T13:55:41.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T14:55:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127763568540234140"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2112517952344096768",
+          "start": 0,
+          "username": "Linsu_0211"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127763568540234140",
+    "in_reply_to_user_id": "2112517952344096768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127417914462756865",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Linsu_0211 ？！不要🥹🥹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2127417914462756865",
+        "created_at": "2026-12-01T13:55:41.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:55:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127763568540234140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2112517952344096768",
+              "start": 0,
+              "username": "Linsu_0211"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127763568540234140",
+        "in_reply_to_user_id": "2112517952344096768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127417914462756865",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Linsu_0211 ？！不要🥹🥹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112517952344096768",
+        "conversation_id": "2127417914462756865",
+        "created_at": "2026-11-30T15:02:10.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127417914462756865"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127417914462756865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 88,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "再见 一切。我准备了定时推文。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127763568540234140",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 245,
+          "like_count": 3650,
+          "listed_count": 3,
+          "media_count": 160,
+          "tweet_count": 2127
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T12:16:30.000Z",
+        "description": "這裡鱗溯 女孩子互fo大歡迎 我🔪/o/高負能/嘴髒\n一切友好\n不建政。\n我接雪兔定制\n提問箱：https://t.co/xnmQv3MTvh\n抑郁/焦虑/躁狂/精分/… 治疗中\n我接伤口定制 互fo大欢迎\n🚪52 解锁好友位 不开放朋友圈 但是消息看到都会回",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linsu_1102",
+                "end": 71,
+                "expanded_url": "https://ngl.link/linsu_1102",
+                "start": 48,
+                "url": "https://t.co/xnmQv3MTvh"
+              }
+            ]
+          }
+        },
+        "id": "2112517952344096768",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2127417914462756865",
+        "name": "鱗（接雪兔定制）",
+        "pinned_tweet_id": "2115308201096949813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112517952344096768/1792498729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112518575126908928/YEeIqCg0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 463,
+          "following_count": 84,
+          "like_count": 2684,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 454
+        },
+        "url": "",
+        "username": "Linsu_0211",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

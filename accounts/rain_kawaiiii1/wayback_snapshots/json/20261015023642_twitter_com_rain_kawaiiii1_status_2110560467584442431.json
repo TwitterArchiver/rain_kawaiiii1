@@ -1,0 +1,411 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110352366142705665",
+        "3_2110352366163648512"
+      ],
+      "media_source_tweet_id": [
+        "2110352388884512863",
+        "2110352388884512863"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2110560467584442431",
+    "created_at": "2026-10-15T02:36:42.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T03:36:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110560467584442431"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 70,
+          "start": 61,
+          "tag": "主播女孩重度依赖"
+        },
+        {
+          "end": 75,
+          "start": 71,
+          "tag": "超天酱"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2103458884392562688",
+          "start": 3,
+          "username": "KawaiiQwQsama"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CCgUm4NGpn",
+          "end": 99,
+          "expanded_url": "https://x.com/KawaiiQwQsama/status/2110352388884512863/photo/1",
+          "media_key": "3_2110352366142705665",
+          "start": 76,
+          "url": "https://t.co/CCgUm4NGpn"
+        },
+        {
+          "display_url": "pic.x.com/CCgUm4NGpn",
+          "end": 99,
+          "expanded_url": "https://x.com/KawaiiQwQsama/status/2110352388884512863/photo/1",
+          "media_key": "3_2110352366163648512",
+          "start": 76,
+          "url": "https://t.co/CCgUm4NGpn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110560467584442431",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2110352366142705665"
+      },
+      {
+        "media_key": "3_2110352366163648512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110352388884512863",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KawaiiQwQsama: 互聯網の小天使降臨人間就變成了小惡魔…魅魔😈💓\n这一套穿在我身上感觉好性感耶😇！\n #主播女孩重度依赖 #超天酱 https://t.co/CCgUm4NGpn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1746,
+        "media_key": "3_2110352366142705665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUl6S77XUAEhLEl.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1736,
+        "media_key": "3_2110352366163648512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUl6S8AW4AAH8vc.jpg",
+        "width": 1317
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110352366142705665",
+            "3_2110352366163648512"
+          ],
+          "media_source_tweet_id": [
+            "2110352388884512863",
+            "2110352388884512863"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2110560467584442431",
+        "created_at": "2026-10-15T02:36:42.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T03:36:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110560467584442431"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 70,
+              "start": 61,
+              "tag": "主播女孩重度依赖"
+            },
+            {
+              "end": 75,
+              "start": 71,
+              "tag": "超天酱"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2103458884392562688",
+              "start": 3,
+              "username": "KawaiiQwQsama"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CCgUm4NGpn",
+              "end": 99,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2110352388884512863/photo/1",
+              "media_key": "3_2110352366142705665",
+              "start": 76,
+              "url": "https://t.co/CCgUm4NGpn"
+            },
+            {
+              "display_url": "pic.x.com/CCgUm4NGpn",
+              "end": 99,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2110352388884512863/photo/1",
+              "media_key": "3_2110352366163648512",
+              "start": 76,
+              "url": "https://t.co/CCgUm4NGpn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110560467584442431",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110352366142705665"
+          },
+          {
+            "media_key": "3_2110352366163648512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110352388884512863",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KawaiiQwQsama: 互聯網の小天使降臨人間就變成了小惡魔…魅魔😈💓\n这一套穿在我身上感觉好性感耶😇！\n #主播女孩重度依赖 #超天酱 https://t.co/CCgUm4NGpn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110352366142705665",
+            "3_2110352366163648512"
+          ]
+        },
+        "author_id": "2103458884392562688",
+        "conversation_id": "2110352388884512863",
+        "created_at": "2026-10-14T12:49:52.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T13:49:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110352388884512863"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 42,
+              "tag": "主播女孩重度依赖"
+            },
+            {
+              "end": 56,
+              "start": 52,
+              "tag": "超天酱"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CCgUm4NGpn",
+              "end": 80,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2110352388884512863/photo/1",
+              "media_key": "3_2110352366142705665",
+              "start": 57,
+              "url": "https://t.co/CCgUm4NGpn"
+            },
+            {
+              "display_url": "pic.x.com/CCgUm4NGpn",
+              "end": 80,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2110352388884512863/photo/1",
+              "media_key": "3_2110352366163648512",
+              "start": 57,
+              "url": "https://t.co/CCgUm4NGpn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110352388884512863",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110352366142705665"
+          },
+          {
+            "media_key": "3_2110352366163648512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2495,
+          "like_count": 42,
+          "quote_count": 10,
+          "reply_count": 7,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "互聯網の小天使降臨人間就變成了小惡魔…魅魔😈💓\n这一套穿在我身上感觉好性感耶😇！\n #主播女孩重度依赖 #超天酱 https://t.co/CCgUm4NGpn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊\n🚪8.8 仅好友位扩列纯乞讨\n已成年休学中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2110560467584442431",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2109119512293617669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 889,
+          "following_count": 195,
+          "like_count": 2761,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 1359
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T12:19:28.000Z",
+        "description": "地雷系女子 有🚪88口令直接发or赞赏 原号8kfo\n 出原味袜orCOS服 闲置鞋 \n 四爱女S 状态之下可收锁奴 atm奴 刑奴…..各种\n私信已读不回磨磨唧唧会毕业",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KawaiiYukari",
+                "end": 23,
+                "expanded_url": "https://t.me/KawaiiYukari",
+                "start": 0,
+                "url": "https://t.co/Eju3QGUTq4"
+              }
+            ]
+          }
+        },
+        "id": "2103458884392562688",
+        "is_identity_verified": false,
+        "location": "距离你1.3k m",
+        "most_recent_tweet_id": "2110462205464363050",
+        "name": "牧濑由香里",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103458884392562688/1790338889",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459623990968321/rFq9GP7c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 49,
+          "like_count": 978,
+          "listed_count": 2,
+          "media_count": 43,
+          "tweet_count": 323
+        },
+        "url": "https://t.co/Eju3QGUTq4",
+        "username": "KawaiiQwQsama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

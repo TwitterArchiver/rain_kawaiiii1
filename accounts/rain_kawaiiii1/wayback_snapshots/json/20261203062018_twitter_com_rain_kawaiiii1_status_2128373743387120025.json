@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2128348705787117580",
+    "created_at": "2026-12-03T06:20:18.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T07:20:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128373743387120025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1699421377520951296",
+          "start": 0,
+          "username": "Maorou_K8M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128373743387120025",
+    "in_reply_to_user_id": "1699421377520951296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128348705787117580",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Maorou_K8M kry的这件好帅"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13722,
+        "height": 1440,
+        "media_key": "13_2128348650653048832",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128348650653048832/img/t5EjpKBgvDn3GvTT.jpg",
+        "public_metrics": {
+          "view_count": 3024
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348650653048832/vid/avc1/320x426/ptJRrK_Y85AiHkqL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128348650653048832/pl/ekT6NBbmIcT6isy0.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348650653048832/vid/avc1/1080x1440/AKX1ukDOiB3zlPCG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348650653048832/vid/avc1/720x960/TmGD5X1ulREQ9jYF.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348650653048832/vid/avc1/480x640/kqQiMMsgAPIOqrBC.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128348650640461824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlp0j-bUAALqeW.jpg",
+        "width": 1668
+      },
+      {
+        "duration_ms": 3876,
+        "height": 1920,
+        "media_key": "13_2128348651487719424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128348651487719424/img/sdnxv-VCguzWCANT.jpg",
+        "public_metrics": {
+          "view_count": 1286
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348651487719424/vid/avc1/720x1280/sIPlTMI8EBe1jjxg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348651487719424/vid/avc1/480x852/BTHIf-wN7TuSj7xm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128348651487719424/pl/nDmoNt0zl7vgQ3PE.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348651487719424/vid/avc1/320x568/LfLwKV2lb_MwQQCS.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128348651487719424/vid/avc1/1080x1920/TF38Lar0b4iGZ0Z-.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2128348705787117580",
+        "created_at": "2026-12-03T06:20:18.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T07:20:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128373743387120025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1699421377520951296",
+              "start": 0,
+              "username": "Maorou_K8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128373743387120025",
+        "in_reply_to_user_id": "1699421377520951296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128348705787117580",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Maorou_K8M kry的这件好帅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128348650653048832",
+            "3_2128348650640461824",
+            "13_2128348651487719424"
+          ]
+        },
+        "author_id": "1699421377520951296",
+        "conversation_id": "2128348705787117580",
+        "created_at": "2026-12-03T04:40:48.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:40:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128348705787117580"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lTsgQdNTJZ",
+              "end": 70,
+              "expanded_url": "https://x.com/Maorou_K8M/status/2128348705787117580/video/1",
+              "media_key": "13_2128348650653048832",
+              "start": 47,
+              "url": "https://t.co/lTsgQdNTJZ"
+            },
+            {
+              "display_url": "pic.x.com/lTsgQdNTJZ",
+              "end": 70,
+              "expanded_url": "https://x.com/Maorou_K8M/status/2128348705787117580/photo/2",
+              "media_key": "3_2128348650640461824",
+              "start": 47,
+              "url": "https://t.co/lTsgQdNTJZ"
+            },
+            {
+              "display_url": "pic.x.com/lTsgQdNTJZ",
+              "end": 70,
+              "expanded_url": "https://x.com/Maorou_K8M/status/2128348705787117580/video/3",
+              "media_key": "13_2128348651487719424",
+              "start": 47,
+              "url": "https://t.co/lTsgQdNTJZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128348705787117580",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128348650653048832"
+          },
+          {
+            "media_key": "3_2128348650640461824"
+          },
+          {
+            "media_key": "13_2128348651487719424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 10058,
+          "like_count": 385,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "昨天🌚 都是八百年没穿了的衣服 拿出来全套上  （我就这样戴头盔  感觉头上长了一个巨大肿瘤 https://t.co/lTsgQdNTJZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2128373743387120025",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 248,
+          "like_count": 3680,
+          "listed_count": 3,
+          "media_count": 160,
+          "tweet_count": 2150
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T13:56:58.000Z",
+        "description": "谢谢你们喜欢我 本人x有两个账号 并且第二个账号只关注了此账号一个人！\n 请叫我民子♡人体改造/自私/穿刺/分舌/药物依赖/纹身/焦虑/畏惧死亡/埋钉/净身高172 （穿鞋子180\n交朋友门槛：998/1314/5200zfb口令红包带姓 接绿色线下陪玩 只玩X/ins 禁止搬运\n快来找我玩吧(//∇//)ಣ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "link.me/maorou_k8m",
+                "end": 23,
+                "expanded_url": "https://link.me/maorou_k8m",
+                "start": 0,
+                "url": "https://t.co/bvlwJ8ThzX"
+              }
+            ]
+          }
+        },
+        "id": "1699421377520951296",
+        "is_identity_verified": false,
+        "location": "所有本人账户在这里→",
+        "most_recent_tweet_id": "2128350977443221969",
+        "name": "樁山民子",
+        "pinned_tweet_id": "2008874213504094212",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699421377520951296/1761954815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072018720705384448/HZRpTAPe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 378556,
+          "following_count": 36,
+          "like_count": 646,
+          "listed_count": 865,
+          "media_count": 748,
+          "tweet_count": 4871
+        },
+        "url": "https://t.co/bvlwJ8ThzX",
+        "username": "Maorou_K8M",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

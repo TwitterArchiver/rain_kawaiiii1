@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "Enka, Japanese folk music",
+          "id": "1138509191763546112",
+          "name": "Enka & Japanese folk music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Enka, Japanese folk music",
+          "id": "1138509191763546112",
+          "name": "Enka & Japanese folk music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1286017614041329665",
+          "name": "Folk & acoustic"
+        }
+      }
+    ],
+    "conversation_id": "2130189528556274060",
+    "created_at": "2026-12-08T06:35:35.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:35:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130189528556274060"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/de4tr0yer/stat…",
+          "end": 79,
+          "expanded_url": "https://twitter.com/de4tr0yer/status/2129966306661396797",
+          "start": 56,
+          "url": "https://t.co/oZWpiu544I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130189528556274060",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129966306661396797",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的都是kikuo神圣放逐yakui アメリカ民謡研究会还有一些主播女孩游戏里的音乐 很好飞啊🥺🥺 我喜欢碎核 https://t.co/oZWpiu544I"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Enka, Japanese folk music",
+              "id": "1138509191763546112",
+              "name": "Enka & Japanese folk music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Enka, Japanese folk music",
+              "id": "1138509191763546112",
+              "name": "Enka & Japanese folk music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1286017614041329665",
+              "name": "Folk & acoustic"
+            }
+          }
+        ],
+        "conversation_id": "2130189528556274060",
+        "created_at": "2026-12-08T06:35:35.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:35:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130189528556274060"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/de4tr0yer/stat…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/de4tr0yer/status/2129966306661396797",
+              "start": 56,
+              "url": "https://t.co/oZWpiu544I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130189528556274060",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129966306661396797",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的都是kikuo神圣放逐yakui アメリカ民謡研究会还有一些主播女孩游戏里的音乐 很好飞啊🥺🥺 我喜欢碎核 https://t.co/oZWpiu544I"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1777559798512259072",
+        "conversation_id": "2129966306661396797",
+        "created_at": "2026-12-07T15:48:35.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:48:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129966306661396797"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129966306661396797",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 599,
+          "like_count": 16,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要去整一个od歌单"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130189528556274060",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 277,
+          "like_count": 3903,
+          "listed_count": 3,
+          "media_count": 166,
+          "tweet_count": 2323
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-09T04:51:02.000Z",
+        "description": "小晴｜od蛆音游痴｜查成分回fo没回是上限了可以私信｜防炸@qhrnksi_u｜DM⭕️｜不知道怎么回的消息不回",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 29,
+                "username": "qhrnksi_u"
+              }
+            ]
+          }
+        },
+        "id": "1777559798512259072",
+        "is_identity_verified": false,
+        "location": "24時倦怠中",
+        "most_recent_tweet_id": "2130182371949625595",
+        "name": "晴霁之后定是终末的好天气",
+        "pinned_tweet_id": "2120878050703536378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1777559798512259072/1762138615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129690846689972224/UXT5pakI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 584,
+          "following_count": 484,
+          "like_count": 3103,
+          "listed_count": 2,
+          "media_count": 162,
+          "tweet_count": 2210
+        },
+        "url": "",
+        "username": "De4tr0yer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

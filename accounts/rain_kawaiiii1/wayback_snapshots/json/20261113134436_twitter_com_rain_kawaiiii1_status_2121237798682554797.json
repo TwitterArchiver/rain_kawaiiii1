@@ -1,0 +1,468 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2121237798682554797",
+    "created_at": "2026-11-13T13:44:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:44:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121237798682554797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1967855920198848520",
+          "start": 3,
+          "username": "Synthesizerchan"
+        },
+        {
+          "end": 65,
+          "id": "2076696497975099393",
+          "start": 50,
+          "username": "TalichHelfen_2"
+        },
+        {
+          "end": 82,
+          "id": "349054800",
+          "start": 75,
+          "username": "nyalra"
+        },
+        {
+          "end": 128,
+          "id": "1243086427392323584",
+          "start": 116,
+          "username": "fusazakura_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121237798682554797",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 79
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121197780249260413",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Synthesizerchan: 「The call」\n\n作曲 Talich Helfen(@TalichHelfen_2)\n作詞 にゃるら(@nyalra)\n\nIllustration / Animation 総桜しわす(@fusazakura_) https://t…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30812,
+        "height": 1080,
+        "media_key": "13_2121197355118759936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121197355118759936/img/4EFeMnucWogzfHT6.jpg",
+        "public_metrics": {
+          "view_count": 3295
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121197355118759936/vid/avc1/640x360/60GyGhIQ-ddGOF9P.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121197355118759936/pl/lNHv69NLjw42xX1b.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121197355118759936/vid/avc1/1920x1080/FpYrXkLPsXAM6U-E.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121197355118759936/vid/avc1/480x270/qKfJsqu5_u_nZra4.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121197355118759936/vid/avc1/1280x720/SiDAlw_Pq-hi37F2.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2121237798682554797",
+        "created_at": "2026-11-13T13:44:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:44:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121237798682554797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1967855920198848520",
+              "start": 3,
+              "username": "Synthesizerchan"
+            },
+            {
+              "end": 65,
+              "id": "2076696497975099393",
+              "start": 50,
+              "username": "TalichHelfen_2"
+            },
+            {
+              "end": 82,
+              "id": "349054800",
+              "start": 75,
+              "username": "nyalra"
+            },
+            {
+              "end": 128,
+              "id": "1243086427392323584",
+              "start": 116,
+              "username": "fusazakura_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121237798682554797",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 79
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121197780249260413",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Synthesizerchan: 「The call」\n\n作曲 Talich Helfen(@TalichHelfen_2)\n作詞 にゃるら(@nyalra)\n\nIllustration / Animation 総桜しわす(@fusazakura_) https://t…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121197355118759936"
+          ]
+        },
+        "author_id": "1967855920198848520",
+        "conversation_id": "2121197780249260413",
+        "created_at": "2026-11-13T11:05:35.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:05:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121197780249260413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 44,
+              "id": "2076696497975099393",
+              "start": 29,
+              "username": "TalichHelfen_2"
+            },
+            {
+              "end": 61,
+              "id": "349054800",
+              "start": 54,
+              "username": "nyalra"
+            },
+            {
+              "end": 107,
+              "id": "1243086427392323584",
+              "start": 95,
+              "username": "fusazakura_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BrdCroACSF",
+              "end": 132,
+              "expanded_url": "https://x.com/Synthesizerchan/status/2121197780249260413/video/1",
+              "media_key": "13_2121197355118759936",
+              "start": 109,
+              "url": "https://t.co/BrdCroACSF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121197780249260413",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2121197355118759936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 13734,
+          "like_count": 282,
+          "quote_count": 8,
+          "reply_count": 1,
+          "retweet_count": 79
+        },
+        "reply_settings": "everyone",
+        "text": "「The call」\n\n作曲 Talich Helfen(@TalichHelfen_2)\n作詞 にゃるら(@nyalra)\n\nIllustration / Animation 総桜しわす(@fusazakura_) https://t.co/BrdCroACSF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2121237798682554797",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1404,
+          "following_count": 242,
+          "like_count": 3388,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 1800
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T07:40:28.000Z",
+        "description": "https://t.co/Pi9BQy0EXS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@synthesizerch…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@synthesizerchan",
+                "start": 0,
+                "url": "https://t.co/Pi9BQy0EXS"
+              }
+            ]
+          }
+        },
+        "id": "1967855920198848520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121197782887448746",
+        "name": "テクノポップ・有機・シンセサイザーちゃん",
+        "pinned_tweet_id": "2115398173438943269",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967855920198848520/1761197695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980169480895418368/gNsBVPWD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9299,
+          "following_count": 0,
+          "like_count": 19,
+          "listed_count": 36,
+          "media_count": 168,
+          "tweet_count": 278
+        },
+        "url": "",
+        "username": "Synthesizerchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T15:54:07.000Z",
+        "description": "ターイッヒヘルフェンと読みます。\nhttps://t.co/FOo7pNTmbq\n御連絡・御相談はこちらへ\ninfo@corecreative.jp",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "th-portfolio-b4y.pages.dev",
+                "end": 40,
+                "expanded_url": "https://th-portfolio-b4y.pages.dev",
+                "start": 17,
+                "url": "https://t.co/FOo7pNTmbq"
+              }
+            ]
+          }
+        },
+        "id": "2076696497975099393",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121235748502581597",
+        "name": "Talich Helfen (2.0)",
+        "pinned_tweet_id": "2076705678962680073",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076704616629313540/a_ZF3sWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 723,
+          "following_count": 366,
+          "like_count": 550,
+          "listed_count": 5,
+          "media_count": 46,
+          "tweet_count": 297
+        },
+        "url": "",
+        "username": "TalichHelfen_2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-05T13:27:45.000Z",
+        "description": "◆https://t.co/2RlDkCWnQW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "nyalra.net",
+                "end": 24,
+                "expanded_url": "https://nyalra.net",
+                "start": 1,
+                "url": "https://t.co/2RlDkCWnQW"
+              }
+            ]
+          }
+        },
+        "id": "349054800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121226683470811617",
+        "name": "nyalra",
+        "pinned_tweet_id": "2088460950752096308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/349054800/1689780386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1806370210762657792/GjnpN4qn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164545,
+          "following_count": 666,
+          "like_count": 400295,
+          "listed_count": 1092,
+          "media_count": 4385,
+          "tweet_count": 44741
+        },
+        "url": "",
+        "username": "nyalra",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-26T08:05:59.000Z",
+        "description": "自称JC。 絵を描きます。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/37088255",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/37088255",
+                "start": 0,
+                "url": "https://t.co/STjPK9pk7d"
+              }
+            ]
+          }
+        },
+        "id": "1243086427392323584",
+        "is_identity_verified": false,
+        "location": "✉→fusashiwasu@gmail.com",
+        "most_recent_tweet_id": "2121200502612676871",
+        "name": "総桜しわす",
+        "pinned_tweet_id": "1358289431443038215",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243086427392323584/1667814059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1830123979559882754/9i7mUT8r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 100329,
+          "following_count": 241,
+          "like_count": 72763,
+          "listed_count": 624,
+          "media_count": 808,
+          "tweet_count": 14455
+        },
+        "url": "https://t.co/STjPK9pk7d",
+        "username": "fusazakura_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

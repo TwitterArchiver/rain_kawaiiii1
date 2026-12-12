@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130153487111794688"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2130153496137871662",
+    "created_at": "2026-12-08T04:12:24.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T05:12:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130153496137871662"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1924352193047465984",
+          "start": 5,
+          "username": "74Yawata0502"
+        },
+        {
+          "end": 40,
+          "id": "2106049731424292865",
+          "start": 25,
+          "username": "omiolliuevhneu"
+        },
+        {
+          "end": 60,
+          "id": "2047425753227333632",
+          "start": 51,
+          "username": "YuganQwQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TpgoA5UWvo",
+          "end": 97,
+          "expanded_url": "https://x.com/rain_kawaiiii1/status/2130153496137871662/photo/1",
+          "media_key": "3_2130153487111794688",
+          "start": 74,
+          "url": "https://t.co/TpgoA5UWvo"
+        },
+        {
+          "display_url": "x.com/rain_kawaiiii1…",
+          "end": 121,
+          "expanded_url": "https://twitter.com/rain_kawaiiii1/status/2129443644931461544",
+          "start": 98,
+          "url": "https://t.co/MHNGH8Wo9X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130153496137871662",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130153487111794688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129443644931461544",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "抽完了！\n@74Yawata0502（ななよん）、@omiolliuevhneu（别哭了我们抱一下）、@YuganQwQ（为何人生如此悲惨2.0） https://t.co/TpgoA5UWvo https://t.co/MHNGH8Wo9X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2532,
+        "media_key": "3_2130153487111794688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_TT3xbsAAjLD0.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130153487111794688"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2130153496137871662",
+        "created_at": "2026-12-08T04:12:24.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:12:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130153496137871662"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1924352193047465984",
+              "start": 5,
+              "username": "74Yawata0502"
+            },
+            {
+              "end": 40,
+              "id": "2106049731424292865",
+              "start": 25,
+              "username": "omiolliuevhneu"
+            },
+            {
+              "end": 60,
+              "id": "2047425753227333632",
+              "start": 51,
+              "username": "YuganQwQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TpgoA5UWvo",
+              "end": 97,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2130153496137871662/photo/1",
+              "media_key": "3_2130153487111794688",
+              "start": 74,
+              "url": "https://t.co/TpgoA5UWvo"
+            },
+            {
+              "display_url": "x.com/rain_kawaiiii1…",
+              "end": 121,
+              "expanded_url": "https://twitter.com/rain_kawaiiii1/status/2129443644931461544",
+              "start": 98,
+              "url": "https://t.co/MHNGH8Wo9X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130153496137871662",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130153487111794688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129443644931461544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "抽完了！\n@74Yawata0502（ななよん）、@omiolliuevhneu（别哭了我们抱一下）、@YuganQwQ（为何人生如此悲惨2.0） https://t.co/TpgoA5UWvo https://t.co/MHNGH8Wo9X"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2129443644931461544",
+        "created_at": "2026-12-06T05:11:42.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:11:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129443644931461544"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129443644931461544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1857,
+          "like_count": 80,
+          "quote_count": 0,
+          "reply_count": 54,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "1500fo感谢🥹！！\n这条转发抽3个5.2吧我没多少钱了TT\n我想和喜欢吃点神秘物质 手臂改造成果酱面包 名字后面带个鱼板的互fo\n不抽人机不抽小号"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130153496137871662",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1571,
+          "following_count": 277,
+          "like_count": 3893,
+          "listed_count": 3,
+          "media_count": 167,
+          "tweet_count": 2317
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-19T06:31:50.000Z",
+        "description": "74｜中文/其他语言会使用机器翻译｜18↑\n匿名提问箱↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/74yawata0502",
+                "end": 23,
+                "expanded_url": "https://ngl.link/74yawata0502",
+                "start": 0,
+                "url": "https://t.co/DwBl87mUip"
+              }
+            ]
+          }
+        },
+        "id": "1924352193047465984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130139681748836521",
+        "name": "ななよん",
+        "pinned_tweet_id": "2126997103763140997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1924352193047465984/1796017879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126997700042477568/2OHNyiY5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 140,
+          "like_count": 954,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 552
+        },
+        "url": "https://t.co/DwBl87mUip",
+        "username": "74Yawata0502",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T15:55:46.000Z",
+        "description": "od区",
+        "id": "2106049731424292865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130013913668620511",
+        "name": "别哭了我们抱一下",
+        "pinned_tweet_id": "2109644826501423200",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119025390459256833/bjcvN_f-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 32,
+          "like_count": 74,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 157
+        },
+        "url": "",
+        "username": "omiolliuevhneu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T21:23:13.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuganqwq",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuganqwq",
+                "start": 0,
+                "url": "https://t.co/19gBB152pa"
+              }
+            ]
+          }
+        },
+        "id": "2047425753227333632",
+        "is_identity_verified": false,
+        "location": "距离你4.5km",
+        "most_recent_tweet_id": "2130148792330789237",
+        "name": "为何人生如此悲惨2.0",
+        "pinned_tweet_id": "2105458187768131727",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047425753227333632/1786741767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109788942400892928/zH3CWPi0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 959,
+          "following_count": 768,
+          "like_count": 9604,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 2547
+        },
+        "url": "https://t.co/19gBB152pa",
+        "username": "YuganQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

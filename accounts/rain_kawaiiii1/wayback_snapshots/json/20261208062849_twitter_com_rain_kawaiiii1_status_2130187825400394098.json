@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1887753477360656384"
+      ],
+      "media_source_tweet_id": [
+        "1887753514903798078"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2130187825400394098",
+    "created_at": "2026-12-08T06:28:49.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:28:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130187825400394098"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 14,
+          "tag": "shtwt"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1753556247058472962",
+          "start": 3,
+          "username": "boillnes"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TY8aIe92Pz",
+          "end": 59,
+          "expanded_url": "https://x.com/boillnes/status/1887753514903798078/video/1",
+          "media_key": "7_1887753477360656384",
+          "start": 36,
+          "url": "https://t.co/TY8aIe92Pz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130187825400394098",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "7_1887753477360656384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 704
+    },
+    "referenced_tweets": [
+      {
+        "id": "1887753514903798078",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @boillnes: #shtwt In a park? Yes https://t.co/TY8aIe92Pz"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28305,
+        "height": 1280,
+        "media_key": "7_1887753477360656384",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1887753477360656384/pu/img/hFq4ePcIJ3ZOVAa7.jpg",
+        "public_metrics": {
+          "view_count": 33218
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1887753477360656384/pu/vid/avc1/320x710/B45oQpyQpOr6bCIZ.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1887753477360656384/pu/vid/avc1/480x1066/Nak7-w38bkrkVozh.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1887753477360656384/pu/vid/avc1/576x1280/aLwlsCTu2UncQyCN.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1887753477360656384/pu/pl/xELuhm_Yffc8a9ZD.m3u8?tag=12"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1887753477360656384"
+          ],
+          "media_source_tweet_id": [
+            "1887753514903798078"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2130187825400394098",
+        "created_at": "2026-12-08T06:28:49.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:28:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130187825400394098"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 14,
+              "tag": "shtwt"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1753556247058472962",
+              "start": 3,
+              "username": "boillnes"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TY8aIe92Pz",
+              "end": 59,
+              "expanded_url": "https://x.com/boillnes/status/1887753514903798078/video/1",
+              "media_key": "7_1887753477360656384",
+              "start": 36,
+              "url": "https://t.co/TY8aIe92Pz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130187825400394098",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1887753477360656384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 704
+        },
+        "referenced_tweets": [
+          {
+            "id": "1887753514903798078",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @boillnes: #shtwt In a park? Yes https://t.co/TY8aIe92Pz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1887753477360656384"
+          ]
+        },
+        "author_id": "1753556247058472962",
+        "conversation_id": "1887753514903798078",
+        "created_at": "2025-02-07T06:41:25.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2025-02-07T07:41:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1887753514903798078"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "shtwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TY8aIe92Pz",
+              "end": 45,
+              "expanded_url": "https://x.com/boillnes/status/1887753514903798078/video/1",
+              "media_key": "7_1887753477360656384",
+              "start": 22,
+              "url": "https://t.co/TY8aIe92Pz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1887753514903798078",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1887753477360656384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1004,
+          "impression_count": 57555,
+          "like_count": 3307,
+          "quote_count": 8,
+          "reply_count": 34,
+          "retweet_count": 704
+        },
+        "reply_settings": "everyone",
+        "text": "#shtwt In a park? Yes https://t.co/TY8aIe92Pz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f1Ujj"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2130187825400394098",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 277,
+          "like_count": 3900,
+          "listed_count": 3,
+          "media_count": 166,
+          "tweet_count": 2321
+        },
+        "url": "https://t.co/GZHx8f1Ujj",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-02T23:10:35.000Z",
+        "description": "",
+        "id": "1753556247058472962",
+        "is_identity_verified": false,
+        "location": "confetti confetti confetti ",
+        "most_recent_tweet_id": "2089704392903491660",
+        "name": "iboi",
+        "pinned_tweet_id": "2041493076372267041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1753556247058472962/1775521517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041311312257630208/ap5ozr1d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11239,
+          "following_count": 56,
+          "like_count": 4924,
+          "listed_count": 11,
+          "media_count": 163,
+          "tweet_count": 1157
+        },
+        "url": "",
+        "username": "boillnes",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

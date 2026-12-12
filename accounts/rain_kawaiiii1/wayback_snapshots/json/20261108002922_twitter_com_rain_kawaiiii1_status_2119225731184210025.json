@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2118882722089488606",
+    "created_at": "2026-11-08T00:29:22.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T01:29:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119225731184210025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1505522560384978944",
+          "start": 0,
+          "username": "olinsuwini"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119225731184210025",
+    "in_reply_to_user_id": "1505522560384978944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118882722089488606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@olinsuwini 差点看成习近乎了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2118882722089488606",
+        "created_at": "2026-11-08T00:29:22.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:29:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119225731184210025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1505522560384978944",
+              "start": 0,
+              "username": "olinsuwini"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119225731184210025",
+        "in_reply_to_user_id": "1505522560384978944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118882722089488606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@olinsuwini 差点看成习近乎了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1505522560384978944",
+        "conversation_id": "2118882722089488606",
+        "created_at": "2026-11-07T01:46:22.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T02:46:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118882722089488606"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118882722089488606",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 49025,
+          "like_count": 616,
+          "quote_count": 8,
+          "reply_count": 39,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "如果学习近乎是被迫的 还有什么意义呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2119225731184210025",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1363,
+          "following_count": 232,
+          "like_count": 3289,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 1732
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-20T12:32:25.000Z",
+        "description": "満たされないマックラ。\n\n提问箱在这里，欢迎提问哦↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/makkura",
+                "end": 23,
+                "expanded_url": "https://ngl.link/makkura",
+                "start": 0,
+                "url": "https://t.co/JM3zwlFios"
+              }
+            ]
+          }
+        },
+        "id": "1505522560384978944",
+        "is_identity_verified": false,
+        "location": "✨Universe✨",
+        "most_recent_tweet_id": "2119224523807719608",
+        "name": "Makkura",
+        "pinned_tweet_id": "2117205029438509069",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1505522560384978944/1792410617",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054977057608900608/_nnDw_2u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 361,
+          "following_count": 581,
+          "like_count": 23340,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1768
+        },
+        "url": "https://t.co/JM3zwlFios",
+        "username": "olinsuwini",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

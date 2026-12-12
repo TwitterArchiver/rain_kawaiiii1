@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123070048311148544"
+      ],
+      "media_source_tweet_id": [
+        "2123070061120549036"
+      ]
+    },
+    "author_id": "2043915964559835136",
+    "conversation_id": "2123618241054716227",
+    "created_at": "2026-11-20T03:23:38.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T04:23:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123618241054716227"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1628243471021789184",
+          "start": 3,
+          "username": "HdRy_7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Jq7kc579Nv",
+          "end": 39,
+          "expanded_url": "https://x.com/HdRy_7/status/2123070061120549036/photo/1",
+          "media_key": "3_2123070048311148544",
+          "start": 16,
+          "url": "https://t.co/Jq7kc579Nv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123618241054716227",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2123070048311148544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 377
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123070061120549036",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HdRy_7: 💢💢🚬 https://t.co/Jq7kc579Nv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123070048311148544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXao9d7bgAA5V73.jpg",
+        "width": 1494
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123070048311148544"
+          ],
+          "media_source_tweet_id": [
+            "2123070061120549036"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2123618241054716227",
+        "created_at": "2026-11-20T03:23:38.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T04:23:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123618241054716227"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1628243471021789184",
+              "start": 3,
+              "username": "HdRy_7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Jq7kc579Nv",
+              "end": 39,
+              "expanded_url": "https://x.com/HdRy_7/status/2123070061120549036/photo/1",
+              "media_key": "3_2123070048311148544",
+              "start": 16,
+              "url": "https://t.co/Jq7kc579Nv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123618241054716227",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2123070048311148544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 377
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123070061120549036",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HdRy_7: 💢💢🚬 https://t.co/Jq7kc579Nv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123070048311148544"
+          ]
+        },
+        "author_id": "1628243471021789184",
+        "conversation_id": "2123070061120549036",
+        "created_at": "2026-11-18T15:05:21.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:05:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123070061120549036"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Jq7kc579Nv",
+              "end": 27,
+              "expanded_url": "https://x.com/HdRy_7/status/2123070061120549036/photo/1",
+              "media_key": "3_2123070048311148544",
+              "start": 4,
+              "url": "https://t.co/Jq7kc579Nv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123070061120549036",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2123070048311148544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 277,
+          "impression_count": 17028,
+          "like_count": 2887,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 377
+        },
+        "reply_settings": "everyone",
+        "text": "💢💢🚬 https://t.co/Jq7kc579Nv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nmsk不要再封我了\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2123618241054716227",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2114687101723869195",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1422,
+          "following_count": 248,
+          "like_count": 3469,
+          "listed_count": 2,
+          "media_count": 141,
+          "tweet_count": 1874
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-22T04:01:19.000Z",
+        "description": "Illustrator♡̴⟡.個人・企業様問わずお仕事受付中！hdry7illust@gmail.com or DMにて承ります。skeb→https://t.co/WZXQoju4Vw sub→@hdry_397",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "hdry_397"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@HdRy_7",
+                "end": 93,
+                "expanded_url": "https://skeb.jp/@HdRy_7",
+                "start": 70,
+                "url": "https://t.co/WZXQoju4Vw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hdry.booth.pm",
+                "end": 23,
+                "expanded_url": "https://hdry.booth.pm/",
+                "start": 0,
+                "url": "https://t.co/s6V7UL1IHc"
+              }
+            ]
+          }
+        },
+        "id": "1628243471021789184",
+        "is_identity_verified": false,
+        "location": "8/15 コミケ108 BOOTH→",
+        "most_recent_tweet_id": "2123556151740735525",
+        "name": "内出血過多@skeb 11/9 23:00〜(11PM)",
+        "pinned_tweet_id": "2088629183316701671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628243471021789184/1707136727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834262982697910273/hhqLNiGZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13703,
+          "following_count": 65,
+          "like_count": 12045,
+          "listed_count": 53,
+          "media_count": 1011,
+          "tweet_count": 3607
+        },
+        "url": "https://t.co/s6V7UL1IHc",
+        "username": "HdRy_7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

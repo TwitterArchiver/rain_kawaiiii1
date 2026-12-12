@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2043915964559835136",
+    "conversation_id": "2111480333350866986",
+    "created_at": "2026-10-17T15:31:55.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T16:31:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111480333350866986"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rain_kawaiiii1…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/rain_kawaiiii1/status/2111304849631609047",
+          "start": 18,
+          "url": "https://t.co/QL3tL5c63n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111480333350866986",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111304849631609047",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我流量呢。。9.9的门槛都没人过吗 https://t.co/QL3tL5c63n"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111304809299255297",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzcibLbIAEX-jC.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043915964559835136",
+        "conversation_id": "2111480333350866986",
+        "created_at": "2026-10-17T15:31:55.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:31:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111480333350866986"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rain_kawaiiii1…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/rain_kawaiiii1/status/2111304849631609047",
+              "start": 18,
+              "url": "https://t.co/QL3tL5c63n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111480333350866986",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111304849631609047",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我流量呢。。9.9的门槛都没人过吗 https://t.co/QL3tL5c63n"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111304809299255297"
+          ]
+        },
+        "author_id": "2043915964559835136",
+        "conversation_id": "2111304849631609047",
+        "created_at": "2026-10-17T03:54:36.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:54:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111304849631609047"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 123,
+              "start": 119,
+              "tag": "地雷系"
+            },
+            {
+              "end": 135,
+              "start": 124,
+              "tag": "cosplayㅤㅤㅤ"
+            },
+            {
+              "end": 141,
+              "start": 137,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 145,
+              "start": 142,
+              "tag": "门槛"
+            },
+            {
+              "end": 150,
+              "start": 146,
+              "tag": "餐券妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uI5tCAOzZh",
+              "end": 174,
+              "expanded_url": "https://x.com/rain_kawaiiii1/status/2111304849631609047/photo/1",
+              "media_key": "3_2111304809299255297",
+              "start": 151,
+              "url": "https://t.co/uI5tCAOzZh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111304849631609047",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111304809299255297"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 961,
+          "like_count": 18,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "🚪9.9开放两个号朋友圈\n发消息会回 不过投喂和情绪价值成正比哦\n小号不定时发福利（纯绿\n我废话很多会发很多条\n支持赞赏码和口令红包 私信我就好哦\n我还会一点歌和画画✍🏻小号大量🔪🩸💊内容不过有分组\n我很可爱请给我钱^ω^\n可以互推哦！\n#地雷系 #cosplayㅤㅤㅤ \n#门槛妹 #门槛 #餐券妹 https://t.co/uI5tCAOzZh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T04:55:40.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "KR",
+              "full_name": "Tenan, South Chungcheong, Korea (Republic of)",
+              "geo": {
+                "coordinates": [
+                  127.1522,
+                  36.8065
+                ],
+                "type": "Point"
+              },
+              "locality": "Tenan",
+              "region": "South Chungcheong"
+            }
+          ]
+        },
+        "description": "线下查无此人｜不安定｜LGBTQ全友好🌈👩‍❤️‍👩｜扩列只扩互关｜欢迎同类互fo\n3.0 前世@rain_kawaii1\nbluesky：tongchan-2008 ←🔪🩸💊",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 48,
+                "username": "rain_kawaii1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tong_u._.u_",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tong_u._.u_",
+                "start": 0,
+                "url": "https://t.co/GZHx8f2s8R"
+              }
+            ]
+          }
+        },
+        "id": "2043915964559835136",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2111480333350866986",
+        "name": "tong_u._.u_",
+        "pinned_tweet_id": "2111304849631609047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043915964559835136/1776143589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103533775343001600/xVd1jr9E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 194,
+          "like_count": 2865,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1423
+        },
+        "url": "https://t.co/GZHx8f2s8R",
+        "username": "rain_kawaiiii1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
